@@ -1103,5 +1103,24 @@
     document.getElementById('cookie-accept').focus();
   });
 </script>
+<script>
+  // Contador de visitas: una llamada silenciosa al cargar, sin mostrar nada
+  (function () {
+    try {
+      var key = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFidWx5dWV4dHJ3ZnV3bWJ1dGl2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwMDE3NDIsImV4cCI6MjExMjU3Nzc0Mn0.QnJX39-LHB4K7JUP3j02RzzLU1Om8OBJnSeTSW7X96g';
+      fetch('https://abulyuextrwfuwmbutiv.supabase.co/rest/v1/rpc/increment_visits_page', {
+        method: 'POST',
+        credentials: 'omit',
+        keepalive: true,
+        headers: {
+          'apikey': key,
+          'Authorization': 'Bearer ' + key,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ page_id: 2 })
+      }).catch(function () {});
+    } catch (e) {}
+  })();
+</script>
 </body>
 </html>
