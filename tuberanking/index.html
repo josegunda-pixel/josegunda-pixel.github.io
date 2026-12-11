@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TubeRanking — Sube tu vídeo y que te vean</title>
+<meta name="description" content="TubeRanking: pega el enlace de tu vídeo de YouTube y aparece en el ranking. El más clicado, arriba.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f0f0f;color:#f1f1f1;font-family:Roboto,Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:16px;padding:10px 16px;background:#0f0f0f}
+.logo{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:700;letter-spacing:-.5px;white-space:nowrap}
+.logo .play{display:inline-flex;align-items:center;justify-content:center;width:34px;height:24px;background:linear-gradient(180deg,#ffd75e,#f5a623);border-radius:6px;color:#111;font-size:13px}
+.logo b{color:#ffd75e;font-weight:700}
+.search{flex:1;display:flex;justify-content:center}
+.search .box{display:flex;width:min(640px,100%)}
+.search input{flex:1;padding:10px 16px;border:1px solid #303030;border-right:0;border-radius:20px 0 0 20px;background:#121212;color:#f1f1f1;font-size:16px;outline:none}
+.search input:focus{border-color:#1c62b9}
+.search button{width:64px;border:1px solid #303030;border-radius:0 20px 20px 0;background:#222;color:#f1f1f1;font-size:18px;cursor:pointer}
+.publish-btn{background:#272727;color:#f1f1f1;border:0;border-radius:20px;padding:10px 16px;font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap}
+.publish-btn:hover{background:#3d3d3d}
+.layout{display:flex}
+nav.side{width:76px;flex:0 0 76px;padding:6px 4px;display:flex;flex-direction:column;gap:4px}
+nav.side button{background:none;border:0;color:#f1f1f1;border-radius:10px;padding:12px 2px;font-size:11px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
+nav.side button span.ic{font-size:20px;line-height:1}
+nav.side button:hover,nav.side button.active{background:#272727}
+main{flex:1;min-width:0;padding:0 20px 40px}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:#272727;border:0;color:#f1f1f1;border-radius:8px;padding:7px 12px;font-size:14px;font-weight:600;cursor:pointer}
+.chip.active{background:#f1f1f1;color:#0f0f0f}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 16px;padding-top:8px}
+.card{cursor:pointer}
+.card .thumb{position:relative;border-radius:12px;overflow:hidden;background:#1f1f1f;aspect-ratio:16/9}
+.card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card .rank{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.75);color:#ffd75e;font-weight:800;border-radius:8px;padding:3px 9px;font-size:14px}
+.meta{display:flex;gap:10px;padding-top:10px}
+.avatar{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#f5a623,#b3541e);color:#111;font-weight:800;display:flex;align-items:center;justify-content:center}
+.meta h3{margin:0;font-size:16px;line-height:1.35;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta p{margin:4px 0 0;color:#aaa;font-size:14px}
+h2.shorts-title{font-size:20px;margin:36px 0 14px}
+.shorts{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.short{cursor:pointer}
+.short .thumb{border-radius:12px;overflow:hidden;background:#1f1f1f;aspect-ratio:9/16}
+.short .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.short h3{margin:8px 0 2px;font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.short p{margin:0;color:#aaa;font-size:13px}
+.empty{color:#aaa;font-size:16px;padding:40px 0;text-align:center}
+footer{border-top:1px solid #272727;margin-top:48px;padding:20px 4px;color:#aaa;font-size:13px;line-height:1.6}
+footer a{color:#3ea6ff}
+dialog{background:#212121;color:#f1f1f1;border:0;border-radius:16px;padding:24px;width:min(480px,92vw)}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog h2{margin:0 0 6px;font-size:20px}
+dialog p{color:#ccc;font-size:14px;line-height:1.5}
+dialog label{display:block;font-size:14px;margin:14px 0 6px}
+dialog input{width:100%;padding:11px 14px;border:1px solid #444;border-radius:10px;background:#121212;color:#f1f1f1;font-size:16px}
+dialog .row{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+dialog .cancel{background:none;border:0;color:#3ea6ff;font-size:15px;font-weight:600;cursor:pointer;padding:10px 14px}
+dialog .ok{background:#3ea6ff;border:0;color:#0f0f0f;font-size:15px;font-weight:700;border-radius:20px;padding:10px 18px;cursor:pointer}
+.msg{font-size:14px;margin-top:12px;min-height:20px}
+.msg.err{color:#ff8a80}.msg.good{color:#9be15d}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.shorts{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.shorts{grid-template-columns:repeat(3,1fr)}nav.side{display:none}.logo span.name{display:none}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.shorts{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="./"><span class="play">▶</span><span class="name">Tube<b>Ranking</b></span></a>
+  <div class="search"><div class="box">
+    <input id="q" type="search" placeholder="Buscar" aria-label="Buscar vídeos en TubeRanking">
+    <button id="qbtn" aria-label="Buscar">🔍</button>
+  </div></div>
+  <button class="publish-btn" id="openPublish">+ Publicar</button>
+</header>
+<div class="layout">
+  <nav class="side">
+    <button data-view="inicio" class="active"><span class="ic">⌂</span>Inicio</button>
+    <button data-view="shorts"><span class="ic">⚡</span>Shorts</button>
+    <button data-view="masvistos"><span class="ic">🏆</span>Más vistos</button>
+    <button data-view="tu"><span class="ic">👤</span>Tú</button>
+  </nav>
+  <main>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden></div>
+    <section id="shortsSection">
+      <h2 class="shorts-title">⚡ Shorts</h2>
+      <div class="shorts" id="shorts"></div>
+      <div class="empty" id="shortsEmpty" hidden>Todavía no hay Shorts. Pega el enlace de tu Short con «+ Publicar» y sé el primero.</div>
+    </section>
+    <footer>
+      <p><strong>TubeRanking</strong> es una página de <a href="https://josegunda-pixel.github.io/">ZonaTutorial</a> para que los canales que empiezan se den a conocer. Los vídeos se ven en YouTube; aquí solo se enlazan.</p>
+      <p>Normas: publica solo vídeos tuyos, nada de spam ni enlaces engañosos. Los vídeos que incumplan se retirarán.</p>
+      <p>Aviso legal y cookies: esta página no usa cookies de seguimiento ni publicidad. Solo guarda en tu navegador los vídeos que has publicado desde este aparato. TubeRanking no está afiliado a YouTube ni a Google.</p>
+    </footer>
+  </main>
+</div>
+
+<dialog id="publishDlg">
+  <h2>Publica tu vídeo</h2>
+  <p>Pega el enlace de tu vídeo de YouTube y aparecerá en el ranking. El que más clics reciba desde aquí, arriba.</p>
+  <label for="url">Enlace de YouTube</label>
+  <input id="url" type="url" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off">
+  <div id="titleWrap" hidden>
+    <label for="title">Título del vídeo</label>
+    <input id="title" type="text" placeholder="Título" autocomplete="off">
+    <label for="channel">Tu canal</label>
+    <input id="channel" type="text" placeholder="Nombre del canal" autocomplete="off">
+  </div>
+  <p>Normas: solo vídeos propios, nada de spam.</p>
+  <div class="msg" id="publishMsg"></div>
+  <div class="row">
+    <button class="cancel" id="cancelPublish">Cancelar</button>
+    <button class="ok" id="doPublish">Publicar</button>
+  </div>
+</dialog>
+
+<script>
+"use strict";
+var SUPABASE_URL = "https://abulyuextrwfuwmbutiv.supabase.co";
+var ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFidWx5dWV4dHJ3ZnV3bWJ1dGl2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwMDE3NDIsImV4cCI6MjExMjU3Nzc0Mn0.QnJX39-LHB4K7JUP3j02RzzLU1Om8OBJnSeTSW7X96g";
+var CHIPS = ["Todo","Noticias","Pódcasts","Crisis","En directo","Bitcoin","Música","Relaciones internacionales","Seguridad informática","Mixes","Debates","Informática","Culturismo","Coches","Subidas recientes","Visto","Novedad para ti"];
+var CHIP_WORDS = {
+  "Noticias":["noticia","última hora","actualidad","gobierno","ceuta"],
+  "Pódcasts":["podcast","pódcast","entrevista"],
+  "Crisis":["crisis","colapso","caída","escándalo"],
+  "En directo":["directo","live","stream"],
+  "Bitcoin":["bitcoin","cripto","btc","ethereum","ledger","futuros"],
+  "Música":["música","musica","canción","cancion","concierto"],
+  "Relaciones internacionales":["internacional","guerra","otan","europa","eeuu","china","rusia"],
+  "Seguridad informática":["seguridad","hacker","vpn","contraseña","virus","informática"],
+  "Mixes":["mix","recopilación","top "],
+  "Debates":["debate","tertulia","opinión"],
+  "Informática":["informática","windows","android","móvil","movil","app","ia","ordenador","pc","tecnología","tutorial"],
+  "Culturismo":["culturismo","gym","gimnasio","entrenar","músculo","fitness"],
+  "Coches":["coche","coches","motor","dgt","conducir"],
+  "Visto":[],
+  "Novedad para ti":[]
+};
+var videos = [], activeChip = "Todo", view = "inicio", query = "";
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function headers(extra){var h={"apikey":ANON_KEY,"Authorization":"Bearer "+ANON_KEY,"Content-Type":"application/json"};if(extra)for(var k in extra)h[k]=extra[k];return h;}
+function thumb(id){return "https://i.ytimg.com/vi/"+encodeURIComponent(id)+"/hqdefault.jpg";}
+function ago(iso){if(!iso)return"";var s=(Date.now()-new Date(iso).getTime())/1000;if(s<3600)return"hace "+Math.max(1,Math.floor(s/60))+" min";if(s<86400)return"hace "+Math.floor(s/3600)+" h";if(s<2592000)return"hace "+Math.floor(s/86400)+" días";return"hace "+Math.floor(s/2592000)+" meses";}
+
+function load(){
+  return fetch(SUPABASE_URL+"/rest/v1/videos?select=*&order=clicks.desc,created_at.desc",{headers:headers()})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(rows){videos=rows||[];render();})
+    .catch(function(){document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="No se han podido cargar los vídeos. Recarga la página en un momento.";});
+}
+
+function matchesChip(v){
+  if(activeChip==="Todo"||activeChip==="Más vistos")return true;
+  if(activeChip==="Subidas recientes"||activeChip==="Novedad para ti")return true;
+  var words=CHIP_WORDS[activeChip]||[activeChip.toLowerCase()];
+  var hay=((v.title||"")+" "+(v.channel||"")).toLowerCase();
+  return words.some(function(w){return hay.indexOf(w)>-1;});
+}
+function matchesQuery(v){
+  if(!query)return true;
+  return ((v.title||"")+" "+(v.channel||"")).toLowerCase().indexOf(query)>-1;
+}
+function sorted(list){
+  var out=list.slice();
+  if(activeChip==="Subidas recientes"||activeChip==="Novedad para ti"||view==="tu")
+    out.sort(function(a,b){return new Date(b.created_at)-new Date(a.created_at);});
+  else
+    out.sort(function(a,b){return (b.clicks||0)-(a.clicks||0)||new Date(b.created_at)-new Date(a.created_at);});
+  return out;
+}
+function myIds(){try{return JSON.parse(localStorage.getItem("tuberanking-mios")||"[]");}catch(e){return[];}}
+
+function cardHTML(v,rank){
+  var initial=esc(((v.channel||"T").trim().charAt(0)||"T").toUpperCase());
+  return '<article class="card" data-id="'+v.id+'" data-yt="'+esc(v.youtube_id)+'" data-clicks="'+(v.clicks||0)+'">'
+    +'<div class="thumb"><img loading="lazy" src="'+thumb(v.youtube_id)+'" alt="">'
+    +(rank?'<span class="rank">#'+rank+'</span>':'')+'</div>'
+    +'<div class="meta"><div class="avatar">'+initial+'</div><div>'
+    +'<h3>'+esc(v.title||"Vídeo de YouTube")+'</h3>'
+    +'<p>'+esc(v.channel||"")+'</p>'
+    +'<p>'+(v.clicks||0)+' clics'+(v.created_at?' · '+ago(v.created_at):'')+'</p>'
+    +'</div></div></article>';
+}
+function shortHTML(v){
+  return '<article class="short" data-id="'+v.id+'" data-yt="'+esc(v.youtube_id)+'" data-clicks="'+(v.clicks||0)+'">'
+    +'<div class="thumb"><img loading="lazy" src="'+thumb(v.youtube_id)+'" alt=""></div>'
+    +'<h3>'+esc(v.title||"Short")+'</h3><p>'+(v.clicks||0)+' clics</p></article>';
+}
+
+function render(){
+  var grid=document.getElementById("grid"),empty=document.getElementById("empty");
+  var shortsBox=document.getElementById("shorts"),shortsEmpty=document.getElementById("shortsEmpty");
+  var section=document.getElementById("shortsSection");
+  var normal=videos.filter(function(v){return !v.is_short;});
+  var shorts=videos.filter(function(v){return v.is_short;});
+  if(view==="tu"){var mine=myIds();normal=normal.filter(function(v){return mine.indexOf(v.youtube_id)>-1;});shorts=shorts.filter(function(v){return mine.indexOf(v.youtube_id)>-1;});}
+  normal=sorted(normal.filter(matchesChip).filter(matchesQuery));
+  shorts=sorted(shorts.filter(matchesChip).filter(matchesQuery));
+  if(view==="shorts"){grid.innerHTML="";empty.hidden=true;}
+  else{
+    grid.innerHTML=normal.map(function(v,i){return cardHTML(v,(view==="masvistos"||activeChip==="Todo")?i+1:0);}).join("");
+    empty.hidden=normal.length>0;
+    if(!normal.length)empty.textContent=view==="tu"
+      ?"Aún no has publicado vídeos desde este aparato. Pulsa «+ Publicar» y pega tu enlace."
+      :"No hay vídeos de «"+activeChip+"» todavía. Publica el tuyo con «+ Publicar».";
+  }
+  section.style.display=(view==="masvistos")?"none":"";
+  shortsBox.innerHTML=shorts.map(shortHTML).join("");
+  shortsEmpty.hidden=shorts.length>0;
+  Array.prototype.forEach.call(document.querySelectorAll(".card,.short"),function(el){
+    el.addEventListener("click",function(){openVideo(el);});
+  });
+}
+
+function openVideo(el){
+  var id=el.getAttribute("data-id"),yt=el.getAttribute("data-yt"),clicks=parseInt(el.getAttribute("data-clicks")||"0",10);
+  window.open("https://www.youtube.com/watch?v="+encodeURIComponent(yt),"_blank","noopener");
+  fetch(SUPABASE_URL+"/rest/v1/rpc/increment_clicks",{method:"POST",headers:headers(),body:JSON.stringify({video_id:Number(id)})})
+    .then(function(r){if(!r.ok)throw new Error(r.status);})
+    .catch(function(){
+      return fetch(SUPABASE_URL+"/rest/v1/videos?id=eq."+encodeURIComponent(id),
+        {method:"PATCH",headers:headers({"Prefer":"return=minimal"}),body:JSON.stringify({clicks:clicks+1})});
+    })
+    .then(function(){setTimeout(load,600);}).catch(function(){});
+}
+
+/* chips */
+var chipsBox=document.getElementById("chips");
+CHIPS.forEach(function(name){
+  var b=document.createElement("button");b.className="chip"+(name===activeChip?" active":"");b.textContent=name;
+  b.addEventListener("click",function(){
+    activeChip=name;
+    Array.prototype.forEach.call(chipsBox.children,function(c){c.classList.toggle("active",c.textContent===name);});
+    render();
+  });
+  chipsBox.appendChild(b);
+});
+
+/* lateral */
+Array.prototype.forEach.call(document.querySelectorAll("nav.side button"),function(b){
+  b.addEventListener("click",function(){
+    view=b.getAttribute("data-view");
+    Array.prototype.forEach.call(document.querySelectorAll("nav.side button"),function(x){x.classList.toggle("active",x===b);});
+    render();
+    if(view==="shorts")document.getElementById("shortsSection").scrollIntoView({behavior:"smooth"});
+  });
+});
+
+/* buscador */
+var q=document.getElementById("q");
+q.addEventListener("input",function(){query=q.value.trim().toLowerCase();render();});
+document.getElementById("qbtn").addEventListener("click",function(){query=q.value.trim().toLowerCase();render();});
+
+/* publicar */
+var dlg=document.getElementById("publishDlg"),msg=document.getElementById("publishMsg");
+document.getElementById("openPublish").addEventListener("click",function(){msg.textContent="";msg.className="msg";dlg.showModal();document.getElementById("url").focus();});
+document.getElementById("cancelPublish").addEventListener("click",function(){dlg.close();});
+
+function parseYouTube(raw){
+  try{
+    var u=new URL(raw.trim()),id=null,isShort=false;
+    var host=u.hostname.replace(/^www\.|^m\./,"");
+    if(host==="youtu.be")id=u.pathname.split("/")[1];
+    else if(host==="youtube.com"||host==="youtube-nocookie.com"){
+      if(u.pathname==="/watch")id=u.searchParams.get("v");
+      else{
+        var parts=u.pathname.split("/").filter(Boolean);
+        if(parts[0]==="shorts"){id=parts[1];isShort=true;}
+        else if(parts[0]==="live"||parts[0]==="embed"||parts[0]==="v")id=parts[1];
+      }
+    }
+    if(id&&/^[A-Za-z0-9_-]{11}$/.test(id))return{id:id,isShort:isShort};
+  }catch(e){}
+  return null;
+}
+
+document.getElementById("doPublish").addEventListener("click",function(){
+  var raw=document.getElementById("url").value;
+  var parsed=parseYouTube(raw);
+  msg.className="msg";
+  if(!parsed){msg.className="msg err";msg.textContent="Ese enlace no parece de YouTube. Pega el enlace completo de tu vídeo.";return;}
+  msg.textContent="Buscando tu vídeo…";
+  var manualTitle=document.getElementById("title").value.trim();
+  var manualChannel=document.getElementById("channel").value.trim();
+  var finish=function(title,channel){
+    if(!title){
+      document.getElementById("titleWrap").hidden=false;
+      msg.className="msg err";msg.textContent="No he podido leer el título solo. Escríbelo aquí y pulsa Publicar otra vez.";
+      return;
+    }
+    fetch(SUPABASE_URL+"/rest/v1/videos",{method:"POST",headers:headers({"Prefer":"return=representation"}),
+      body:JSON.stringify({youtube_id:parsed.id,url:"https://www.youtube.com/watch?v="+parsed.id,title:title,channel:channel||"",is_short:parsed.isShort,clicks:0})})
+    .then(function(r){
+      if(r.status===409){msg.className="msg err";msg.textContent="Ese vídeo ya está publicado en TubeRanking.";return null;}
+      if(!r.ok)return r.text().then(function(t){throw new Error(t);});
+      return r.json();
+    })
+    .then(function(rows){
+      if(!rows)return;
+      var mine=myIds();if(mine.indexOf(parsed.id)<0){mine.push(parsed.id);try{localStorage.setItem("tuberanking-mios",JSON.stringify(mine));}catch(e){}}
+      msg.className="msg good";msg.textContent="¡Publicado! Ya sale en el ranking.";
+      document.getElementById("url").value="";document.getElementById("title").value="";document.getElementById("channel").value="";
+      document.getElementById("titleWrap").hidden=true;
+      load();setTimeout(function(){dlg.close();},900);
+    })
+    .catch(function(){msg.className="msg err";msg.textContent="No se ha podido publicar ahora. Inténtalo otra vez en un momento.";});
+  };
+  if(manualTitle){finish(manualTitle,manualChannel);return;}
+  fetch("https://www.youtube.com/oembed?url="+encodeURIComponent("https://www.youtube.com/watch?v="+parsed.id)+"&format=json")
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(d){finish(d.title||"",d.author_name||"");})
+    .catch(function(){finish("","");});
+});
+
+load();
+</script>
+</body>
+</html>
