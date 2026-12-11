@@ -502,6 +502,80 @@
     aside.recent{top:auto}
     .news article{padding:22px 4px;margin:0 -4px}
   }
+
+  /* ===== Banderolas de referido a MargeX ===== */
+  .ad-label{
+    font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;
+    color:#ffb04d;line-height:1.45;
+  }
+  .ad-brand{font-size:27px;font-weight:800;letter-spacing:-.5px;color:#fff;line-height:1.1}
+  .ad-brand .x{color:var(--orange)}
+  .ad-claim{color:#e6eef7;font-size:16.5px;font-weight:700;line-height:1.4}
+  .ad-sub{color:#a9bdd2;font-size:13.5px;line-height:1.5}
+  .ad-cta{
+    display:inline-flex;align-items:center;justify-content:center;min-height:46px;
+    background:var(--orange);color:#1a1206;font-weight:800;font-size:15px;
+    border-radius:9px;padding:11px 18px;text-align:center;line-height:1.25;
+  }
+  .ad-risk{color:#93a9c0;font-size:11.5px;line-height:1.5}
+  .margex-ad{
+    background:linear-gradient(180deg,#0d2c4e,var(--navy-deep));
+    border:1px solid rgba(247,147,26,.45);border-radius:14px;
+    box-shadow:0 16px 40px rgba(7,29,52,.28);
+    text-decoration:none;
+  }
+  .margex-ad:hover{border-color:var(--orange)}
+  .margex-ad:hover .ad-cta{background:#ffb04d}
+  .ad-coin{
+    width:58px;height:58px;border-radius:50%;flex:none;
+    background:linear-gradient(145deg,#ffb04d,var(--orange) 55%,#d97a06);
+    color:#fff;display:grid;place-items:center;font-size:33px;font-weight:800;
+    transform:rotate(12deg);
+    box-shadow:0 8px 20px rgba(247,147,26,.4),inset 0 0 0 3px rgba(255,255,255,.3);
+  }
+
+  /* Pantallas anchas: una banderola vertical a cada lado, sin tapar el contenido */
+  .side-ad{display:none}
+  @media (min-width:1366px){
+    .wrap{max-width:1020px}
+    .side-ad{
+      display:flex;flex-direction:column;align-items:center;text-align:center;
+      position:fixed;top:252px;z-index:30;overflow:hidden;
+      width:150px;height:min(560px,calc(100vh - 276px));min-height:400px;
+      padding:18px 15px;gap:13px;
+    }
+    .side-ad::before{
+      content:"₿";position:absolute;left:50%;top:52%;
+      transform:translate(-50%,-50%) rotate(12deg);
+      font-size:190px;font-weight:800;line-height:1;
+      color:rgba(247,147,26,.09);pointer-events:none;
+    }
+    .side-ad>*{position:relative}
+    .side-ad-left{left:max(12px,calc(50% - 510px - 166px))}
+    .side-ad-right{right:max(12px,calc(50% - 510px - 166px))}
+    .side-ad .ad-cta{width:100%;margin-top:auto;font-size:14.5px;white-space:nowrap;padding-left:8px;padding-right:8px}
+    .side-ad .ad-risk{margin:0}
+  }
+
+  /* Móvil y tablet: una banderola horizontal debajo del gráfico */
+  .inline-ad{
+    display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+    padding:18px 22px;margin:-8px 0 32px;
+  }
+  .inline-ad .ad-main{flex:1 1 260px;min-width:0}
+  .inline-ad .ad-label{display:block;margin-bottom:5px}
+  .inline-ad .ad-brand{font-size:24px}
+  .inline-ad .ad-claim{display:block;margin-top:3px}
+  .inline-ad .ad-sub{display:block;margin-top:4px}
+  .inline-ad .ad-side{flex:none;display:grid;gap:9px;justify-items:end}
+  .inline-ad .ad-risk{max-width:230px;text-align:right}
+  @media (min-width:1366px){.inline-ad{display:none}}
+  @media (max-width:640px){
+    .inline-ad{padding:18px;gap:14px}
+    .inline-ad .ad-coin{width:48px;height:48px;font-size:27px}
+    .inline-ad .ad-side{flex:1 1 100%;justify-items:stretch}
+    .inline-ad .ad-risk{max-width:none;text-align:left}
+  }
 </style>
 </head>
 <body class="banner-open">
@@ -567,6 +641,21 @@
     </dl>
     <p class="chart-source">Gráfico en directo de TradingView (BTC/USD, velas y volumen). El precio y los datos de la franja son de la edición de hoy a las 16:13 (hora peninsular). Debajo tienes las noticias del día.</p>
   </section>
+
+  <!-- Banderola horizontal de referido (móvil y tablet) -->
+  <a class="margex-ad inline-ad" href="https://margex.com/?rid=94032062" target="_blank" rel="sponsored noopener" aria-label="Publicidad, enlace de afiliado: MargeX, opera Bitcoin y criptos (se abre en una pestaña nueva)">
+    <span class="ad-coin" aria-hidden="true">₿</span>
+    <span class="ad-main">
+      <span class="ad-label">Publicidad · Enlace de afiliado</span>
+      <span class="ad-brand">Marge<span class="x">X</span></span>
+      <span class="ad-claim">Opera Bitcoin y criptos</span>
+      <span class="ad-sub">Accede a MargeX con este enlace de referido.</span>
+    </span>
+    <span class="ad-side">
+      <span class="ad-cta">Ir a MargeX →</span>
+      <span class="ad-risk">Operar con derivados conlleva riesgo de perder tu dinero.</span>
+    </span>
+  </a>
 
   <div class="layout">
     <div class="col-main">
@@ -756,6 +845,26 @@
   </div>
 </main>
 
+<!-- Banderolas verticales de referido (pantallas anchas) -->
+<a class="margex-ad side-ad side-ad-left" href="https://margex.com/?rid=94032062" target="_blank" rel="sponsored noopener" aria-label="Publicidad, enlace de afiliado: MargeX, opera Bitcoin y criptos (se abre en una pestaña nueva)">
+  <span class="ad-label">Publicidad · Enlace de afiliado</span>
+  <span class="ad-coin" aria-hidden="true">₿</span>
+  <span class="ad-brand">Marge<span class="x">X</span></span>
+  <span class="ad-claim">Opera Bitcoin y criptos</span>
+  <span class="ad-sub">Accede a MargeX con este enlace de referido.</span>
+  <span class="ad-cta">Ir a MargeX →</span>
+  <span class="ad-risk">Operar con derivados conlleva riesgo de perder tu dinero.</span>
+</a>
+<a class="margex-ad side-ad side-ad-right" href="https://margex.com/?rid=94032062" target="_blank" rel="sponsored noopener" aria-label="Publicidad, enlace de afiliado: MargeX, opera Bitcoin y criptos (se abre en una pestaña nueva)">
+  <span class="ad-label">Publicidad · Enlace de afiliado</span>
+  <span class="ad-coin" aria-hidden="true">₿</span>
+  <span class="ad-brand">Marge<span class="x">X</span></span>
+  <span class="ad-claim">Opera Bitcoin y criptos</span>
+  <span class="ad-sub">Accede a MargeX con este enlace de referido.</span>
+  <span class="ad-cta">Ir a MargeX →</span>
+  <span class="ad-risk">Operar con derivados conlleva riesgo de perder tu dinero.</span>
+</a>
+
 <!-- Pie con textos legales -->
 <footer>
   <div class="wrap">
@@ -765,15 +874,15 @@
     <div class="legal-grid">
       <section id="aviso-legal">
         <h2>Aviso legal</h2>
-        <p>Bitcoin Noticias es una página informativa. Los resúmenes son propios y cada noticia enlaza a su fuente original, que es quien responde de su contenido. El gráfico de arriba es en directo y lo sirve TradingView; el resto de precios de la edición son una foto fija del momento indicado.</p>
+        <p>Bitcoin Noticias es una página informativa. Los resúmenes son propios y cada noticia enlaza a su fuente original, que es quien responde de su contenido. El gráfico de arriba es en directo y lo sirve TradingView; el resto de precios de la edición son una foto fija del momento indicado. Las banderolas de MargeX son publicidad con un enlace de afiliado: si te registras a través de ellas, esta página puede recibir una comisión, sin coste extra para ti. Operar con derivados conlleva riesgo de perder tu dinero.</p>
       </section>
       <section id="privacidad">
         <h2>Privacidad</h2>
-        <p>Esta página no pide registro: no hay cuentas, formularios ni boletines. El gráfico en directo se carga desde TradingView, un servicio de terceros sujeto a sus propias políticas de privacidad, igual que los sitios de las fuentes enlazadas.</p>
+        <p>Esta página no pide registro: no hay cuentas, formularios ni boletines. El gráfico en directo se carga desde TradingView, un servicio de terceros sujeto a sus propias políticas de privacidad, igual que MargeX si pulsas su banderola y los sitios de las fuentes enlazadas.</p>
       </section>
       <section id="cookies">
         <h2>Cookies</h2>
-        <p>No ponemos cookies propias de seguimiento ni de publicidad. El gráfico en directo de TradingView puede usar las suyas, según su política de cookies. El aviso que aparece al entrar sirve para que puedas aceptar o rechazar; tu elección solo cierra el aviso y no se guarda.</p>
+        <p>No ponemos cookies propias de seguimiento. El gráfico en directo de TradingView puede usar las suyas, según su política de cookies, y MargeX puede usar las suyas si pulsas su enlace de afiliado. El aviso que aparece al entrar sirve para que puedas aceptar o rechazar; tu elección solo cierra el aviso y no se guarda.</p>
       </section>
       <section id="inversion">
         <h2>No es consejo de inversión</h2>
@@ -795,7 +904,7 @@
 <!-- Banner de aceptar / rechazar -->
 <div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-text">
   <h2 id="cookie-title">Valoramos tu privacidad</h2>
-  <p id="cookie-text">Usamos solo lo imprescindible para que la página funcione, sin cookies propias de seguimiento ni publicidad; el gráfico en directo lo sirve TradingView, que puede usar las suyas. Puedes aceptar o rechazar; tu elección solo cierra este aviso. Más información en nuestra <a href="#cookies">política de cookies</a>.</p>
+  <p id="cookie-text">Usamos solo lo imprescindible para que la página funcione, sin cookies propias de seguimiento; el gráfico en directo lo sirve TradingView, que puede usar las suyas, y la banderola de MargeX es un enlace de afiliado que solo actúa si lo pulsas. Puedes aceptar o rechazar; tu elección solo cierra este aviso. Más información en nuestra <a href="#cookies">política de cookies</a>.</p>
   <div class="cookie-actions">
     <button type="button" class="btn-accept" id="cookie-accept">Aceptar todo</button>
     <button type="button" class="btn-reject" id="cookie-reject">Rechazar todo</button>
