@@ -54,7 +54,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 dialog h2{margin:0 0 6px;font-size:20px}
 dialog p{color:#ccc;font-size:14px;line-height:1.5}
 dialog label{display:block;font-size:14px;margin:14px 0 6px}
-dialog input{width:100%;padding:11px 14px;border:1px solid #444;border-radius:10px;background:#121212;color:#f1f1f1;font-size:16px}
+dialog input,dialog select{width:100%;padding:11px 14px;border:1px solid #444;border-radius:10px;background:#121212;color:#f1f1f1;font-size:16px}
 dialog .row{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
 dialog .cancel{background:none;border:0;color:#3ea6ff;font-size:15px;font-weight:600;cursor:pointer;padding:10px 14px}
 dialog .ok{background:#3ea6ff;border:0;color:#0f0f0f;font-size:15px;font-weight:700;border-radius:20px;padding:10px 18px;cursor:pointer}
@@ -103,6 +103,26 @@ dialog .ok{background:#3ea6ff;border:0;color:#0f0f0f;font-size:15px;font-weight:
   <p>Pega el enlace de tu vídeo de YouTube y aparecerá en el ranking. El que más clics reciba desde aquí, arriba.</p>
   <label for="url">Enlace de YouTube</label>
   <input id="url" type="url" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off">
+  <label for="category">Categoría</label>
+  <select id="category">
+      <option value="Noticias">Noticias</option>
+      <option value="Pódcasts">Pódcasts</option>
+      <option value="Crisis">Crisis</option>
+      <option value="En directo">En directo</option>
+      <option value="Bitcoin">Bitcoin</option>
+      <option value="Música">Música</option>
+      <option value="Relaciones internacionales">Relaciones internacionales</option>
+      <option value="Seguridad informática">Seguridad informática</option>
+      <option value="Mixes">Mixes</option>
+      <option value="Debates">Debates</option>
+      <option value="Informática">Informática</option>
+      <option value="Culturismo">Culturismo</option>
+      <option value="Coches">Coches</option>
+      <option value="Tutoriales">Tutoriales</option>
+      <option value="Deportes">Deportes</option>
+      <option value="Comedia">Comedia</option>
+      <option value="Otros">Otros</option>
+  </select>
   <div id="titleWrap" hidden>
     <label for="title">Título del vídeo</label>
     <input id="title" type="text" placeholder="Título" autocomplete="off">
@@ -121,7 +141,7 @@ dialog .ok{background:#3ea6ff;border:0;color:#0f0f0f;font-size:15px;font-weight:
 "use strict";
 var SUPABASE_URL = "https://abulyuextrwfuwmbutiv.supabase.co";
 var ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFidWx5dWV4dHJ3ZnV3bWJ1dGl2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwMDE3NDIsImV4cCI6MjExMjU3Nzc0Mn0.QnJX39-LHB4K7JUP3j02RzzLU1Om8OBJnSeTSW7X96g";
-var CHIPS = ["Todo","Noticias","Pódcasts","Crisis","En directo","Bitcoin","Música","Relaciones internacionales","Seguridad informática","Mixes","Debates","Informática","Culturismo","Coches","Subidas recientes","Visto","Novedad para ti"];
+var CHIPS = ["Todo","Noticias","Pódcasts","Crisis","En directo","Bitcoin","Música","Relaciones internacionales","Seguridad informática","Mixes","Debates","Informática","Culturismo","Coches","Tutoriales","Deportes","Comedia","Otros","Subidas recientes","Visto","Novedad para ti"];
 var CHIP_WORDS = {
   "Noticias":["noticia","última hora","actualidad","gobierno","ceuta"],
   "Pódcasts":["podcast","pódcast","entrevista"],
@@ -136,6 +156,10 @@ var CHIP_WORDS = {
   "Informática":["informática","windows","android","móvil","movil","app","ia","ordenador","pc","tecnología","tutorial"],
   "Culturismo":["culturismo","gym","gimnasio","entrenar","músculo","fitness"],
   "Coches":["coche","coches","motor","dgt","conducir"],
+  "Tutoriales":["tutorial","cómo","como","aprende","guía"],
+  "Deportes":["deporte","fútbol","futbol","entrenar","carrera"],
+  "Comedia":["comedia","humor","risa","gracioso"],
+  "Otros":[],
   "Visto":[],
   "Novedad para ti":[]
 };
@@ -156,6 +180,7 @@ function load(){
 function matchesChip(v){
   if(activeChip==="Todo"||activeChip==="Más vistos")return true;
   if(activeChip==="Subidas recientes"||activeChip==="Novedad para ti")return true;
+  if(v.category)return v.category===activeChip;
   var words=CHIP_WORDS[activeChip]||[activeChip.toLowerCase()];
   var hay=((v.title||"")+" "+(v.channel||"")).toLowerCase();
   return words.some(function(w){return hay.indexOf(w)>-1;});
@@ -182,13 +207,13 @@ function cardHTML(v,rank){
     +'<div class="meta"><div class="avatar">'+initial+'</div><div>'
     +'<h3>'+esc(v.title||"Vídeo de YouTube")+'</h3>'
     +'<p>'+esc(v.channel||"")+'</p>'
-    +'<p>'+(v.clicks||0)+' clics'+(v.created_at?' · '+ago(v.created_at):'')+'</p>'
+    +'<p>'+(v.clicks||0)+' clics'+(v.created_at?' · '+ago(v.created_at):'')+(v.category?' · '+esc(v.category):'')+'</p>'
     +'</div></div></article>';
 }
 function shortHTML(v){
   return '<article class="short" data-id="'+v.id+'" data-yt="'+esc(v.youtube_id)+'" data-clicks="'+(v.clicks||0)+'">'
     +'<div class="thumb"><img loading="lazy" src="'+thumb(v.youtube_id)+'" alt=""></div>'
-    +'<h3>'+esc(v.title||"Short")+'</h3><p>'+(v.clicks||0)+' clics</p></article>';
+    +'<h3>'+esc(v.title||"Short")+'</h3><p>'+(v.clicks||0)+' clics'+(v.category?' · '+esc(v.category):'')+'</p></article>';
 }
 
 function render(){
@@ -292,8 +317,16 @@ document.getElementById("doPublish").addEventListener("click",function(){
       msg.className="msg err";msg.textContent="No he podido leer el título solo. Escríbelo aquí y pulsa Publicar otra vez.";
       return;
     }
-    fetch(SUPABASE_URL+"/rest/v1/videos",{method:"POST",headers:headers({"Prefer":"return=representation"}),
-      body:JSON.stringify({youtube_id:parsed.id,url:"https://www.youtube.com/watch?v="+parsed.id,title:title,channel:channel||"",is_short:parsed.isShort,clicks:0})})
+    var payload={youtube_id:parsed.id,url:"https://www.youtube.com/watch?v="+parsed.id,title:title,channel:channel||"",is_short:parsed.isShort,clicks:0,category:document.getElementById("category").value};
+    var post=function(body){return fetch(SUPABASE_URL+"/rest/v1/videos",{method:"POST",headers:headers({"Prefer":"return=representation"}),body:JSON.stringify(body)});};
+    post(payload)
+    .then(function(r){
+      if(r.status===400)return r.text().then(function(t){
+        if(/category/i.test(t)){delete payload.category;return post(payload);}
+        throw new Error(t);
+      });
+      return r;
+    })
     .then(function(r){
       if(r.status===409){msg.className="msg err";msg.textContent="Ese vídeo ya está publicado en TubeRanking.";return null;}
       if(!r.ok)return r.text().then(function(t){throw new Error(t);});
