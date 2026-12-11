@@ -297,6 +297,219 @@
   @media (prefers-color-scheme: dark){
     .btn-accept:hover,.btn-reject:hover{background:#14406e}
   }
+
+  /* ===== Acabado profesional: periódico financiero ===== */
+  :root{
+    --bg:#e9edf3; --paper:#f4f6fa; --line:#d5dde8;
+    --shadow:0 18px 48px rgba(7,29,52,.22);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#0a0f17; --paper:#121a26; --card:#141d2b; --line:#27344a}
+  }
+  body{
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:1240px;padding:0 24px}
+  .price,.stats dd,.ticker .btc,.chart-price,.chart-stats dd{
+    font-variant-numeric:tabular-nums;
+  }
+  a:focus-visible,button:focus-visible{
+    outline:3px solid var(--orange); outline-offset:2px; border-radius:4px;
+  }
+
+  /* Cinta superior */
+  .ticker{
+    background:linear-gradient(90deg,var(--navy-deep),#0d2c4e 55%,var(--navy-deep));
+    border-bottom:3px solid var(--orange); font-size:14px;
+  }
+  .ticker .label{
+    background:var(--red); color:#fff; border-radius:4px;
+    padding:3px 9px; font-size:12px; letter-spacing:.1em;
+  }
+  .ticker .label::before{color:#fff}
+  .ticker .btc{
+    background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.22);
+    border-radius:999px; padding:3px 12px;
+  }
+
+  /* Cabecera */
+  .masthead{
+    background:var(--card); border-top:6px solid var(--navy-deep);
+    border-bottom:1px solid var(--line);
+  }
+  .masthead .wrap{padding-top:26px;padding-bottom:22px}
+  .mast-date,.mast-edition{
+    font-size:12.5px; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+  }
+  .coin{
+    background:linear-gradient(145deg,#ffb04d,var(--orange) 55%,#d97a06);
+    box-shadow:0 8px 20px rgba(247,147,26,.45),inset 0 0 0 3px rgba(255,255,255,.35);
+  }
+  h1{letter-spacing:-1px}
+  .tagline{
+    font-size:12.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
+    margin-top:9px;
+  }
+
+  /* Menú fijo de secciones */
+  nav.sections{
+    position:sticky; top:0; z-index:40; background:var(--card);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 6px 18px rgba(7,29,52,.08);
+  }
+  nav.sections a{
+    font-size:13.5px; font-weight:800; letter-spacing:.07em; text-transform:uppercase;
+    padding:13px 12px;
+  }
+
+  .breadcrumb{
+    font-size:12.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+    padding:20px 0 2px;
+  }
+  [id]{scroll-margin-top:78px}
+
+  /* Gráfico: panel oscuro tipo terminal financiero */
+  .live-chart{
+    background:linear-gradient(160deg,#0a2140 0%,#071426 58%,#0b1220 100%);
+    color:#fff; border:1px solid #1a365a; border-radius:18px;
+    padding:26px 26px 18px; margin:16px 0 38px;
+    box-shadow:0 28px 64px rgba(7,29,52,.38),inset 0 1px 0 rgba(255,255,255,.09);
+  }
+  .chart-head{
+    align-items:center; border-bottom:1px solid rgba(255,255,255,.16);
+    padding-bottom:16px; gap:12px 16px;
+  }
+  .chart-head h2{
+    color:#fff; font-weight:800; letter-spacing:-.5px;
+    font-size:clamp(26px,5vw,36px); line-height:1.15;
+  }
+  .chart-head h2::before{
+    content:"Mercado en directo"; display:block; color:var(--orange);
+    font-size:11.5px; font-weight:800; letter-spacing:.2em;
+    text-transform:uppercase; margin-bottom:5px;
+  }
+  .chart-head .pair{
+    background:linear-gradient(145deg,#ffb04d,var(--orange) 60%,#d97a06);
+    border-radius:999px; padding:6px 13px; font-size:13.5px;
+    box-shadow:0 6px 16px rgba(247,147,26,.4);
+  }
+  .chart-price{
+    font-size:clamp(24px,4.5vw,32px); font-weight:800; letter-spacing:-.5px;
+    display:inline-flex; align-items:center; gap:10px; flex-wrap:wrap;
+  }
+  .chart-price .down{
+    background:rgba(234,57,67,.18); color:#ff8a94; border:1px solid rgba(234,57,67,.45);
+    font-size:15px; font-weight:800; border-radius:999px; padding:4px 11px;
+    letter-spacing:0;
+  }
+  .chart-head .live-note{color:#b9c9dc; font-size:14px}
+  .chart-head .live-note::before{
+    color:#ff4757; animation:live-pulse 1.6s ease-in-out infinite;
+  }
+  @keyframes live-pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){
+    .chart-head .live-note::before{animation:none}
+  }
+  .chart-frame{
+    height:620px; margin-top:18px; background:#0b1220;
+    border:1px solid rgba(255,255,255,.15); border-radius:12px;
+    box-shadow:inset 0 0 0 1px rgba(0,0,0,.35);
+  }
+  .chart-fallback{background:#0d1b2e;color:#b9c9dc}
+  .chart-fallback .fb-price{color:#fff}
+  .chart-fallback .fb-down{color:#ff8a94}
+  .chart-stats{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:14px;
+    margin:16px 0 0; padding-top:15px;
+    border-top:1px solid rgba(255,255,255,.14);
+  }
+  .chart-stats dt{
+    font-size:11.5px; font-weight:800; letter-spacing:.12em;
+    text-transform:uppercase; color:#93a9c0;
+  }
+  .chart-stats dd{margin:3px 0 0; font-size:18px; font-weight:800; color:#fff}
+  .chart-source{color:#7e95b0; margin-top:12px}
+  @media (max-width:640px){
+    .live-chart{padding:20px 14px 14px;border-radius:14px}
+    .chart-frame{height:500px}
+    .chart-stats{grid-template-columns:1fr 1fr}
+    .chart-head .live-note{width:100%}
+  }
+
+  /* Noticia destacada y tarjetas */
+  .layout{gap:48px}
+  .kicker{display:flex;align-items:center;gap:14px;letter-spacing:.14em;font-size:12.5px}
+  .kicker::after{content:"";flex:1;height:1px;background:var(--line)}
+  .featured h2{
+    font-family:Georgia,"Times New Roman",serif; font-weight:700; letter-spacing:-.4px;
+  }
+  .featured figure img{
+    border-radius:12px; box-shadow:0 16px 40px rgba(7,29,52,.22);
+  }
+  .featured figcaption{font-style:italic;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .key-points{
+    background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:16px 22px 16px 42px; box-shadow:0 8px 24px rgba(7,29,52,.07);
+  }
+  .source{border-bottom:2px solid currentColor;min-height:0;padding-bottom:1px}
+  .price-card{
+    background:linear-gradient(180deg,var(--card),var(--paper));
+    border-radius:14px; border-top:5px solid var(--orange);
+    box-shadow:0 14px 36px rgba(7,29,52,.12); padding:24px;
+  }
+  .change{border-radius:999px;padding:6px 13px}
+  .quick{
+    border-radius:14px; border-top:4px solid var(--navy); padding:22px 24px;
+    box-shadow:0 10px 28px rgba(7,29,52,.08);
+  }
+  .quick h2{font-family:Georgia,"Times New Roman",serif}
+  h2.section{font-family:Georgia,"Times New Roman",serif;font-weight:700}
+  .filters button{
+    box-shadow:0 2px 8px rgba(7,29,52,.07); padding:9px 17px;
+  }
+  .filters button:hover{border-color:var(--navy)}
+  .filters button[aria-pressed="true"]{
+    background:linear-gradient(145deg,#0d2c4e,var(--navy-deep));
+  }
+  .news article{padding:24px 12px;margin:0 -12px;border-radius:12px}
+  .news article:hover{background:var(--card)}
+  .badge{
+    border-radius:12px; box-shadow:0 8px 18px rgba(7,29,52,.22);
+    text-shadow:0 1px 2px rgba(0,0,0,.25);
+  }
+  .t-btc{background:linear-gradient(145deg,#ffb04d,#e07f0a)}
+  .t-sec{background:linear-gradient(145deg,#546e7a,#263238)}
+  .t-reg{background:linear-gradient(145deg,#1e88e5,#0d47a1)}
+  .t-etf{background:linear-gradient(145deg,#8e24aa,#4a148c)}
+  .t-alt{background:linear-gradient(145deg,#00acc1,#006064)}
+  .news h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:23px}
+
+  /* Lateral */
+  aside.recent{
+    top:72px; background:var(--card); border:1px solid var(--line);
+    border-radius:14px; padding:0 20px 8px; overflow:hidden;
+    box-shadow:0 14px 36px rgba(7,29,52,.1);
+  }
+  .recent-tabs{margin:0 -20px;background:linear-gradient(90deg,var(--navy-deep),#0d2c4e)}
+  aside.recent h2{font-family:Georgia,"Times New Roman",serif}
+  .thumb{border-radius:8px;box-shadow:0 5px 12px rgba(7,29,52,.18)}
+
+  /* Pie y banner */
+  footer{
+    background:linear-gradient(180deg,#0a2140,var(--navy-deep));
+    border-top:4px solid var(--orange);
+  }
+  .cookie-banner{border-radius:16px}
+  .cookie-actions button{border-radius:10px}
+
+  @media (max-width:760px){
+    .wrap{padding:0 16px}
+    .ticker .btc{margin-left:0}
+    nav.sections a{font-size:12.5px;padding:12px 9px}
+    .layout{gap:8px}
+    aside.recent{top:auto}
+    .news article{padding:22px 4px;margin:0 -4px}
+  }
 </style>
 </head>
 <body class="banner-open">
@@ -345,7 +558,8 @@
     <div class="chart-head">
       <h2>Bitcoin en directo</h2>
       <span class="pair">BTC / USD</span>
-      <span class="live-note">Se actualiza solo; puedes cambiar el marco temporal en el gráfico</span>
+      <span class="chart-price">45.951&nbsp;$ <span class="down">▼ 4,0&nbsp;% hoy</span></span>
+      <span class="live-note">Se actualiza solo; cambia el marco temporal (1D, 5D, 1M…) en el propio gráfico</span>
     </div>
     <div class="chart-frame">
       <div class="chart-fallback" id="chart-fallback">
@@ -353,7 +567,13 @@
       </div>
       <div class="tradingview-widget-container" id="tv-chart"></div>
     </div>
-    <p class="chart-source">Gráfico en directo de TradingView (BTC/USD). Debajo tienes las noticias del día.</p>
+    <dl class="chart-stats">
+      <div><dt>Máximo de hoy</dt><dd>48.042&nbsp;$</dd></div>
+      <div><dt>Mínimo de hoy</dt><dd>45.649&nbsp;$</dd></div>
+      <div><dt>Apertura</dt><dd>47.863&nbsp;$</dd></div>
+      <div><dt>Valor total (cap.)</dt><dd>930.480&nbsp;M$</dd></div>
+    </dl>
+    <p class="chart-source">Gráfico en directo de TradingView (BTC/USD, velas y volumen). El precio y los datos de la franja son de la edición de hoy a las 16:13 (hora peninsular). Debajo tienes las noticias del día.</p>
   </section>
 
   <div class="layout">
@@ -596,22 +816,50 @@
     var box = document.getElementById('tv-chart');
     var fallback = document.getElementById('chart-fallback');
     var fallbackText = document.getElementById('chart-fallback-text');
-    var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-
     var widget = document.createElement('div');
     widget.className = 'tradingview-widget-container__widget';
     box.appendChild(widget);
 
+    // Tema oscuro siempre: contraste fuerte, velas verde/rojo bien visibles
     var config = {
       autosize: true,
       symbol: 'BITSTAMP:BTCUSD',
       interval: '60',
+      range: '5D',
       timezone: 'Europe/Madrid',
-      theme: dark ? 'dark' : 'light',
+      theme: 'dark',
       style: '1',
       locale: 'es',
       allow_symbol_change: false,
       calendar: false,
+      hide_top_toolbar: false,
+      hide_side_toolbar: false,
+      hide_legend: false,
+      hide_volume: false,
+      withdateranges: true,
+      details: false,
+      hotlist: false,
+      save_image: false,
+      backgroundColor: 'rgba(11, 18, 32, 1)',
+      gridColor: 'rgba(148, 178, 214, 0.12)',
+      overrides: {
+        'paneProperties.background': '#0b1220',
+        'paneProperties.backgroundType': 'solid',
+        'paneProperties.vertGridProperties.color': 'rgba(148, 178, 214, 0.10)',
+        'paneProperties.horzGridProperties.color': 'rgba(148, 178, 214, 0.10)',
+        'scalesProperties.textColor': '#b9c9dc',
+        'scalesProperties.lineColor': 'rgba(148, 178, 214, 0.25)',
+        'mainSeriesProperties.candleStyle.upColor': '#16c784',
+        'mainSeriesProperties.candleStyle.downColor': '#ea3943',
+        'mainSeriesProperties.candleStyle.borderUpColor': '#16c784',
+        'mainSeriesProperties.candleStyle.borderDownColor': '#ea3943',
+        'mainSeriesProperties.candleStyle.wickUpColor': '#16c784',
+        'mainSeriesProperties.candleStyle.wickDownColor': '#ea3943'
+      },
+      studies_overrides: {
+        'volume.volume.color.0': 'rgba(234, 57, 67, 0.55)',
+        'volume.volume.color.1': 'rgba(22, 199, 132, 0.55)'
+      },
       support_host: 'https://www.tradingview.com'
     };
     var script = document.createElement('script');
