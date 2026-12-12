@@ -404,9 +404,11 @@
         <option value="todo">Todo</option>
         <option value="ofertas">Recomendados</option>
         <option value="herramientas">Herramientas</option>
+        <option value="navajas">Navajas y multiherramientas</option>
+        <option value="electricidad">Electricidad</option>
         <option value="mantenimiento">Mantenimiento</option>
       </select>
-      <input id="buscador" type="search" placeholder="Buscar en Bricolaje Práctico: WD-40, Knipex, Victorinox…" aria-label="Buscar en la tienda" />
+      <input id="buscador" type="search" placeholder="Buscar en Bricolaje Práctico: WD-40, Knipex, Victorinox, Fluke…" aria-label="Buscar en la tienda" />
       <button type="submit" aria-label="Buscar">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <circle cx="10.5" cy="10.5" r="7" stroke="#131921" stroke-width="2.6"/>
@@ -422,6 +424,8 @@
     <button type="button" class="chip" data-cat="todo" aria-pressed="true">☰ Todo</button>
     <button type="button" class="chip chip-ofertas" data-cat="ofertas" aria-pressed="false"><span class="punto" aria-hidden="true">●</span> Recomendados</button>
     <button type="button" class="chip" data-cat="herramientas" aria-pressed="false">Herramientas</button>
+    <button type="button" class="chip" data-cat="navajas" aria-pressed="false">Navajas y multiherramientas</button>
+    <button type="button" class="chip" data-cat="electricidad" aria-pressed="false">Electricidad</button>
     <button type="button" class="chip" data-cat="mantenimiento" aria-pressed="false">Mantenimiento</button>
     <span class="cats-derecha">Arreglos de casa, sin rodeos</span>
   </div>
@@ -442,12 +446,12 @@
   </section>
 
   <h1 id="productos-titulo">Herramientas y recambios para arreglos de casa</h1>
-  <p class="lede">Cuatro clásicos de los arreglos de casa, con <strong>foto del producto de verdad</strong>, no una foto parecida.
+  <p class="lede">Veinte clásicos de los arreglos de casa, con <strong>foto del producto de verdad</strong>, no una foto parecida.
   Pincha <strong>«Ver la oferta aquí»</strong> y seguirás en nuestra página, con la ficha completa.
   Solo desde esa ficha, si decides comprar, pasarás a Amazon.</p>
 
   <section class="grid" id="rejilla" aria-label="Productos">
-    <article class="card" data-cat="mantenimiento" data-oferta="si" data-buscar="wd-40 wd40 lubricante bisagra cerradura oxido spray aflojatodo">
+    <article class="card" data-cat="mantenimiento" data-oferta="si" data-buscar="wd-40 wd40 lubricante bisagra cerradura oxido spray">
       <span class="badge-oferta">Recomendado</span>
       <button type="button" class="card-photo" data-detalle="wd40-doble-accion" aria-label="Ver la ficha de WD-40 Producto Multi-Uso Doble Acción, spray 400 ml"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WD-40_Smart_Straw.JPG/960px-WD-40_Smart_Straw.JPG" alt="Bote de WD-40 Producto Multi-Uso con cánula Doble Acción" loading="lazy" /></button>
       <div class="card-body">
@@ -461,7 +465,7 @@
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="knipex tenaza llave alicate tuerca racor grifo fontaneria">
+    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="knipex tenaza llave mini tuerca racor">
       <span class="badge-oferta">Recomendado</span>
       <button type="button" class="card-photo" data-detalle="knipex-8603125" aria-label="Ver la ficha de Knipex mini-tenaza llave 86 03 125, 125 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Knipex_Zangenschl%C3%BCssel-8894.jpg/960px-Knipex_Zangenschl%C3%BCssel-8894.jpg" alt="Mini-tenaza llave Knipex 86 03 125 de 125 mm" loading="lazy" /></button>
       <div class="card-body">
@@ -475,10 +479,38 @@
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="victorinox mountaineer navaja suiza multiherramienta bolsillo">
-      <button type="button" class="card-photo" data-detalle="victorinox-mountaineer" aria-label="Ver la ficha de Victorinox Mountaineer, navaja suiza de 18 funciones, 91 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Swiss_army_knife_closed_20050612.jpg/960px-Swiss_army_knife_closed_20050612.jpg" alt="Navaja suiza Victorinox Mountaineer roja cerrada" loading="lazy" /></button>
+    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="knipex tenaza llave 180 tuerca racor grifo">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="knipex-8603180" aria-label="Ver la ficha de Knipex tenaza llave 86 03 180, 180 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Knipex_Zangenschl%C3%BCssel-8890.jpg/960px-Knipex_Zangenschl%C3%BCssel-8890.jpg" alt="Tenaza llave Knipex 86 03 180 de 180 mm" loading="lazy" /></button>
       <div class="card-body">
         <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="knipex-8603180">Knipex tenaza llave 86 03 180, 180 mm</button></h2>
+        <p class="use">La hermana mayor de la mini: tuercas y racores hasta 40 mm sin marcar el cromado.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="knipex-8603180">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="navajas" data-oferta="si" data-buscar="victorinox swiss champ navaja suiza alicates">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="victorinox-swiss-champ" aria-label="Ver la ficha de Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg" alt="Navaja suiza Victorinox Swiss Champ con todas las herramientas abiertas" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Navajas y multiherramientas</span>
+        <h2><button type="button" data-detalle="victorinox-swiss-champ">Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm</button></h2>
+        <p class="use">La Victorinox más completa de bolsillo: alicates, tijeras, lupa, sierras, destornilladores y mucho más.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-swiss-champ">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="navajas" data-oferta="no" data-buscar="victorinox mountaineer navaja suiza">
+      <button type="button" class="card-photo" data-detalle="victorinox-mountaineer" aria-label="Ver la ficha de Victorinox Mountaineer, navaja suiza de 18 funciones, 91 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Swiss_army_knife_closed_20050612.jpg/960px-Swiss_army_knife_closed_20050612.jpg" alt="Navaja suiza Victorinox Mountaineer roja cerrada" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Navajas y multiherramientas</span>
         <h2><button type="button" data-detalle="victorinox-mountaineer">Victorinox Mountaineer, navaja suiza de 18 funciones, 91 mm</button></h2>
         <p class="use">La navaja suiza de bolsillo para llevar siempre encima: hoja, tijeras, destornilladores, lima y sacacorchos.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
@@ -488,15 +520,201 @@
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="victorinox swiss champ navaja suiza multiherramienta alicates">
-      <button type="button" class="card-photo" data-detalle="victorinox-swiss-champ" aria-label="Ver la ficha de Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg" alt="Navaja suiza Victorinox Swiss Champ con todas las herramientas abiertas" loading="lazy" /></button>
+    <article class="card" data-cat="navajas" data-oferta="no" data-buscar="victorinox huntsman navaja suiza tijeras sierra">
+      <button type="button" class="card-photo" data-detalle="victorinox-huntsman" aria-label="Ver la ficha de Victorinox Huntsman roja, navaja suiza de 15 funciones, 91 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/My_swiss_army_knife.JPG/960px-My_swiss_army_knife.JPG" alt="Navaja suiza Victorinox Huntsman roja" loading="lazy" /></button>
       <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="victorinox-swiss-champ">Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm</button></h2>
-        <p class="use">La Victorinox más completa de bolsillo: alicates, tijeras, lupa, sierras, destornilladores y mucho más.</p>
+        <span class="cat">Navajas y multiherramientas</span>
+        <h2><button type="button" data-detalle="victorinox-huntsman">Victorinox Huntsman roja, navaja suiza de 15 funciones, 91 mm</button></h2>
+        <p class="use">La navaja suiza de cajón: hoja, tijeras, sierra de madera y sacacorchos para casa y campo.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-swiss-champ">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-huntsman">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="navajas" data-oferta="no" data-buscar="victorinox farmer alox navaja suiza aluminio">
+      <button type="button" class="card-photo" data-detalle="victorinox-farmer-x" aria-label="Ver la ficha de Victorinox Farmer X Alox plateada, navaja suiza de 10 funciones, 93 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2021030603_Victorinox_Alox_Farmer_X_geoeffnet_2021.jpg/960px-2021030603_Victorinox_Alox_Farmer_X_geoeffnet_2021.jpg" alt="Navaja suiza Victorinox Farmer X Alox plateada abierta" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Navajas y multiherramientas</span>
+        <h2><button type="button" data-detalle="victorinox-farmer-x">Victorinox Farmer X Alox plateada, navaja suiza de 10 funciones, 93 mm</button></h2>
+        <p class="use">Cachas de aluminio y sierra de madera: la Victorinox dura para jardín y bricolaje ligero.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-farmer-x">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="navajas" data-oferta="si" data-buscar="opinel navaja carbono haya virobloc">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="opinel-8-carbone" aria-label="Ver la ficha de Opinel Nº8 Carbone, navaja plegable de hoja de carbono y mango de haya"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/113080_N08_HETRE_CARBONE_semi-pli%C3%A9_HD.jpg/960px-113080_N08_HETRE_CARBONE_semi-pli%C3%A9_HD.jpg" alt="Navaja Opinel Nº8 Carbone con mango de haya semiabierta" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Navajas y multiherramientas</span>
+        <h2><button type="button" data-detalle="opinel-8-carbone">Opinel Nº8 Carbone, navaja plegable de hoja de carbono y mango de haya</button></h2>
+        <p class="use">La navaja francesa de siempre: corte finísimo para fruta, queso, cuerda y cartón.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="opinel-8-carbone">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="navajas" data-oferta="si" data-buscar="leatherman skeletool cx alicates multiherramienta">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="leatherman-skeletool-cx" aria-label="Ver la ficha de Leatherman Skeletool CX, multiherramienta ligera de 7 funciones"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman_Skeletool_CX_%2848710366323%29.jpg/960px-Leatherman_Skeletool_CX_%2848710366323%29.jpg" alt="Multiherramienta Leatherman Skeletool CX" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Navajas y multiherramientas</span>
+        <h2><button type="button" data-detalle="leatherman-skeletool-cx">Leatherman Skeletool CX, multiherramienta ligera de 7 funciones</button></h2>
+        <p class="use">Alicates, navaja de buen acero y portapuntas en 142 gramos: la multiherramienta de diario.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="leatherman-skeletool-cx">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="navajas" data-oferta="no" data-buscar="leatherman micra llavero tijeras multiherramienta">
+      <button type="button" class="card-photo" data-detalle="leatherman-micra" aria-label="Ver la ficha de Leatherman Micra, multiherramienta llavero de 10 funciones"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman-Micra.jpg/960px-Leatherman-Micra.jpg" alt="Multiherramienta llavero Leatherman Micra" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Navajas y multiherramientas</span>
+        <h2><button type="button" data-detalle="leatherman-micra">Leatherman Micra, multiherramienta llavero de 10 funciones</button></h2>
+        <p class="use">Tijeras, navaja y destornilladores en el llavero: 51 gramos que siempre van encima.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="leatherman-micra">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="navajas" data-oferta="no" data-buscar="victorinox swisscard lite tarjeta linterna lupa">
+      <button type="button" class="card-photo" data-detalle="victorinox-swisscard-lite" aria-label="Ver la ficha de Victorinox SwissCard Lite, multiherramienta tamaño tarjeta con linterna y lupa"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Victorinox_SwissCard_Lite%2C_Oude_Pekela_%282019%29_01.jpg/960px-Victorinox_SwissCard_Lite%2C_Oude_Pekela_%282019%29_01.jpg" alt="Multiherramienta Victorinox SwissCard Lite" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Navajas y multiherramientas</span>
+        <h2><button type="button" data-detalle="victorinox-swisscard-lite">Victorinox SwissCard Lite, multiherramienta tamaño tarjeta con linterna y lupa</button></h2>
+        <p class="use">13 funciones en una tarjeta: para la cartera o el cajón de la entrada.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-swisscard-lite">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="ifixit kit precision movil portatil consola destornillador">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="ifixit-pro-tech" aria-label="Ver la ficha de iFixit Pro Tech Toolkit, kit de precisión de 64 puntas"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/IFixit_Pro_Tech_Toolkit_20220418_HOF00841_RAW-Export_20220421002186corr.png/960px-IFixit_Pro_Tech_Toolkit_20220418_HOF00841_RAW-Export_20220421002186corr.png" alt="Kit de precisión iFixit Pro Tech Toolkit con sus componentes" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="ifixit-pro-tech">iFixit Pro Tech Toolkit, kit de precisión de 64 puntas</button></h2>
+        <p class="use">Para abrir móviles, portátiles, consolas y mandos sin cargarte los tornillos especiales.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="ifixit-pro-tech">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="electricidad" data-oferta="si" data-buscar="fluke 115 multimetro corriente electricidad">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="fluke-115" aria-label="Ver la ficha de Fluke 115 multímetro digital True RMS, CAT III 600 V"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fluke_115_multimeter.jpg/960px-Fluke_115_multimeter.jpg" alt="Multímetro digital Fluke 115" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Electricidad</span>
+        <h2><button type="button" data-detalle="fluke-115">Fluke 115 multímetro digital True RMS, CAT III 600 V</button></h2>
+        <p class="use">El multímetro de los electricistas: comprobar corriente y averías con seguridad.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="fluke-115">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="electricidad" data-oferta="no" data-buscar="knipex alicate corte diagonal vde electricista cable">
+      <button type="button" class="card-photo" data-detalle="knipex-corte-vde" aria-label="Ver la ficha de Knipex alicate de corte diagonal VDE 70 06 180, aislado 1000 V"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/KNIPEX_7006180.JPG/960px-KNIPEX_7006180.JPG" alt="Alicate de corte diagonal Knipex VDE 70 06 180" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Electricidad</span>
+        <h2><button type="button" data-detalle="knipex-corte-vde">Knipex alicate de corte diagonal VDE 70 06 180, aislado 1000 V</button></h2>
+        <p class="use">El alicate de corte de electricista: cables y alambres con mangos aislados VDE.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="knipex-corte-vde">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="knipex cobolt cortabulones tornillo alambre">
+      <button type="button" class="card-photo" data-detalle="knipex-cobolt" aria-label="Ver la ficha de Knipex CoBolt cortabulones compacto 71 01 200, 200 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Knipex_CoBolt_Kompakt-Bolzenschneider-8887.jpg/960px-Knipex_CoBolt_Kompakt-Bolzenschneider-8887.jpg" alt="Cortabulones compacto Knipex CoBolt 71 01 200" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="knipex-cobolt">Knipex CoBolt cortabulones compacto 71 01 200, 200 mm</button></h2>
+        <p class="use">Corta tornillos, clavos y alambre grueso donde unos alicates normales no tienen fuerza.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="knipex-cobolt">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="stanley cuter 99e carton caja hoja">
+      <button type="button" class="card-photo" data-detalle="stanley-99e" aria-label="Ver la ficha de Stanley cúter clásico 99E retráctil, cuerpo de zinc (10-099)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Stanley_99E_Utility_Knife.jpg/960px-Stanley_99E_Utility_Knife.jpg" alt="Cúter clásico Stanley 99E" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="stanley-99e">Stanley cúter clásico 99E retráctil, cuerpo de zinc (10-099)</button></h2>
+        <p class="use">El cúter metálico de siempre para cajas, cartón, moqueta y plástico.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="stanley-99e">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="crescent llave ajustable inglesa tuerca grifo">
+      <button type="button" class="card-photo" data-detalle="crescent-8" aria-label="Ver la ficha de Crescent llave ajustable de 8 pulgadas cromada (AC28VS)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Crescent_adjustable_wrench.jpg/960px-Crescent_adjustable_wrench.jpg" alt="Llave ajustable Crescent de 8 pulgadas cromada" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="crescent-8">Crescent llave ajustable de 8 pulgadas cromada (AC28VS)</button></h2>
+        <p class="use">La llave inglesa original: tuercas de grifería y tornillería variada sin juego completo.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="crescent-8">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="estwing maza martillo cincel albanileria">
+      <button type="button" class="card-photo" data-detalle="estwing-3lb" aria-label="Ver la ficha de Estwing maza de perforación de 3 lb, acero forjado en una pieza (B3-3LB)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Estwing_3-lb._drilling_hammer.jpg/960px-Estwing_3-lb._drilling_hammer.jpg" alt="Maza de perforación Estwing de 3 libras" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="estwing-3lb">Estwing maza de perforación de 3 lb, acero forjado en una pieza (B3-3LB)</button></h2>
+        <p class="use">Maza corta de una mano para cinceles, punteros y demolición ligera.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="estwing-3lb">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="maglite mini linterna aa aluminio">
+      <button type="button" class="card-photo" data-detalle="mini-maglite-aa" aria-label="Ver la ficha de Mini Maglite AA clásica negra con funda (M2A01H)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/4xcolor_mini_maglite_20050614.jpg/960px-4xcolor_mini_maglite_20050614.jpg" alt="Linterna Mini Maglite AA en varios colores" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="mini-maglite-aa">Mini Maglite AA clásica negra con funda (M2A01H)</button></h2>
+        <p class="use">La linterna de aluminio de siempre, con enfoque giratorio y bombilla de repuesto en la tapa.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="mini-maglite-aa">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="mantenimiento" data-oferta="no" data-buscar="eneloop pro pilas recargables aa panasonic">
+      <button type="button" class="card-photo" data-detalle="eneloop-pro-aa" aria-label="Ver la ficha de Panasonic Eneloop Pro AA recargables, paquete de 4 (BK-3HCDE)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Panasonic_Eneloop_Pro_AA_batteries_BK-3HCDE.jpg/960px-Panasonic_Eneloop_Pro_AA_batteries_BK-3HCDE.jpg" alt="Cuatro pilas recargables Panasonic Eneloop Pro AA" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Mantenimiento</span>
+        <h2><button type="button" data-detalle="eneloop-pro-aa">Panasonic Eneloop Pro AA recargables, paquete de 4 (BK-3HCDE)</button></h2>
+        <p class="use">Pilas AA recargables de las buenas: mandos, linternas y flashes sin comprar alcalinas.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="eneloop-pro-aa">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
@@ -577,8 +795,7 @@
   Bricolaje Práctico · Herramientas y recambios para arreglos de casa.
   Como Afiliado de Amazon, gano con las compras que cumplan los requisitos.
   Los precios y la disponibilidad se confirman en Amazon antes de pagar.
-  Fotos de producto de Wikimedia Commons: WD-40, ZooFari (CC BY); Knipex 86 03 125, © Raimond Spekking (CC BY-SA 4.0);
-  Victorinox Mountaineer, Bergsten (dominio público); Victorinox Swiss Champ, VSchagow (CC BY-SA 4.0).
+  Fotos de producto de Wikimedia Commons con licencia libre; el autor y la licencia de cada foto van en su ficha.
   Las marcas pertenecen a sus propietarios; se nombran solo para identificar cada producto.
 </footer>
 
@@ -668,8 +885,49 @@
       "credito": "Foto del producto: © Raimond Spekking, vía Wikimedia Commons (CC BY-SA 4.0).",
       "url": "https://www.amazon.es/dp/B00I8N282O/?tag=bricolajeprac-21"
     },
-    "victorinox-mountaineer": {
+    "knipex-8603180": {
       "cat": "Herramientas",
+      "titulo": "Knipex tenaza llave 86 03 180, 180 mm",
+      "uso": "La hermana mayor de la mini: tuercas y racores hasta 40 mm sin marcar el cromado.",
+      "consejo": "Para grifería y latiguillos es ideal: boca plana y paralela, aprieta sin comerse las caras.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Knipex_Zangenschl%C3%BCssel-8890.jpg/960px-Knipex_Zangenschl%C3%BCssel-8890.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Knipex_Zangenschl%C3%BCssel-8890.jpg/960px-Knipex_Zangenschl%C3%BCssel-8890.jpg"
+      ],
+      "descripcion": "La tenaza llave Knipex 86 03 180 es la versión de 180 mm de la famosa llave-alicate: mordazas lisas y paralelas que aprietan tuercas y racores de hasta 40 mm sin marcar cromados ni caras planas, con 15 posiciones de ajuste por botón y acabado cromado con mangos recubiertos. Sustituye a un juego de llaves fijas y a la llave inglesa, y en fontanería —grifos, latiguillos, sifones— trabaja donde una tenaza normal dejaría marca. Herramienta profesional de las que duran toda la vida.",
+      "alt": "Tenaza llave Knipex 86 03 180 de 180 mm",
+      "lista": [
+        "180 mm, tuercas hasta 40 mm, 15 posiciones de ajuste",
+        "Mordazas lisas y paralelas: no marca el cromado",
+        "Acabado cromado, mangos recubiertos de plástico"
+      ],
+      "oferta": true,
+      "credito": "Foto del producto: © Raimond Spekking, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B000Y03968/?tag=bricolajeprac-21"
+    },
+    "victorinox-swiss-champ": {
+      "cat": "Navajas y multiherramientas",
+      "titulo": "Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm",
+      "uso": "La Victorinox más completa de bolsillo: alicates, tijeras, lupa, sierras, destornilladores y mucho más.",
+      "consejo": "Es más gruesa que una navaja normal: para llevar en la caja de herramientas o en la mochila va perfecta; en el bolsillo del pantalón se nota.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2021051304_Vier_Werkzeuge_Oberseite_Swiss_Champ_2021.jpg/960px-2021051304_Vier_Werkzeuge_Oberseite_Swiss_Champ_2021.jpg"
+      ],
+      "descripcion": "La Swiss Champ es el modelo grande de Victorinox en formato bolsillo: 91 mm cerrada y 33 funciones. Además de hojas, tijeras, sacacorchos y destornilladores planos y Phillips, trae alicates multiuso con cortaalambres, lupa, sierra de madera, sierra y lima de metal, cincel, regla, bolígrafo, pinzas y palillo. Es, en pequeño, media caja de herramientas: para tener en casa, en el coche o en la mochila de los arreglos y no quedarse tirado por una tontería. Fabricada en Suiza, con la calidad de siempre de la marca.",
+      "alt": "Navaja suiza Victorinox Swiss Champ con todas las herramientas abiertas",
+      "lista": [
+        "33 funciones, 91 mm cerrada",
+        "Alicates multiuso, tijeras, lupa y sierras de madera y metal",
+        "Destornilladores planos y Phillips, cincel y bolígrafo"
+      ],
+      "oferta": true,
+      "credito": "Fotos del producto: VSchagow, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B0001GS19U/?tag=bricolajeprac-21"
+    },
+    "victorinox-mountaineer": {
+      "cat": "Navajas y multiherramientas",
       "titulo": "Victorinox Mountaineer, navaja suiza de 18 funciones, 91 mm",
       "uso": "La navaja suiza de bolsillo para llevar siempre encima: hoja, tijeras, destornilladores, lima y sacacorchos.",
       "consejo": "No sustituye a la caja de herramientas, pero para abrir, cortar, apretar un tornillo flojo y salir del paso es la que siempre va encima.",
@@ -688,26 +946,305 @@
       "credito": "Foto del producto: Bergsten, vía Wikimedia Commons (dominio público).",
       "url": "https://www.amazon.es/dp/B0001P1580/?tag=bricolajeprac-21"
     },
-    "victorinox-swiss-champ": {
-      "cat": "Herramientas",
-      "titulo": "Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm",
-      "uso": "La Victorinox más completa de bolsillo: alicates, tijeras, lupa, sierras, destornilladores y mucho más.",
-      "consejo": "Es más gruesa que una navaja normal: para llevar en la caja de herramientas o en la mochila va perfecta; en el bolsillo del pantalón se nota.",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg",
+    "victorinox-huntsman": {
+      "cat": "Navajas y multiherramientas",
+      "titulo": "Victorinox Huntsman roja, navaja suiza de 15 funciones, 91 mm",
+      "uso": "La navaja suiza de cajón: hoja, tijeras, sierra de madera y sacacorchos para casa y campo.",
+      "consejo": "En la foto se ven una cadena y un clip junto a la navaja; no vienen incluidos, es solo la foto.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/My_swiss_army_knife.JPG/960px-My_swiss_army_knife.JPG",
       "fotos": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2021051304_Vier_Werkzeuge_Oberseite_Swiss_Champ_2021.jpg/960px-2021051304_Vier_Werkzeuge_Oberseite_Swiss_Champ_2021.jpg"
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/My_swiss_army_knife.JPG/960px-My_swiss_army_knife.JPG"
       ],
-      "descripcion": "La Swiss Champ es el modelo grande de Victorinox en formato bolsillo: 91 mm cerrada y 33 funciones. Además de hojas, tijeras, sacacorchos y destornilladores planos y Phillips, trae alicates multiuso con cortaalambres, lupa, sierra de madera, sierra y lima de metal, cincel, regla, bolígrafo, pinzas y palillo. Es, en pequeño, media caja de herramientas: para tener en casa, en el coche o en la mochila de los arreglos y no quedarse tirado por una tontería. Fabricada en Suiza, con la calidad de siempre de la marca.",
-      "alt": "Navaja suiza Victorinox Swiss Champ con todas las herramientas abiertas",
+      "descripcion": "La Huntsman es una de las Victorinox más vendidas de 91 mm: 15 funciones con hoja grande y pequeña, tijeras, sierra para madera, sacacorchos, abrelatas y abrebotellas con destornilladores de 3 y 6 mm, punzón, pinzas y palillo, con las cachas rojas de siempre y 97 gramos de peso. Es la navaja para dejar en el cajón de la cocina o llevar de excursión: abre paquetes y botellas, corta cuerda y cartón, sierra una ramita y aprieta el tornillo flojo sin sacar la caja de herramientas.",
+      "alt": "Navaja suiza Victorinox Huntsman roja",
       "lista": [
-        "33 funciones, 91 mm cerrada",
-        "Alicates multiuso, tijeras, lupa y sierras de madera y metal",
-        "Destornilladores planos y Phillips, cincel y bolígrafo"
+        "15 funciones, 91 mm cerrada, 97 g",
+        "Hoja grande y pequeña, tijeras y sierra para madera",
+        "Sacacorchos, destornilladores, pinzas y palillo"
       ],
       "oferta": false,
-      "credito": "Fotos del producto: VSchagow, vía Wikimedia Commons (CC BY-SA 4.0).",
-      "url": "https://www.amazon.es/dp/B0001GS19U/?tag=bricolajeprac-21"
+      "credito": "Foto del producto: Biso, vía Wikimedia Commons (dominio público).",
+      "url": "https://www.amazon.es/dp/B0001P151W/?tag=bricolajeprac-21"
+    },
+    "victorinox-farmer-x": {
+      "cat": "Navajas y multiherramientas",
+      "titulo": "Victorinox Farmer X Alox plateada, navaja suiza de 10 funciones, 93 mm",
+      "uso": "Cachas de aluminio y sierra de madera: la Victorinox dura para jardín y bricolaje ligero.",
+      "consejo": "Al no llevar sacacorchos ni pinzas, es más fina y dura; para el campo es de las mejores.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2021030603_Victorinox_Alox_Farmer_X_geoeffnet_2021.jpg/960px-2021030603_Victorinox_Alox_Farmer_X_geoeffnet_2021.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2021030603_Victorinox_Alox_Farmer_X_geoeffnet_2021.jpg/960px-2021030603_Victorinox_Alox_Farmer_X_geoeffnet_2021.jpg"
+      ],
+      "descripcion": "La Farmer X Alox cambia las cachas de plástico por aluminio anodizado plateado, más duro y fino, y reúne 10 funciones en 93 mm: hoja grande, tijeras, sierra para madera, abrelatas y abrebotellas con destornilladores de 3 y 7 mm, pelacables y punzón. No lleva sacacorchos, pinzas ni palillo, y a cambio aguanta mucho mejor el trato duro. Para jardín, campo y bricolaje ligero —podar una ramita, cortar bridas y cuerda, abrir latas— es una herramienta de bolsillo para años.",
+      "alt": "Navaja suiza Victorinox Farmer X Alox plateada abierta",
+      "lista": [
+        "10 funciones, 93 mm, cachas Alox de aluminio",
+        "Hoja grande, tijeras y sierra para madera",
+        "Destornilladores de 3 y 7 mm y pelacables"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: VSchagow, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B086MKH3NZ/?tag=bricolajeprac-21"
+    },
+    "opinel-8-carbone": {
+      "cat": "Navajas y multiherramientas",
+      "titulo": "Opinel Nº8 Carbone, navaja plegable de hoja de carbono y mango de haya",
+      "uso": "La navaja francesa de siempre: corte finísimo para fruta, queso, cuerda y cartón.",
+      "consejo": "La hoja de carbono se oxida si se guarda mojada: sécala tras usarla y échale una gota de aceite de vez en cuando. Nada de lavavajillas.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/113080_N08_HETRE_CARBONE_semi-pli%C3%A9_HD.jpg/960px-113080_N08_HETRE_CARBONE_semi-pli%C3%A9_HD.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/113080_N08_HETRE_CARBONE_semi-pli%C3%A9_HD.jpg/960px-113080_N08_HETRE_CARBONE_semi-pli%C3%A9_HD.jpg"
+      ],
+      "descripcion": "La Opinel Nº8 es un clásico francés desde hace más de un siglo: hoja de acero al carbono XC90 de 8,5 cm, mango de madera de haya barnizada y apenas 45 gramos. La hoja de carbono corta como una navaja de afeitar y se reafila muy fácil, y el anillo Virobloc bloquea la hoja tanto abierta como cerrada para que no se cierre en los dedos. Para cocina, picnic y campo es perfecta; solo pide secarla bien después de usarla para que el carbono no se oxide.",
+      "alt": "Navaja Opinel Nº8 Carbone con mango de haya semiabierta",
+      "lista": [
+        "Hoja de acero al carbono XC90 de 8,5 cm",
+        "Mango de haya barnizada, unos 45 g",
+        "Anillo de seguridad Virobloc, bloquea abierta y cerrada"
+      ],
+      "oferta": true,
+      "credito": "Foto del producto: Opinelofficiel, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B002SCUO04/?tag=bricolajeprac-21"
+    },
+    "leatherman-skeletool-cx": {
+      "cat": "Navajas y multiherramientas",
+      "titulo": "Leatherman Skeletool CX, multiherramienta ligera de 7 funciones",
+      "uso": "Alicates, navaja de buen acero y portapuntas en 142 gramos: la multiherramienta de diario.",
+      "consejo": "Las puntas son planas especiales de Leatherman; guarda las de repuesto en el propio mango.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman_Skeletool_CX_%2848710366323%29.jpg/960px-Leatherman_Skeletool_CX_%2848710366323%29.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman_Skeletool_CX_%2848710366323%29.jpg/960px-Leatherman_Skeletool_CX_%2848710366323%29.jpg"
+      ],
+      "descripcion": "La Skeletool CX es la Leatherman minimalista: 7 funciones en 142 gramos, con alicates de punta fina, cortadores de alambre, navaja recta de acero 154CM con bloqueo y apertura a una mano, portapuntas grande para puntas intercambiables y mosquetón que también abre botellas, con clip de bolsillo extraíble. Como multiherramienta principal del cajón o del bolsillo sirve para montar muebles, cortar cables y apretar tornillos sin cargar una herramienta grande.",
+      "alt": "Multiherramienta Leatherman Skeletool CX",
+      "lista": [
+        "7 funciones, 142 g, clip de bolsillo",
+        "Hoja de acero 154CM con bloqueo, apertura a una mano",
+        "Alicates, cortadores y portapuntas intercambiable"
+      ],
+      "oferta": true,
+      "credito": "Foto del producto: Olgierd, vía Wikimedia Commons (CC BY 2.0).",
+      "url": "https://www.amazon.es/dp/B001MX7PLG/?tag=bricolajeprac-21"
+    },
+    "leatherman-micra": {
+      "cat": "Navajas y multiherramientas",
+      "titulo": "Leatherman Micra, multiherramienta llavero de 10 funciones",
+      "uso": "Tijeras, navaja y destornilladores en el llavero: 51 gramos que siempre van encima.",
+      "consejo": "Las tijeras son lo mejor de la Micra: para bridas, hilos y paquetes van perfectas.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman-Micra.jpg/960px-Leatherman-Micra.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman-Micra.jpg/960px-Leatherman-Micra.jpg"
+      ],
+      "descripcion": "La Leatherman Micra es la multiherramienta de llavero clásica: 10 funciones en 6,5 cm cerrada y 51 gramos de acero inoxidable, con tijeras con resorte como pieza principal, navaja, pinzas, lima de uñas, destornilladores y abrebotellas, y anilla para el llavero. Para los arreglos pequeños del día a día —cortar una brida, apretar un tornillo flojo, abrir un paquete— es la que siempre va encima y nunca estorba.",
+      "alt": "Multiherramienta llavero Leatherman Micra",
+      "lista": [
+        "10 herramientas en formato llavero, 51 g",
+        "Tijeras con resorte, navaja y destornilladores",
+        "Acero inoxidable, con anilla para llavero"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Picanox, vía Wikimedia Commons (CC0, dominio público).",
+      "url": "https://www.amazon.es/dp/B000JCN0FG/?tag=bricolajeprac-21"
+    },
+    "victorinox-swisscard-lite": {
+      "cat": "Navajas y multiherramientas",
+      "titulo": "Victorinox SwissCard Lite, multiherramienta tamaño tarjeta con linterna y lupa",
+      "uso": "13 funciones en una tarjeta: para la cartera o el cajón de la entrada.",
+      "consejo": "La linterna es pequeña, para una cerradura o leer algo; no sustituye a una linterna de verdad.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Victorinox_SwissCard_Lite%2C_Oude_Pekela_%282019%29_01.jpg/960px-Victorinox_SwissCard_Lite%2C_Oude_Pekela_%282019%29_01.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Victorinox_SwissCard_Lite%2C_Oude_Pekela_%282019%29_01.jpg/960px-Victorinox_SwissCard_Lite%2C_Oude_Pekela_%282019%29_01.jpg"
+      ],
+      "descripcion": "La SwissCard Lite mete 13 funciones en el tamaño de una tarjeta de crédito: 82 por 55 por 4 mm y 26 gramos. Trae linterna LED, lupa, tijeras, hoja pequeña tipo abrecartas, destornilladores planos de 3 y 5 mm y Phillips, pinzas, alfiler, bolígrafo presurizado y regla en centímetros y pulgadas. Para llevar en la cartera o dejar en el cajón de la entrada resuelve lo pequeño: abrir sobres y paquetes, apretar un tornillo, alumbrar una cerradura o leer la letra pequeña.",
+      "alt": "Multiherramienta Victorinox SwissCard Lite",
+      "lista": [
+        "13 funciones en 82 x 55 x 4 mm, 26 g",
+        "Linterna LED y lupa incluidas",
+        "Tijeras, destornilladores, bolígrafo y regla"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Donald Trung, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B0002IK7XU/?tag=bricolajeprac-21"
+    },
+    "ifixit-pro-tech": {
+      "cat": "Herramientas",
+      "titulo": "iFixit Pro Tech Toolkit, kit de precisión de 64 puntas",
+      "uso": "Para abrir móviles, portátiles, consolas y mandos sin cargarte los tornillos especiales.",
+      "consejo": "Haz una foto antes de desmontar y ordena los tornillos: en electrónica, el orden es media reparación.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/IFixit_Pro_Tech_Toolkit_20220418_HOF00841_RAW-Export_20220421002186corr.png/960px-IFixit_Pro_Tech_Toolkit_20220418_HOF00841_RAW-Export_20220421002186corr.png",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/IFixit_Pro_Tech_Toolkit_20220418_HOF00841_RAW-Export_20220421002186corr.png/960px-IFixit_Pro_Tech_Toolkit_20220418_HOF00841_RAW-Export_20220421002186corr.png"
+      ],
+      "descripcion": "El Pro Tech Toolkit de iFixit es el kit de referencia para reparar electrónica en casa: 64 puntas de precisión de acero S2 —incluidas pentalobe, tri-point, Torx de seguridad y gamebit, las que traen móviles, consolas y mandos—, herramientas de apertura, púas, ventosa, pinzas ESD y pulsera antiestática, todo en su estuche. Con esto se cambia una batería, una pantalla o un ventilador sin redondear tornillos ni marcar carcasas con un destornillador de cocina.",
+      "alt": "Kit de precisión iFixit Pro Tech Toolkit con sus componentes",
+      "lista": [
+        "64 puntas de precisión de acero S2",
+        "Herramientas de apertura, ventosa y púas incluidas",
+        "Pinzas ESD y pulsera antiestática, con estuche"
+      ],
+      "oferta": true,
+      "credito": "Foto del producto: PantheraLeo1359531, vía Wikimedia Commons (CC BY 4.0).",
+      "url": "https://www.amazon.es/dp/B0DZF4VL35/?tag=bricolajeprac-21"
+    },
+    "fluke-115": {
+      "cat": "Electricidad",
+      "titulo": "Fluke 115 multímetro digital True RMS, CAT III 600 V",
+      "uso": "El multímetro de los electricistas: comprobar corriente y averías con seguridad.",
+      "consejo": "Antes de medir, comprueba el multímetro en un enchufe que sepas que funciona. Y si no sabes, no toques: la corriente no avisa.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fluke_115_multimeter.jpg/960px-Fluke_115_multimeter.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fluke_115_multimeter.jpg/960px-Fluke_115_multimeter.jpg"
+      ],
+      "descripcion": "El Fluke 115 es el multímetro profesional de referencia para mantenimiento: medición True RMS de tensión y corriente alterna y continua hasta 600 V y 10 A, resistencia, continuidad con pitido, capacitancia y frecuencia, pantalla retroiluminada de 6000 cuentas y categoría de seguridad CAT III 600 V. Para comprobar si llega corriente a un enchufe, una lámpara o un electrodoméstico y localizar averías básicas es una herramienta de las que se compran una vez en la vida.",
+      "alt": "Multímetro digital Fluke 115",
+      "lista": [
+        "True RMS, hasta 600 V y 10 A, CAT III 600 V",
+        "Continuidad, resistencia, capacitancia y frecuencia",
+        "Pantalla retroiluminada de 6000 cuentas"
+      ],
+      "oferta": true,
+      "credito": "Foto del producto: J.C. Fields (Typhoon), vía Wikimedia Commons (CC BY-SA 3.0).",
+      "url": "https://www.amazon.es/dp/B00K17CMKS/?tag=bricolajeprac-21"
+    },
+    "knipex-corte-vde": {
+      "cat": "Electricidad",
+      "titulo": "Knipex alicate de corte diagonal VDE 70 06 180, aislado 1000 V",
+      "uso": "El alicate de corte de electricista: cables y alambres con mangos aislados VDE.",
+      "consejo": "Aunque sea VDE, corta siempre la corriente en el cuadro antes de tocar cables. El aislamiento es un seguro, no un permiso.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/KNIPEX_7006180.JPG/960px-KNIPEX_7006180.JPG",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/KNIPEX_7006180.JPG/960px-KNIPEX_7006180.JPG"
+      ],
+      "descripcion": "El alicate de corte diagonal Knipex 70 06 180 es el clásico de electricista: 180 mm, acabado cromado, filos de precisión templados por inducción que cortan alambre blando hasta 4 mm, semiduro hasta 3 mm y duro hasta 2,5 mm, y mangos aislados multicomponente con certificación VDE hasta 1000 V. Para cambiar una lámpara, un enchufe o un mecanismo y cortar cables a medida es la herramienta correcta, siempre trabajando sin tensión.",
+      "alt": "Alicate de corte diagonal Knipex VDE 70 06 180",
+      "lista": [
+        "180 mm, mangos aislados VDE hasta 1000 V",
+        "Filos templados por inducción, corte limpio",
+        "Corta alambre blando hasta 4 mm y duro hasta 2,5 mm"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Dmitry G., vía Wikimedia Commons (CC BY-SA 3.0).",
+      "url": "https://www.amazon.es/dp/B0001P0CC0/?tag=bricolajeprac-21"
+    },
+    "knipex-cobolt": {
+      "cat": "Herramientas",
+      "titulo": "Knipex CoBolt cortabulones compacto 71 01 200, 200 mm",
+      "uso": "Corta tornillos, clavos y alambre grueso donde unos alicates normales no tienen fuerza.",
+      "consejo": "No es para cables eléctricos: es para metal duro. Para cable, el alicate de corte de toda la vida.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Knipex_CoBolt_Kompakt-Bolzenschneider-8887.jpg/960px-Knipex_CoBolt_Kompakt-Bolzenschneider-8887.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Knipex_CoBolt_Kompakt-Bolzenschneider-8887.jpg/960px-Knipex_CoBolt_Kompakt-Bolzenschneider-8887.jpg"
+      ],
+      "descripcion": "El CoBolt de Knipex, referencia 71 01 200, es un cortabulones compacto de 200 mm cuya articulación multiplica unas 35 veces la fuerza de la mano. Corta alambre blando hasta 6 mm, semiduro hasta 5,2 mm, duro hasta 4 mm y hasta cuerda de piano de 3,6 mm. En casa sirve para lo que se resiste: tornillos pasados que hay que cortar, clavos, remaches, bridas metálicas o alambre de valla. Pequeño para la fuerza que hace, y con la calidad de Knipex.",
+      "alt": "Cortabulones compacto Knipex CoBolt 71 01 200",
+      "lista": [
+        "200 mm, articulación que multiplica la fuerza unas 35 veces",
+        "Corta alambre duro hasta 4 mm y cuerda de piano hasta 3,6 mm",
+        "Mangos recubiertos de plástico"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: © Raimond Spekking, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B000SOSC4Y/?tag=bricolajeprac-21"
+    },
+    "stanley-99e": {
+      "cat": "Herramientas",
+      "titulo": "Stanley cúter clásico 99E retráctil, cuerpo de zinc (10-099)",
+      "uso": "El cúter metálico de siempre para cajas, cartón, moqueta y plástico.",
+      "consejo": "Guarda hojas de repuesto en el mango y retrae siempre la hoja al terminar: es el corte tonto más común en casa.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Stanley_99E_Utility_Knife.jpg/960px-Stanley_99E_Utility_Knife.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Stanley_99E_Utility_Knife.jpg/960px-Stanley_99E_Utility_Knife.jpg"
+      ],
+      "descripcion": "El Stanley 99E es el cúter clásico de cuerpo de zinc fundido, ligero y casi indestructible, con hoja retráctil de tres posiciones y morro que la sujeta firmemente para que no baile al cortar. En el mango lleva compartimento para hasta 10 hojas de repuesto. Para abrir cajas, cortar cartón, moqueta, plástico o cuerda es el de toda la vida: sin mecanismos raros, hojas estándar baratas y años de servicio en el cajón de los arreglos.",
+      "alt": "Cúter clásico Stanley 99E",
+      "lista": [
+        "Cuerpo de zinc fundido, hoja retráctil de 3 posiciones",
+        "Compartimento en el mango para hojas de repuesto",
+        "Hojas estándar tipo 1992, fáciles de encontrar"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: TaurusEmerald, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B00002X204/?tag=bricolajeprac-21"
+    },
+    "crescent-8": {
+      "cat": "Herramientas",
+      "titulo": "Crescent llave ajustable de 8 pulgadas cromada (AC28VS)",
+      "uso": "La llave inglesa original: tuercas de grifería y tornillería variada sin juego completo.",
+      "consejo": "Ajusta bien la mordaza antes de tirar y tira hacia la mordaza fija: así no redondeas la tuerca.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Crescent_adjustable_wrench.jpg/960px-Crescent_adjustable_wrench.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Crescent_adjustable_wrench.jpg/960px-Crescent_adjustable_wrench.jpg"
+      ],
+      "descripcion": "La Crescent AC28VS es la llave ajustable de 8 pulgadas, 203 mm, de la marca que inventó el formato: acero aleado tratado térmicamente, acabado cromado, apertura de mordaza hasta 29 mm y escala grabada en métrico y pulgadas para presetear la medida. Para tuercas de grifería, latiguillos y tornillería variada de casa resuelve sin tener un juego completo de llaves fijas, y al ser Crescent el ajuste de la rueda es fino, sin la holgura de las llaves baratas.",
+      "alt": "Llave ajustable Crescent de 8 pulgadas cromada",
+      "lista": [
+        "8 pulgadas (203 mm), apertura hasta 29 mm",
+        "Acero aleado cromado, escala métrica y en pulgadas",
+        "Rueda de ajuste grande y precisa"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Andrew Plumb, vía Wikimedia Commons (CC BY 2.0).",
+      "url": "https://www.amazon.es/dp/B00002N5L0/?tag=bricolajeprac-21"
+    },
+    "estwing-3lb": {
+      "cat": "Herramientas",
+      "titulo": "Estwing maza de perforación de 3 lb, acero forjado en una pieza (B3-3LB)",
+      "uso": "Maza corta de una mano para cinceles, punteros y demolición ligera.",
+      "consejo": "Para azulejo y pequeños derribos va de maravilla; gafas de protección, que el escombro salta.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Estwing_3-lb._drilling_hammer.jpg/960px-Estwing_3-lb._drilling_hammer.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Estwing_3-lb._drilling_hammer.jpg/960px-Estwing_3-lb._drilling_hammer.jpg"
+      ],
+      "descripcion": "La maza Estwing B3-3LB es un clásico americano: cabeza de 3 libras, 1,36 kg, forjada en una sola pieza de acero junto con el mango, así que no hay cabeza que se afloje ni mango que se parta. Es corta, unas 11 pulgadas, pensada para golpear con una mano cinceles y punteros, romper azulejo o hacer pequeños trabajos de albañilería y demolición ligera. La empuñadura Shock Reduction Grip reduce mucho la vibración que llega a la mano.",
+      "alt": "Maza de perforación Estwing de 3 libras",
+      "lista": [
+        "Cabeza de 3 lb (1,36 kg), acero forjado en una pieza",
+        "Formato corto de una mano, unas 11 pulgadas",
+        "Empuñadura que reduce la vibración del golpe"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Typhoon (J.C. Fields), vía Wikimedia Commons (CC BY-SA 3.0).",
+      "url": "https://www.amazon.es/dp/B00002N5NI/?tag=bricolajeprac-21"
+    },
+    "mini-maglite-aa": {
+      "cat": "Herramientas",
+      "titulo": "Mini Maglite AA clásica negra con funda (M2A01H)",
+      "uso": "La linterna de aluminio de siempre, con enfoque giratorio y bombilla de repuesto en la tapa.",
+      "consejo": "Es la clásica de bombilla, no la LED: alumbra menos, pero es la de toda la vida y dura décadas.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/4xcolor_mini_maglite_20050614.jpg/960px-4xcolor_mini_maglite_20050614.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/4xcolor_mini_maglite_20050614.jpg/960px-4xcolor_mini_maglite_20050614.jpg"
+      ],
+      "descripcion": "La Mini Maglite AA clásica, referencia M2A01H en negro con funda, es la linterna de aluminio de toda la vida: cuerpo mecanizado, cabezal giratorio que enciende y enfoca el haz, bombilla de xenón con alcance de 96 metros, dos pilas AA para más de 5 horas de luz y bombilla de repuesto escondida en la tapa trasera. Como linterna de cajón o de la caja de herramientas —mirar dentro de un armario, detrás de un mueble o en el cuadro cuando se va la luz— es indestructible.",
+      "alt": "Linterna Mini Maglite AA en varios colores",
+      "lista": [
+        "Cuerpo de aluminio, enfoque giratorio",
+        "2 pilas AA, más de 5 horas de autonomía",
+        "Bombilla de repuesto en la tapa trasera, con funda"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Jonas Bergsten, vía Wikimedia Commons (dominio público).",
+      "url": "https://www.amazon.es/dp/B00OQS6ZQK/?tag=bricolajeprac-21"
+    },
+    "eneloop-pro-aa": {
+      "cat": "Mantenimiento",
+      "titulo": "Panasonic Eneloop Pro AA recargables, paquete de 4 (BK-3HCDE)",
+      "uso": "Pilas AA recargables de las buenas: mandos, linternas y flashes sin comprar alcalinas.",
+      "consejo": "Cárgalas con un cargador decente y no las mezcles con alcalinas en el mismo aparato.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Panasonic_Eneloop_Pro_AA_batteries_BK-3HCDE.jpg/960px-Panasonic_Eneloop_Pro_AA_batteries_BK-3HCDE.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Panasonic_Eneloop_Pro_AA_batteries_BK-3HCDE.jpg/960px-Panasonic_Eneloop_Pro_AA_batteries_BK-3HCDE.jpg"
+      ],
+      "descripcion": "Las Eneloop Pro AA de Panasonic, referencia BK-3HCDE, son pilas recargables Ni-MH de alta capacidad: mínimo 2500 mAh, hasta 500 ciclos de carga y muy baja autodescarga, conservan hasta el 85 % de la carga tras un año guardadas y vienen precargadas, listas para usar. Son las indicadas para lo que más chupa en casa: mandos de consola, linternas potentes, flashes y juguetes. Cuestan más que unas alcalinas, pero se pagan solas en pocos meses.",
+      "alt": "Cuatro pilas recargables Panasonic Eneloop Pro AA",
+      "lista": [
+        "AA Ni-MH, capacidad mínima 2500 mAh, paquete de 4",
+        "Hasta 500 ciclos de recarga",
+        "Baja autodescarga: listas para usar tras meses guardadas"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Multicherry, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B09ZL8R2DN/?tag=bricolajeprac-21"
     }
   };
 
