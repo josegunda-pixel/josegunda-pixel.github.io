@@ -283,6 +283,15 @@
   .detail h3{margin:1.1rem 0 .4rem; font-size:1.05rem}
   .detail ul{margin:0; padding-left:1.2rem}
   .detail li{margin:.3rem 0}
+
+  .galeria{margin-top:.6rem}
+  .miniaturas{display:flex; gap:.5rem; justify-content:center; padding:0 .6rem .7rem}
+  .miniatura{padding:0; border:2px solid var(--line); border-radius:6px; background:#fff; width:76px; height:58px; overflow:hidden}
+  .miniatura img{width:100%; height:100%; object-fit:cover; padding:0}
+  .miniatura[aria-pressed="true"]{border-color:var(--accent)}
+  .foto-nota{text-align:center; color:var(--muted); font-size:.8rem; margin:0 0 .6rem}
+  .descripcion{margin-top:1rem}
+  .descripcion p{margin:.4rem 0}
   .fran-tip{
     background:var(--notice-bg); border:1px solid var(--notice-line);
     border-radius:8px; padding:.75rem .95rem; margin-top:1rem; font-size:.97rem;
@@ -626,6 +635,10 @@
     <div class="detail-photo">
       <span class="badge-oferta-ficha" id="ficha-badge" hidden>Recomendado</span>
       <img id="ficha-foto" alt="" />
+      <div class="galeria">
+        <div class="miniaturas" id="ficha-miniaturas" role="group" aria-label="Más fotos del producto"></div>
+        <p class="foto-nota">Fotos orientativas del tipo de producto; el producto exacto se ve en Amazon.</p>
+      </div>
     </div>
     <div>
       <span class="cat" id="ficha-cat"></span>
@@ -634,6 +647,10 @@
       <p class="oferta-note" id="ficha-oferta-note" hidden>El precio final se verá en Amazon antes de pagar</p>
       <h3>Características</h3>
       <ul id="ficha-lista"></ul>
+      <div class="descripcion">
+        <h3>Descripción</h3>
+        <p id="ficha-descripcion"></p>
+      </div>
       <div class="fran-tip"><b>Consejo de manitas</b><span id="ficha-consejo"></span></div>
     </div>
     <aside class="buy-box" aria-label="Comprar este producto">
@@ -708,6 +725,8 @@
     "uso": "Para atornillar y taladrar en casa sin cable: muebles, bisagras, tacos y arreglos de cada día.",
     "consejo": "Con dos baterías no te quedas tirado a mitad de faena: una trabajando y la otra cargando.",
     "foto": "https://images.pexels.com/photos/7411666/pexels-photo-7411666.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/7411666/pexels-photo-7411666.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/7480246/pexels-photo-7480246.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/8832024/pexels-photo-8832024.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un taladro atornillador a batería de 12 V pensado para el trabajo de casa: montar muebles, colgar estanterías, poner bisagras, apretar tornillos y hacer agujeros para tacos sin ir arrastrando un cable por el piso. Al venir con dos baterías y cargador, mientras una trabaja la otra puede estar cargando, así no te quedas parado a mitad de un montaje. Para arreglos de cada día es el tamaño cómodo: más manejable que un taladro grande y suficiente para madera, yeso y los taladros habituales de un piso.",
     "alt": "Taladro atornillador inalámbrico (foto orientativa)",
     "lista": [
       "12 V, con 2 baterías y cargador",
@@ -723,6 +742,8 @@
     "uso": "Para cambiar el bombín de la puerta y ganar seguridad sin cambiar toda la cerradura.",
     "consejo": "Mide bien tu bombín antes de pedir: 30 por fuera y 40 por dentro no es lo mismo que al revés.",
     "foto": "https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/792034/pexels-photo-792034.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/279810/pexels-photo-279810.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "El bombín es la parte de la cerradura donde metes la llave, y cambiarlo es la forma más sencilla de mejorar la seguridad de la puerta sin cambiar la cerradura entera: se quita un tornillo, sale el viejo y entra el nuevo. Este IFAM WX1000 es de medida 30x40 con acabado níquel, trae 5 llaves y protección antibumping y antitaladro, que son las dos formas más habituales de forzar un bombín flojo. Va bien cuando cambias de piso, pierdes llaves o el bombín de siempre ya gira duro y con holgura.",
     "alt": "Llave en una cerradura de puerta (foto orientativa)",
     "lista": [
       "Medida 30x40, acabado níquel",
@@ -738,6 +759,8 @@
     "uso": "Para subir y bajar la persiana de cinta sin tirar a mano, desde el móvil o con horarios.",
     "consejo": "Comprueba que tu persiana es de cinta y que el hueco de la pared da para el aparato antes de pedirlo.",
     "foto": "https://images.pexels.com/photos/10822336/pexels-photo-10822336.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/10822336/pexels-photo-10822336.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/19166538/pexels-photo-19166538.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/9270061/pexels-photo-9270061.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un recogedor eléctrico que sustituye a la cajita manual de la pared donde se enrolla la cinta de la persiana. En vez de tirar de la cinta a mano, la persiana sube y baja con motor, y al ser WiFi y compatible con Matter se puede manejar desde el móvil y poner horarios, por ejemplo que suba sola por la mañana. Está pensado para persianas de cinta de hasta 45 kg, que cubre la mayoría de persianas de piso. Es de esos arreglos que se notan cada día, sobre todo en persianas grandes o que van duras.",
     "alt": "Persiana en una ventana (foto orientativa)",
     "lista": [
       "Para persianas de cinta de hasta 45 kg",
@@ -753,6 +776,8 @@
     "uso": "Para comprobar si un cable o enchufe tiene corriente sin tocarlo: lo primero antes de cambiar una lámpara o un enchufe.",
     "consejo": "Aunque no pite, corta siempre la corriente en el cuadro antes de tocar cables. El detector avisa, no protege.",
     "foto": "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/34054464/pexels-photo-34054464.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5691588/pexels-photo-5691588.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un detector de voltaje sin contacto: lo acercas a un cable, un enchufe o una lámpara y te avisa si hay corriente sin tener que tocar nada ni desmontar. Es la comprobación que hay que hacer antes de cambiar un enchufe, un interruptor o una lámpara, para saber si de verdad has cortado la corriente que toca. Este VENLAB VD200 tiene doble rango de 12 a 1000 V y linterna incorporada, útil cuando trabajas en un hueco oscuro o en el cuadro. Ojo: avisa, pero no protege; la corriente se corta siempre en el cuadro antes de tocar cables.",
     "alt": "Trabajo eléctrico con cables (foto orientativa)",
     "lista": [
       "Doble rango: 12-1000 V",
@@ -768,6 +793,8 @@
     "uso": "Un juego para salir del paso en madera, chapa, yeso y mampostería sin cambiar de broca cada vez.",
     "consejo": "Para tacos de 6 y 8 mm, que son los que más se usan en casa, aquí tienes la broca justa.",
     "foto": "https://images.pexels.com/photos/11820640/pexels-photo-11820640.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/11820640/pexels-photo-11820640.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/7479039/pexels-photo-7479039.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/16679649/pexels-photo-16679649.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un juego de cinco brocas multiusos de 4, 5, 6, 8 y 10 mm, que son las medidas que más se usan en casa: la de 6 y la de 8 para los tacos habituales de estanterías, cuadros y muebles de baño, y las demás para salir del paso. Están pensadas para madera, chapa, placas de yeso y mampostería sin ir cambiando de tipo de broca en cada agujero, y el vástago hexagonal agarra bien en el taladro sin patinar. Para tener en la caja y no quedarte sin broca el día que toca colgar algo.",
     "alt": "Brocas de taladro (foto orientativa)",
     "lista": [
       "5 medidas: 4, 5, 6, 8 y 10 mm",
@@ -783,6 +810,8 @@
     "uso": "Para atascos de fregadero, ducha y sifones por pelo, jabón y restos, sin desmontar tuberías.",
     "consejo": "Si el atasco vuelve cada poco, el problema suele estar en el sifón: ábrelo y límpialo, que es gratis.",
     "foto": "https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/31213992/pexels-photo-31213992.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/4194980/pexels-photo-4194980.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un desatascador líquido de 1 litro, listo para usar, para los atascos típicos de fregadero, ducha y lavabo: pelo, jabón, grasa y restos que van cerrando el desagüe poco a poco. Se echa por el desagüe, se deja actuar el tiempo que marca el fabricante y se enjuaga, sin desmontar tuberías ni llamar a nadie. Según la ficha actúa en menos de 30 minutos y es delicado con las tuberías de plástico, que son las de la mayoría de pisos. Si el atasco vuelve cada poco, revisa también el sifón, que a veces el tapón está ahí.",
     "alt": "Desagüe de lavabo (foto orientativa)",
     "lista": [
       "Botella de 1 litro, listo para usar",
@@ -798,6 +827,8 @@
     "uso": "Para enchufes, interruptores y cuadros: destornilladores aislados para trabajar con más seguridad.",
     "consejo": "Aun con destornilladores aislados, corta la corriente antes. Y si el tornillo está pasado, no fuerces: cambia el mecanismo.",
     "foto": "https://images.pexels.com/photos/5583097/pexels-photo-5583097.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/5583097/pexels-photo-5583097.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5583095/pexels-photo-5583095.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5583091/pexels-photo-5583091.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un juego de siete destornilladores de electricista, planos y de estrella, aislados VDE hasta 1000 V. Son los de usar en enchufes, interruptores, lámparas y cuadros, donde un destornillador normal con el mango pelado o la varilla al aire es un riesgo si queda corriente. Las puntas son magnéticas y endurecidas, así el tornillo se queda pegado y no se cae dentro de la caja del mecanismo. Aun con aislamiento, la norma sigue siendo la misma: cortar la corriente en el cuadro antes de tocar.",
     "alt": "Destornilladores de trabajo (foto orientativa)",
     "lista": [
       "7 piezas: planos y de estrella",
@@ -813,6 +844,8 @@
     "uso": "Para colgar cuadros, muebles y estanterías rectos a la primera, sin ir midiendo cada pocos centímetros.",
     "consejo": "Marca la línea con lápiz en dos puntos antes de taladrar: si mueves el nivel, no pierdes la referencia.",
     "foto": "https://images.pexels.com/photos/6474119/pexels-photo-6474119.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/6474119/pexels-photo-6474119.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/6473973/pexels-photo-6473973.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5493674/pexels-photo-5493674.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un nivel láser autonivelante de luz verde con alcance de 15 m: lo pones en un punto de la habitación y te marca la línea recta en la pared para colgar cuadros, muebles, estanterías o azulejos sin ir midiendo cada pocos centímetros ni fiarte del ojo. Se nivela solo y tiene modo manual para marcar ángulos, por ejemplo en una escalera. Trae soporte magnético giratorio de 360 grados y dos pilas incluidas, así que se puede pegar a un perfil o apoyar donde convenga. Para que todo quede recto a la primera y no haya que rehacer agujeros.",
     "alt": "Nivel láser en una obra (foto orientativa)",
     "lista": [
       "Láser verde, alcance de 15 m",
@@ -828,6 +861,8 @@
     "uso": "Alicates, navaja, destornilladores, sierra y tijeras en el bolsillo para los arreglos pequeños del día a día.",
     "consejo": "No sustituye a la caja de herramientas, pero para apretar, cortar y salir del paso va de maravilla.",
     "foto": "https://images.pexels.com/photos/5583076/pexels-photo-5583076.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/5583076/pexels-photo-5583076.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/7019392/pexels-photo-7019392.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/6412542/pexels-photo-6412542.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Una multiherramienta plegable 15 en 1 de acero inoxidable, con alicates como pieza principal y además cortador de alambre, navaja, destornilladores, sierra y tijeras, con bolsita de transporte. No sustituye a la caja de herramientas, pero para los arreglos pequeños del día a día —apretar una tuerca, cortar una brida, abrir un paquete, sacar un tornillo flojo— lo llevas en el bolsillo y resuelves sin ir a buscar nada. Muy práctica para llevar encima cuando vas de piso en piso.",
     "alt": "Alicates y herramientas (foto orientativa)",
     "lista": [
       "15 funciones en una sola herramienta plegable",
@@ -843,6 +878,8 @@
     "uso": "Para las manchas negras de juntas, silicona y azulejos del baño y la cocina.",
     "consejo": "Ventila bien, usa guantes y busca de dónde viene la humedad: si no se arregla el origen, el moho vuelve.",
     "foto": "https://images.pexels.com/photos/4098761/pexels-photo-4098761.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "fotos": ["https://images.pexels.com/photos/4098761/pexels-photo-4098761.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/4098576/pexels-photo-4098576.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/4239101/pexels-photo-4239101.jpeg?auto=compress&cs=tinysrgb&w=900"],
+    "descripcion": "Un spray de 500 ml para eliminar las manchas de humedad y moho que salen en juntas, silicona, azulejos y paredes del baño y la cocina, esas manchas negras que no salen frotando con el limpiador normal. Sirve para interior y exterior. Como todo producto de este tipo, hay que ventilar bien y usar guantes. Y lo importante: limpia la mancha, pero si la humedad viene de una fuga o de condensación constante, hay que arreglar el origen, porque si no el moho vuelve a salir en unas semanas.",
     "alt": "Limpieza de baño con spray (foto orientativa)",
     "lista": [
       "Spray de 500 ml",
@@ -901,6 +938,28 @@
     var foto = document.getElementById("ficha-foto");
     foto.src = p.foto;
     foto.alt = p.alt;
+    document.getElementById("ficha-descripcion").textContent = p.descripcion || p.uso;
+    var miniaturas = document.getElementById("ficha-miniaturas");
+    miniaturas.innerHTML = "";
+    (p.fotos || [p.foto]).forEach(function (src, indice) {
+      var boton = document.createElement("button");
+      boton.type = "button";
+      boton.className = "miniatura";
+      boton.setAttribute("aria-pressed", indice === 0 ? "true" : "false");
+      boton.setAttribute("aria-label", "Ver foto " + (indice + 1) + " de " + p.titulo);
+      var mini = document.createElement("img");
+      mini.src = src;
+      mini.alt = "";
+      mini.loading = "lazy";
+      boton.appendChild(mini);
+      boton.addEventListener("click", function () {
+        foto.src = src;
+        miniaturas.querySelectorAll(".miniatura").forEach(function (b) {
+          b.setAttribute("aria-pressed", b === boton ? "true" : "false");
+        });
+      });
+      miniaturas.appendChild(boton);
+    });
     var lista = document.getElementById("ficha-lista");
     lista.innerHTML = "";
     p.lista.forEach(function (texto) {
