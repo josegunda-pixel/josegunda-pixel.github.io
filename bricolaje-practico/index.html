@@ -393,10 +393,13 @@
     <form class="search" id="form-buscar" role="search">
       <select id="buscador-cat" aria-label="Categoría de búsqueda">
         <option value="todo">Todo</option>
-        <option value="ofertas">Ofertas</option>
+        <option value="ofertas">Recomendados</option>
         <option value="taladro">Taladro y brocas</option>
         <option value="cerraduras">Cerraduras</option>
         <option value="persianas">Persianas</option>
+        <option value="electricidad">Electricidad</option>
+        <option value="fontaneria">Fontanería</option>
+        <option value="herramientas">Herramientas</option>
       </select>
       <input id="buscador" type="search" placeholder="Buscar en Bricolaje Práctico: taladro, brocas, cerradura, persiana…" aria-label="Buscar en la tienda" />
       <button type="submit" aria-label="Buscar">
@@ -412,10 +415,13 @@
 <nav class="cats" aria-label="Categorías">
   <div class="cats-inner" id="categorias">
     <button type="button" class="chip" data-cat="todo" aria-pressed="true">☰ Todo</button>
-    <button type="button" class="chip chip-ofertas" data-cat="ofertas" aria-pressed="false"><span class="punto" aria-hidden="true">●</span> Ofertas</button>
+    <button type="button" class="chip chip-ofertas" data-cat="ofertas" aria-pressed="false"><span class="punto" aria-hidden="true">●</span> Recomendados</button>
     <button type="button" class="chip" data-cat="taladro" aria-pressed="false">Taladro y brocas</button>
     <button type="button" class="chip" data-cat="cerraduras" aria-pressed="false">Cerraduras</button>
     <button type="button" class="chip" data-cat="persianas" aria-pressed="false">Persianas</button>
+    <button type="button" class="chip" data-cat="electricidad" aria-pressed="false">Electricidad</button>
+    <button type="button" class="chip" data-cat="fontaneria" aria-pressed="false">Fontanería</button>
+    <button type="button" class="chip" data-cat="herramientas" aria-pressed="false">Herramientas</button>
     <span class="cats-derecha">Arreglos de casa, sin rodeos</span>
   </div>
 </nav>
@@ -429,25 +435,166 @@
     </div>
     <div class="ofertas-texto">
       <h2 id="ofertas-titulo">Descubre nuestras ofertas para arreglos de casa</h2>
-      <p>Estamos preparando las primeras herramientas y recambios de los arreglos de cada día. Cada oferta se verá aquí, en nuestra página; a Amazon solo pasarás si compras.</p>
+      <p>Herramientas y recambios de los arreglos de cada día. Cada producto se ve aquí, en nuestra página; a Amazon solo pasarás si compras.</p>
     </div>
     <button type="button" class="btn-ofertas" id="btn-ver-ofertas">Ver ofertas</button>
   </section>
 
   <h1 id="productos-titulo">Herramientas y recambios para arreglos de casa</h1>
-  <p class="lede">Herramientas y recambios de los arreglos de cada día: <strong>cerraduras, persianas, taladro y brocas</strong>.
+  <p class="lede">Herramientas y recambios de los arreglos de cada día: <strong>cerraduras, persianas, taladro, electricidad y fontanería</strong>. Las fotos son orientativas; el producto exacto se ve en Amazon.
   Pincha <strong>«Ver la oferta aquí»</strong> y seguirás en nuestra página, con la ficha completa.
   Solo desde esa ficha, si decides comprar, pasarás a Amazon.</p>
 
-  <section class="grid" id="rejilla" aria-label="Productos"></section>
-  <div class="empty" id="sin-resultados">
+  <section class="grid" id="rejilla" aria-label="Productos">
+    <article class="card" data-cat="taladro" data-oferta="si" data-buscar="taladro atornillador makita bateria">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="taladro-makita" aria-label="Ver la ficha de Taladro atornillador inalámbrico Makita DF333DSAE 12V"><img src="https://images.pexels.com/photos/7411666/pexels-photo-7411666.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Taladro atornillador inalámbrico (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Taladro y brocas</span>
+        <h2><button type="button" data-detalle="taladro-makita">Taladro atornillador inalámbrico Makita DF333DSAE 12V</button></h2>
+        <p class="use">Para atornillar y taladrar en casa sin cable: muebles, bisagras, tacos y arreglos de cada día.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="taladro-makita">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="cerraduras" data-oferta="si" data-buscar="bombin cerradura ifam llave seguridad">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="bombin-ifam" aria-label="Ver la ficha de Bombín de seguridad IFAM WX1000 30x40 níquel"><img src="https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Llave en una cerradura de puerta (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Cerraduras</span>
+        <h2><button type="button" data-detalle="bombin-ifam">Bombín de seguridad IFAM WX1000 30x40 níquel</button></h2>
+        <p class="use">Para cambiar el bombín de la puerta y ganar seguridad sin cambiar toda la cerradura.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="bombin-ifam">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="persianas" data-oferta="no" data-buscar="persiana cinta enrollador electrico meross">
+      
+      <button type="button" class="card-photo" data-detalle="enrollador-meross" aria-label="Ver la ficha de Enrollador eléctrico de cinta de persiana Meross Matter"><img src="https://images.pexels.com/photos/10822336/pexels-photo-10822336.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Persiana en una ventana (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Persianas</span>
+        <h2><button type="button" data-detalle="enrollador-meross">Enrollador eléctrico de cinta de persiana Meross Matter</button></h2>
+        <p class="use">Para subir y bajar la persiana de cinta sin tirar a mano, desde el móvil o con horarios.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="enrollador-meross">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="electricidad" data-oferta="si" data-buscar="detector voltaje corriente electricidad enchufe">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="detector-venlab" aria-label="Ver la ficha de Detector de voltaje sin contacto VENLAB VD200"><img src="https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Trabajo eléctrico con cables (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Electricidad</span>
+        <h2><button type="button" data-detalle="detector-venlab">Detector de voltaje sin contacto VENLAB VD200</button></h2>
+        <p class="use">Para comprobar si un cable o enchufe tiene corriente sin tocarlo: lo primero antes de cambiar una lámpara o un enchufe.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="detector-venlab">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="taladro" data-oferta="no" data-buscar="brocas juego taladro multiusos">
+      
+      <button type="button" class="card-photo" data-detalle="brocas-multiusos" aria-label="Ver la ficha de Juego de 5 brocas multiusos 4, 5, 6, 8 y 10 mm"><img src="https://images.pexels.com/photos/11820640/pexels-photo-11820640.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Brocas de taladro (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Taladro y brocas</span>
+        <h2><button type="button" data-detalle="brocas-multiusos">Juego de 5 brocas multiusos 4, 5, 6, 8 y 10 mm</button></h2>
+        <p class="use">Un juego para salir del paso en madera, chapa, yeso y mampostería sin cambiar de broca cada vez.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="brocas-multiusos">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="fontaneria" data-oferta="no" data-buscar="desatascador desague fregadero ducha sifon">
+      
+      <button type="button" class="card-photo" data-detalle="desatascador-hg" aria-label="Ver la ficha de Desatascador de cañerías HG, 1 litro"><img src="https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Desagüe de lavabo (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Fontanería</span>
+        <h2><button type="button" data-detalle="desatascador-hg">Desatascador de cañerías HG, 1 litro</button></h2>
+        <p class="use">Para atascos de fregadero, ducha y sifones por pelo, jabón y restos, sin desmontar tuberías.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="desatascador-hg">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="electricidad" data-oferta="no" data-buscar="destornilladores electricista aislados">
+      
+      <button type="button" class="card-photo" data-detalle="destornilladores-blostm" aria-label="Ver la ficha de Juego de 7 destornilladores de electricista BLOSTM aislados 1000 V"><img src="https://images.pexels.com/photos/5583097/pexels-photo-5583097.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Destornilladores de trabajo (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Electricidad</span>
+        <h2><button type="button" data-detalle="destornilladores-blostm">Juego de 7 destornilladores de electricista BLOSTM aislados 1000 V</button></h2>
+        <p class="use">Para enchufes, interruptores y cuadros: destornilladores aislados para trabajar con más seguridad.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="destornilladores-blostm">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="nivel laser colgar cuadros estanteria">
+      <span class="badge-oferta">Recomendado</span>
+      <button type="button" class="card-photo" data-detalle="nivel-laser-hychika" aria-label="Ver la ficha de Nivel láser autonivelante HYCHIKA verde, 15 m"><img src="https://images.pexels.com/photos/6474119/pexels-photo-6474119.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Nivel láser en una obra (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="nivel-laser-hychika">Nivel láser autonivelante HYCHIKA verde, 15 m</button></h2>
+        <p class="use">Para colgar cuadros, muebles y estanterías rectos a la primera, sin ir midiendo cada pocos centímetros.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="nivel-laser-hychika">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="multiherramienta alicates navaja">
+      
+      <button type="button" class="card-photo" data-detalle="multiherramienta-flissa" aria-label="Ver la ficha de Multiherramienta FLISSA 15 en 1 con alicates"><img src="https://images.pexels.com/photos/5583076/pexels-photo-5583076.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Alicates y herramientas (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="multiherramienta-flissa">Multiherramienta FLISSA 15 en 1 con alicates</button></h2>
+        <p class="use">Alicates, navaja, destornilladores, sierra y tijeras en el bolsillo para los arreglos pequeños del día a día.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="multiherramienta-flissa">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="fontaneria" data-oferta="no" data-buscar="moho humedad juntas bano antimoho">
+      
+      <button type="button" class="card-photo" data-detalle="antimoho-hg" aria-label="Ver la ficha de HG eliminador de manchas de humedad y moho, 500 ml"><img src="https://images.pexels.com/photos/4098761/pexels-photo-4098761.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Limpieza de baño con spray (foto orientativa)" loading="lazy" /></button>
+      <div class="card-body">
+        <span class="cat">Fontanería</span>
+        <h2><button type="button" data-detalle="antimoho-hg">HG eliminador de manchas de humedad y moho, 500 ml</button></h2>
+        <p class="use">Para las manchas negras de juntas, silicona y azulejos del baño y la cocina.</p>
+        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
+        <div class="card-actions">
+          <button type="button" class="btn-ver-oferta" data-detalle="antimoho-hg">Ver la oferta aquí</button>
+          <p class="sigue-aqui">Sigues en nuestra página</p>
+        </div>
+      </div>
+    </article>
+  </section>
+  <div class="empty" id="sin-resultados" hidden>
     <svg width="54" height="54" viewBox="0 0 48 48" aria-hidden="true">
       <rect x="1.5" y="1.5" width="45" height="45" rx="10" fill="#febd69"/>
       <path d="M8 22 24 9l16 13" fill="none" stroke="#131921" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M29.5 24.5a5.2 5.2 0 0 1 6.8-5l-3.6 3.6 1.8 3.4 4.2-1.2a5.2 5.2 0 0 1-6.4 5.4L20 42.8a3 3 0 0 1-4.2-4.2l12.1-12.1a5.2 5.2 0 0 1 1.6-2Z" fill="#131921"/>
     </svg>
-    <h2>Todavía no hay productos</h2>
-    <p>Estamos buscando las primeras herramientas y ofertas para arreglos de casa: cerraduras, persianas, taladro y brocas. Vuelve pronto: aquí verás cada oferta con su ficha completa, y solo pasarás a Amazon si decides comprar.</p>
+    <h2>Sin resultados</h2>
+    <p>No hay productos que coincidan con esa búsqueda. Prueba con otra palabra o pincha «Todo».</p>
   </div>
 
   <section class="how" id="como-funciona" aria-labelledby="como-titulo">
@@ -473,11 +620,11 @@
 </main>
 
 <section class="pagina-producto" id="pagina-producto" hidden aria-labelledby="ficha-titulo">
-  <button type="button" class="back" id="volver">← Volver a las ofertas</button>
+  <button type="button" class="back" id="volver">← Volver a la tienda</button>
   <p class="migas">Bricolaje Práctico › <span id="ficha-miga-cat"></span> › <b id="ficha-miga-nombre"></b></p>
   <div class="detail">
     <div class="detail-photo">
-      <span class="badge-oferta-ficha" id="ficha-badge" hidden>Oferta</span>
+      <span class="badge-oferta-ficha" id="ficha-badge" hidden>Recomendado</span>
       <img id="ficha-foto" alt="" />
     </div>
     <div>
@@ -490,16 +637,16 @@
       <div class="fran-tip"><b>Consejo de manitas</b><span id="ficha-consejo"></span></div>
     </div>
     <aside class="buy-box" aria-label="Comprar este producto">
-      <p class="precio-oferta" id="ficha-precio-oferta" hidden>Oferta</p>
+      <p class="precio-oferta" id="ficha-precio-oferta" hidden>Recomendado</p>
       <p class="price-note">Precio: <b>se verá en Amazon</b></p>
       <p class="entrega-linea">Entrega en <b id="ficha-entrega">Zaragoza</b></p>
-      <button type="button" class="btn-amazon" id="ficha-amazon">Comprar en Amazon →</button>
+      <a class="btn-amazon" id="ficha-amazon" href="#" target="_blank" rel="sponsored noopener" style="display:block;text-align:center;text-decoration:none">Comprar en Amazon →</a>
       <p>Estás en nuestra página. Solo al pulsar este botón saldrás a Amazon para comprar, con nuestro enlace de afiliado.</p>
     </aside>
   </div>
   <div class="barra-compra">
     <span id="barra-nombre"></span>
-    <button type="button" class="btn-amazon" id="barra-amazon">Comprar en Amazon →</button>
+    <a class="btn-amazon" id="barra-amazon" href="#" target="_blank" rel="sponsored noopener" style="text-align:center;text-decoration:none">Comprar en Amazon →</a>
   </div>
 </section>
 
@@ -554,7 +701,158 @@
 
   /* Aquí irán los productos reales, cada uno con su ficha:
      categoría, título, foto, uso, características y consejo. */
-  var productos = {};
+  var productos = {
+  "taladro-makita": {
+    "cat": "Taladro y brocas",
+    "titulo": "Taladro atornillador inalámbrico Makita DF333DSAE 12V",
+    "uso": "Para atornillar y taladrar en casa sin cable: muebles, bisagras, tacos y arreglos de cada día.",
+    "consejo": "Con dos baterías no te quedas tirado a mitad de faena: una trabajando y la otra cargando.",
+    "foto": "https://images.pexels.com/photos/7411666/pexels-photo-7411666.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Taladro atornillador inalámbrico (foto orientativa)",
+    "lista": [
+      "12 V, con 2 baterías y cargador",
+      "Taladro y atornillador en una sola herramienta",
+      "Ideal para muebles, puertas y pequeños montajes"
+    ],
+    "oferta": true,
+    "url": "https://www.amazon.es/dp/B07MM56G1W/?tag=bricolajeprac-21"
+  },
+  "bombin-ifam": {
+    "cat": "Cerraduras",
+    "titulo": "Bombín de seguridad IFAM WX1000 30x40 níquel",
+    "uso": "Para cambiar el bombín de la puerta y ganar seguridad sin cambiar toda la cerradura.",
+    "consejo": "Mide bien tu bombín antes de pedir: 30 por fuera y 40 por dentro no es lo mismo que al revés.",
+    "foto": "https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Llave en una cerradura de puerta (foto orientativa)",
+    "lista": [
+      "Medida 30x40, acabado níquel",
+      "5 llaves incluidas",
+      "Protección antibumping y antitaladro"
+    ],
+    "oferta": true,
+    "url": "https://www.amazon.es/dp/B07N2TQ91V/?tag=bricolajeprac-21"
+  },
+  "enrollador-meross": {
+    "cat": "Persianas",
+    "titulo": "Enrollador eléctrico de cinta de persiana Meross Matter",
+    "uso": "Para subir y bajar la persiana de cinta sin tirar a mano, desde el móvil o con horarios.",
+    "consejo": "Comprueba que tu persiana es de cinta y que el hueco de la pared da para el aparato antes de pedirlo.",
+    "foto": "https://images.pexels.com/photos/10822336/pexels-photo-10822336.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Persiana en una ventana (foto orientativa)",
+    "lista": [
+      "Para persianas de cinta de hasta 45 kg",
+      "Conexión WiFi y compatible con Matter",
+      "Sustituye al recogedor manual de la pared"
+    ],
+    "oferta": false,
+    "url": "https://www.amazon.es/dp/B0F3CR6MSF/?tag=bricolajeprac-21"
+  },
+  "detector-venlab": {
+    "cat": "Electricidad",
+    "titulo": "Detector de voltaje sin contacto VENLAB VD200",
+    "uso": "Para comprobar si un cable o enchufe tiene corriente sin tocarlo: lo primero antes de cambiar una lámpara o un enchufe.",
+    "consejo": "Aunque no pite, corta siempre la corriente en el cuadro antes de tocar cables. El detector avisa, no protege.",
+    "foto": "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Trabajo eléctrico con cables (foto orientativa)",
+    "lista": [
+      "Doble rango: 12-1000 V",
+      "Detección sin contacto",
+      "Linterna incorporada"
+    ],
+    "oferta": true,
+    "url": "https://www.amazon.es/dp/B0B292F21Q/?tag=bricolajeprac-21"
+  },
+  "brocas-multiusos": {
+    "cat": "Taladro y brocas",
+    "titulo": "Juego de 5 brocas multiusos 4, 5, 6, 8 y 10 mm",
+    "uso": "Un juego para salir del paso en madera, chapa, yeso y mampostería sin cambiar de broca cada vez.",
+    "consejo": "Para tacos de 6 y 8 mm, que son los que más se usan en casa, aquí tienes la broca justa.",
+    "foto": "https://images.pexels.com/photos/11820640/pexels-photo-11820640.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Brocas de taladro (foto orientativa)",
+    "lista": [
+      "5 medidas: 4, 5, 6, 8 y 10 mm",
+      "Para madera, chapas, placas de yeso y mampostería",
+      "Vástago hexagonal, agarra bien en el taladro"
+    ],
+    "oferta": false,
+    "url": "https://www.amazon.es/dp/B08H8P6JYL/?tag=bricolajeprac-21"
+  },
+  "desatascador-hg": {
+    "cat": "Fontanería",
+    "titulo": "Desatascador de cañerías HG, 1 litro",
+    "uso": "Para atascos de fregadero, ducha y sifones por pelo, jabón y restos, sin desmontar tuberías.",
+    "consejo": "Si el atasco vuelve cada poco, el problema suele estar en el sifón: ábrelo y límpialo, que es gratis.",
+    "foto": "https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Desagüe de lavabo (foto orientativa)",
+    "lista": [
+      "Botella de 1 litro, listo para usar",
+      "Actúa en menos de 30 minutos según el fabricante",
+      "Delicado con tuberías de plástico"
+    ],
+    "oferta": false,
+    "url": "https://www.amazon.es/dp/B008OENKKG/?tag=bricolajeprac-21"
+  },
+  "destornilladores-blostm": {
+    "cat": "Electricidad",
+    "titulo": "Juego de 7 destornilladores de electricista BLOSTM aislados 1000 V",
+    "uso": "Para enchufes, interruptores y cuadros: destornilladores aislados para trabajar con más seguridad.",
+    "consejo": "Aun con destornilladores aislados, corta la corriente antes. Y si el tornillo está pasado, no fuerces: cambia el mecanismo.",
+    "foto": "https://images.pexels.com/photos/5583097/pexels-photo-5583097.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Destornilladores de trabajo (foto orientativa)",
+    "lista": [
+      "7 piezas: planos y de estrella",
+      "Aislados VDE hasta 1000 V",
+      "Puntas magnéticas y endurecidas"
+    ],
+    "oferta": false,
+    "url": "https://www.amazon.es/dp/B09GBJHHYT/?tag=bricolajeprac-21"
+  },
+  "nivel-laser-hychika": {
+    "cat": "Herramientas",
+    "titulo": "Nivel láser autonivelante HYCHIKA verde, 15 m",
+    "uso": "Para colgar cuadros, muebles y estanterías rectos a la primera, sin ir midiendo cada pocos centímetros.",
+    "consejo": "Marca la línea con lápiz en dos puntos antes de taladrar: si mueves el nivel, no pierdes la referencia.",
+    "foto": "https://images.pexels.com/photos/6474119/pexels-photo-6474119.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Nivel láser en una obra (foto orientativa)",
+    "lista": [
+      "Láser verde, alcance de 15 m",
+      "Autonivelante, con modo manual para ángulos",
+      "Soporte magnético giratorio 360° y 2 pilas incluidas"
+    ],
+    "oferta": true,
+    "url": "https://www.amazon.es/dp/B0D5CX7SFL/?tag=bricolajeprac-21"
+  },
+  "multiherramienta-flissa": {
+    "cat": "Herramientas",
+    "titulo": "Multiherramienta FLISSA 15 en 1 con alicates",
+    "uso": "Alicates, navaja, destornilladores, sierra y tijeras en el bolsillo para los arreglos pequeños del día a día.",
+    "consejo": "No sustituye a la caja de herramientas, pero para apretar, cortar y salir del paso va de maravilla.",
+    "foto": "https://images.pexels.com/photos/5583076/pexels-photo-5583076.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Alicates y herramientas (foto orientativa)",
+    "lista": [
+      "15 funciones en una sola herramienta plegable",
+      "Acero inoxidable, con bolsita de transporte",
+      "Alicates, cortador de alambre, navaja y destornilladores"
+    ],
+    "oferta": false,
+    "url": "https://www.amazon.es/dp/B0C5QL3YJR/?tag=bricolajeprac-21"
+  },
+  "antimoho-hg": {
+    "cat": "Fontanería",
+    "titulo": "HG eliminador de manchas de humedad y moho, 500 ml",
+    "uso": "Para las manchas negras de juntas, silicona y azulejos del baño y la cocina.",
+    "consejo": "Ventila bien, usa guantes y busca de dónde viene la humedad: si no se arregla el origen, el moho vuelve.",
+    "foto": "https://images.pexels.com/photos/4098761/pexels-photo-4098761.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Limpieza de baño con spray (foto orientativa)",
+    "lista": [
+      "Spray de 500 ml",
+      "Para juntas, silicona, azulejos y paredes",
+      "Interior y exterior"
+    ],
+    "oferta": false,
+    "url": "https://www.amazon.es/dp/B01FXNE9S2/?tag=bricolajeprac-21"
+  }
+};
 
   var paginaProducto = document.getElementById("pagina-producto");
   var mainEl = document.querySelector("main");
@@ -595,6 +893,8 @@
     document.getElementById("ficha-miga-cat").textContent = p.cat.split(" · ")[0];
     document.getElementById("ficha-miga-nombre").textContent = p.titulo;
     document.getElementById("barra-nombre").textContent = p.titulo;
+    document.getElementById("ficha-amazon").href = p.url;
+    document.getElementById("barra-amazon").href = p.url;
     document.getElementById("ficha-badge").hidden = !p.oferta;
     document.getElementById("ficha-oferta-note").hidden = !p.oferta;
     document.getElementById("ficha-precio-oferta").hidden = !p.oferta;
@@ -625,12 +925,7 @@
   document.querySelectorAll("[data-detalle]").forEach(function (el) {
     el.addEventListener("click", function () { abrirProducto(el.getAttribute("data-detalle")); });
   });
-  document.getElementById("ficha-amazon").addEventListener("click", function () {
-    mostrarAviso(productoAbierto);
-  });
-  document.getElementById("barra-amazon").addEventListener("click", function () {
-    mostrarAviso(productoAbierto);
-  });
+
   document.getElementById("volver").addEventListener("click", volverATienda);
   document.getElementById("link-como").addEventListener("click", function (event) {
     if (!paginaProducto.hidden) {
@@ -679,7 +974,7 @@
     });
     sinResultados.hidden = visibles !== 0;
     productosTitulo.textContent = categoria === "ofertas"
-      ? "Ofertas para arreglos de casa"
+      ? "Recomendados para arreglos de casa"
       : "Herramientas y recambios para arreglos de casa";
   }
   function ponerCategoria(cat) {
