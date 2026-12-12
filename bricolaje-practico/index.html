@@ -404,9 +404,10 @@
         <option value="todo">Todo</option>
         <option value="ofertas">Recomendados</option>
         <option value="herramientas">Herramientas</option>
-        <option value="navajas">Navajas y multiherramientas</option>
         <option value="electricidad">Electricidad</option>
         <option value="mantenimiento">Mantenimiento</option>
+        <option value="fontaneria">Fontanería</option>
+        <option value="pintura">Pintura</option>
       </select>
       <input id="buscador" type="search" placeholder="Buscar en Bricolaje Práctico: WD-40, Knipex, Victorinox, Fluke…" aria-label="Buscar en la tienda" />
       <button type="submit" aria-label="Buscar">
@@ -424,9 +425,10 @@
     <button type="button" class="chip" data-cat="todo" aria-pressed="true">☰ Todo</button>
     <button type="button" class="chip chip-ofertas" data-cat="ofertas" aria-pressed="false"><span class="punto" aria-hidden="true">●</span> Recomendados</button>
     <button type="button" class="chip" data-cat="herramientas" aria-pressed="false">Herramientas</button>
-    <button type="button" class="chip" data-cat="navajas" aria-pressed="false">Navajas y multiherramientas</button>
     <button type="button" class="chip" data-cat="electricidad" aria-pressed="false">Electricidad</button>
     <button type="button" class="chip" data-cat="mantenimiento" aria-pressed="false">Mantenimiento</button>
+    <button type="button" class="chip" data-cat="fontaneria" aria-pressed="false">Fontanería</button>
+    <button type="button" class="chip" data-cat="pintura" aria-pressed="false">Pintura</button>
     <span class="cats-derecha">Arreglos de casa, sin rodeos</span>
   </div>
 </nav>
@@ -446,7 +448,7 @@
   </section>
 
   <h1 id="productos-titulo">Herramientas y recambios para arreglos de casa</h1>
-  <p class="lede">Veinte clásicos de los arreglos de casa, con <strong>foto del producto de verdad</strong>, no una foto parecida.
+  <p class="lede">Ocho herramientas para los arreglos de casa, con <strong>foto del producto de verdad</strong>, no una foto parecida.
   Pincha <strong>«Ver la oferta aquí»</strong> y seguirás en nuestra página, con la ficha completa.
   Solo desde esa ficha, si decides comprar, pasarás a Amazon.</p>
 
@@ -479,33 +481,6 @@
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="bosch ixo atornillador bateria compacto">
-      <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="bosch-ixo" aria-label="Ver la ficha de Bosch IXO, atornillador a batería compacto 3,6 V"><img src="https://m.media-amazon.com/images/P/B0BQYW8LZ4.01._SCLZZZZZZZ_.jpg" alt="Bosch IXO, atornillador a batería compacto 3,6 V" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="bosch-ixo">Bosch IXO, atornillador a batería compacto 3,6 V</button></h2>
-        <p class="use">El atornillador pequeño para muebles, juguetes y tornillos de casa sin esfuerzo.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-ixo">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-buscar="stanley caja herramientas essential">
-      <button type="button" class="card-photo" data-detalle="stanley-caja-essential" aria-label="Ver la ficha de Stanley caja de herramientas Essential de 16 pulgadas"><img src="https://m.media-amazon.com/images/P/B013ERLQDK.01._SCLZZZZZZZ_.jpg" alt="Stanley caja de herramientas Essential de 16 pulgadas" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="stanley-caja-essential">Stanley caja de herramientas Essential de 16 pulgadas</button></h2>
-        <p class="use">Para tener la herramienta ordenada y llevarla de una habitación a otra.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="stanley-caja-essential">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
     <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="bosch brocas puntas 103 titanio">
       <span class="badge-oferta">Recomendado</span>
       <button type="button" class="card-photo" data-detalle="bosch-brocas-103" aria-label="Ver la ficha de Bosch set de brocas y puntas de 103 piezas Titanium"><img src="https://m.media-amazon.com/images/P/B01GULTSSW.01._SCLZZZZZZZ_.jpg" alt="Bosch set de brocas y puntas de 103 piezas Titanium" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
@@ -520,28 +495,28 @@
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-buscar="mannesmann maletin llaves vaso carraca 130">
-      <button type="button" class="card-photo" data-detalle="mannesmann-130" aria-label="Ver la ficha de Mannesmann maletín de llaves de vaso y puntas, 130 piezas"><img src="https://m.media-amazon.com/images/P/B009I4HRDW.01._SCLZZZZZZZ_.jpg" alt="Mannesmann maletín de llaves de vaso y puntas, 130 piezas" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
+    <article class="card" data-cat="electricidad" data-buscar="bosch detector voltaje tension sin contacto">
+      <button type="button" class="card-photo" data-detalle="bosch-detector-voltaje" aria-label="Ver la ficha de Bosch Professional detector de voltaje GVD 1000-17"><img src="https://m.media-amazon.com/images/P/B0F2N8FTYN.01._SCLZZZZZZZ_.jpg" alt="Bosch Professional detector de voltaje GVD 1000-17" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
       <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="mannesmann-130">Mannesmann maletín de llaves de vaso y puntas, 130 piezas</button></h2>
-        <p class="use">Carraca de 1/4, vasos de 4 a 14 mm y 100 puntas: el maletín que lo aprieta casi todo.</p>
+        <span class="cat">Electricidad</span>
+        <h2><button type="button" data-detalle="bosch-detector-voltaje">Bosch Professional detector de voltaje GVD 1000-17</button></h2>
+        <p class="use">Comprueba si hay tensión sin tocar el cable, antes de meter mano.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="mannesmann-130">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="bosch-detector-voltaje">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-buscar="bosch destornillador carraca puntas">
-      <button type="button" class="card-photo" data-detalle="bosch-carraca-12" aria-label="Ver la ficha de Bosch destornillador de carraca con 12 puntas"><img src="https://m.media-amazon.com/images/P/B0BX9DT6C3.01._SCLZZZZZZZ_.jpg" alt="Bosch destornillador de carraca con 12 puntas" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
+    <article class="card" data-cat="electricidad" data-buscar="wera destornilladores aislados vde electricidad">
+      <button type="button" class="card-photo" data-detalle="wera-vde" aria-label="Ver la ficha de Wera Kraftform VDE, juego de destornilladores aislados"><img src="https://m.media-amazon.com/images/P/B007BSNOCU.01._SCLZZZZZZZ_.jpg" alt="Wera Kraftform VDE, juego de destornilladores aislados" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
       <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="bosch-carraca-12">Bosch destornillador de carraca con 12 puntas</button></h2>
-        <p class="use">Un destornillador para todo, con las puntas guardadas en el propio mango.</p>
+        <span class="cat">Electricidad</span>
+        <h2><button type="button" data-detalle="wera-vde">Wera Kraftform VDE, juego de destornilladores aislados</button></h2>
+        <p class="use">Destornilladores aislados para enchufes e interruptores, con seguridad.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-carraca-12">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="wera-vde">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
@@ -560,161 +535,29 @@
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-buscar="stanley maletin mantenimiento 142 piezas">
-      <button type="button" class="card-photo" data-detalle="stanley-maletin-142" aria-label="Ver la ficha de Stanley maletín de mantenimiento de 142 piezas"><img src="https://m.media-amazon.com/images/P/B08J3TG4NF.01._SCLZZZZZZZ_.jpg" alt="Stanley maletín de mantenimiento de 142 piezas" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
+    <article class="card" data-cat="fontaneria" data-buscar="llave ajustable fontaneria grifo tuerca amazon basics">
+      <button type="button" class="card-photo" data-detalle="llave-fontaneria" aria-label="Ver la ficha de Amazon Basics, llave ajustable de boca ancha para fontanería"><img src="https://m.media-amazon.com/images/P/B08L6WJ5SM.01._SCLZZZZZZZ_.jpg" alt="Amazon Basics, llave ajustable de boca ancha para fontanería" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
       <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="stanley-maletin-142">Stanley maletín de mantenimiento de 142 piezas</button></h2>
-        <p class="use">Alicates, llave, nivel, martillo, cúter y sierra: la caja completa de casa.</p>
+        <span class="cat">Fontanería</span>
+        <h2><button type="button" data-detalle="llave-fontaneria">Amazon Basics, llave ajustable de boca ancha para fontanería</button></h2>
+        <p class="use">Para grifos, tuercas y sifones: boca ancha y agarre suave para trabajar en sitios estrechos.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="stanley-maletin-142">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="llave-fontaneria">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-buscar="bosch amoladora angular gws 125">
-      <button type="button" class="card-photo" data-detalle="bosch-amoladora-gws" aria-label="Ver la ficha de Bosch Professional amoladora angular GWS 7-125, 720 W"><img src="https://m.media-amazon.com/images/P/B018YPAKS4.01._SCLZZZZZZZ_.jpg" alt="Bosch Professional amoladora angular GWS 7-125, 720 W" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="bosch-amoladora-gws">Bosch Professional amoladora angular GWS 7-125, 720 W</button></h2>
-        <p class="use">Para cortar metal, baldosa y piedra y quitar óxido con disco de 125 mm.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-amoladora-gws">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="black decker taladro percutor cable 710">
+    <article class="card" data-cat="pintura" data-oferta="si" data-buscar="wagner rodillo pintura deposito pared easyroll">
       <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="blackdecker-710" aria-label="Ver la ficha de Black+Decker taladro percutor con cable de 710 W"><img src="https://m.media-amazon.com/images/P/B07KYQH55Y.01._SCLZZZZZZZ_.jpg" alt="Black+Decker taladro percutor con cable de 710 W" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
+      <button type="button" class="card-photo" data-detalle="wagner-rodillo-pintura" aria-label="Ver la ficha de Wagner EasyRoll, rodillo de pintura con depósito de 550 ml"><img src="https://m.media-amazon.com/images/P/B09GXXN4M6.01._SCLZZZZZZZ_.jpg" alt="Wagner EasyRoll, rodillo de pintura con depósito de 550 ml" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
       <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="blackdecker-710">Black+Decker taladro percutor con cable de 710 W</button></h2>
-        <p class="use">Potencia con cable para pared dura, sin pensar en baterías.</p>
+        <span class="cat">Pintura</span>
+        <h2><button type="button" data-detalle="wagner-rodillo-pintura">Wagner EasyRoll, rodillo de pintura con depósito de 550 ml</button></h2>
+        <p class="use">Pinta paredes y techos sin ir y venir a la cubeta: la pintura va dentro del rodillo.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="blackdecker-710">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="electricidad" data-buscar="bosch detector voltaje tension sin contacto">
-      <button type="button" class="card-photo" data-detalle="bosch-detector-voltaje" aria-label="Ver la ficha de Bosch Professional detector de voltaje GVD 1000-17"><img src="https://m.media-amazon.com/images/P/B0F2N8FTYN.01._SCLZZZZZZZ_.jpg" alt="Bosch Professional detector de voltaje GVD 1000-17" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Electricidad</span>
-        <h2><button type="button" data-detalle="bosch-detector-voltaje">Bosch Professional detector de voltaje GVD 1000-17</button></h2>
-        <p class="use">Comprueba si hay tensión sin tocar el cable, antes de meter mano.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-detector-voltaje">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="bosch quigo nivel laser lineas cruzadas">
-      <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="bosch-quigo-green" aria-label="Ver la ficha de Bosch Quigo Green, nivel láser de líneas cruzadas"><img src="https://m.media-amazon.com/images/P/B0CGXNPX9X.01._SCLZZZZZZZ_.jpg" alt="Bosch Quigo Green, nivel láser de líneas cruzadas" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="bosch-quigo-green">Bosch Quigo Green, nivel láser de líneas cruzadas</button></h2>
-        <p class="use">Líneas láser verdes para colgar cuadros y estanterías bien rectos.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-quigo-green">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-buscar="bosch grapadora electrica ptk">
-      <button type="button" class="card-photo" data-detalle="bosch-grapadora-ptk14" aria-label="Ver la ficha de Bosch grapadora eléctrica PTK 14 EDT"><img src="https://m.media-amazon.com/images/P/B0078GBG4S.01._SCLZZZZZZZ_.jpg" alt="Bosch grapadora eléctrica PTK 14 EDT" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="bosch-grapadora-ptk14">Bosch grapadora eléctrica PTK 14 EDT</button></h2>
-        <p class="use">Para tapizar, fijar tela, cartón y cables finos sin martillo.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-grapadora-ptk14">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-buscar="bosch lijadora excentrica pex 300">
-      <button type="button" class="card-photo" data-detalle="bosch-pex300" aria-label="Ver la ficha de Bosch lijadora excéntrica PEX 300 AE, 270 W"><img src="https://m.media-amazon.com/images/P/B00507FK4O.01._SCLZZZZZZZ_.jpg" alt="Bosch lijadora excéntrica PEX 300 AE, 270 W" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="bosch-pex300">Bosch lijadora excéntrica PEX 300 AE, 270 W</button></h2>
-        <p class="use">Para dejar la madera lisa antes de barnizar o pintar.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-pex300">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="bosch sierra calar pst 650">
-      <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="bosch-pst650" aria-label="Ver la ficha de Bosch sierra de calar PST 650, 500 W"><img src="https://m.media-amazon.com/images/P/B0087OTTAS.01._SCLZZZZZZZ_.jpg" alt="Bosch sierra de calar PST 650, 500 W" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="bosch-pst650">Bosch sierra de calar PST 650, 500 W</button></h2>
-        <p class="use">Cortes curvos y rectos en madera para estanterías y arreglos.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bosch-pst650">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="electricidad" data-buscar="wera destornilladores aislados vde electricidad">
-      <button type="button" class="card-photo" data-detalle="wera-vde" aria-label="Ver la ficha de Wera Kraftform VDE, juego de destornilladores aislados"><img src="https://m.media-amazon.com/images/P/B007BSNOCU.01._SCLZZZZZZZ_.jpg" alt="Wera Kraftform VDE, juego de destornilladores aislados" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Electricidad</span>
-        <h2><button type="button" data-detalle="wera-vde">Wera Kraftform VDE, juego de destornilladores aislados</button></h2>
-        <p class="use">Destornilladores aislados para enchufes e interruptores, con seguridad.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="wera-vde">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-buscar="stanley flexometro cinta metrica tylon">
-      <button type="button" class="card-photo" data-detalle="stanley-flexometro" aria-label="Ver la ficha de Stanley flexómetro Tylon de 3 metros"><img src="https://m.media-amazon.com/images/P/B0009VX1ZQ.01._SCLZZZZZZZ_.jpg" alt="Stanley flexómetro Tylon de 3 metros" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="stanley-flexometro">Stanley flexómetro Tylon de 3 metros</button></h2>
-        <p class="use">El flexómetro de bolsillo para medir antes de taladrar o comprar.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="stanley-flexometro">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="navajas" data-buscar="victorinox bantam navaja suiza">
-      <button type="button" class="card-photo" data-detalle="victorinox-bantam" aria-label="Ver la ficha de Victorinox Bantam, navaja suiza de 8 funciones"><img src="https://m.media-amazon.com/images/P/B001U502K2.01._SCLZZZZZZZ_.jpg" alt="Victorinox Bantam, navaja suiza de 8 funciones" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Navajas y multiherramientas</span>
-        <h2><button type="button" data-detalle="victorinox-bantam">Victorinox Bantam, navaja suiza de 8 funciones</button></h2>
-        <p class="use">La navaja suiza fina para llevar siempre encima sin que pese.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-bantam">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="electricidad" data-buscar="destornillador precision 51 piezas electronica">
-      <button type="button" class="card-photo" data-detalle="amazon-basics-precision" aria-label="Ver la ficha de Amazon Basics juego de destornillador y puntas de precisión, 51 piezas"><img src="https://m.media-amazon.com/images/P/B07V843T2W.01._SCLZZZZZZZ_.jpg" alt="Amazon Basics juego de destornillador y puntas de precisión, 51 piezas" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'><rect width=\'100%\' height=\'100%\' fill=\'#eaeded\'/><text x=\'50%\' y=\'52%\' font-size=\'20\' text-anchor=\'middle\' fill=\'#565959\'>Foto del producto</text></svg>')" /></button>
-      <div class="card-body">
-        <span class="cat">Electricidad</span>
-        <h2><button type="button" data-detalle="amazon-basics-precision">Amazon Basics juego de destornillador y puntas de precisión, 51 piezas</button></h2>
-        <p class="use">Para móvil, consola, gafas, reloj y tornillos diminutos.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="amazon-basics-precision">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="wagner-rodillo-pintura">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
@@ -885,46 +728,6 @@
         "credito": "Foto original del producto en Amazon.",
         "url": "https://www.amazon.es/dp/B01GUDO4Z2/?tag=bricolajeprac-21"
     },
-    "bosch-ixo": {
-        "cat": "Herramientas",
-        "titulo": "Bosch IXO, atornillador a batería compacto 3,6 V",
-        "uso": "El atornillador pequeño para muebles, juguetes y tornillos de casa sin esfuerzo.",
-        "consejo": "No es para taladrar pared: es para atornillar. Para muebles de kit es perfecto.",
-        "foto": "https://m.media-amazon.com/images/P/B0BQYW8LZ4.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B0BQYW8LZ4.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "El IXO de Bosch, 7.ª generación: 3,6 V, 5,5 Nm y hasta 190 tornillos por carga. Cabe en un cajón, se carga por USB y con el adaptador en ángulo llega a los tornillos escondidos de los muebles.",
-        "alt": "Bosch IXO, atornillador a batería compacto 3,6 V",
-        "lista": [
-            "3,6 V y 5,5 Nm, hasta 190 tornillos por carga",
-            "Adaptador en ángulo para sitios difíciles",
-            "Carga por cable micro USB"
-        ],
-        "oferta": true,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B0BQYW8LZ4/?tag=bricolajeprac-21"
-    },
-    "stanley-caja-essential": {
-        "cat": "Herramientas",
-        "titulo": "Stanley caja de herramientas Essential de 16 pulgadas",
-        "uso": "Para tener la herramienta ordenada y llevarla de una habitación a otra.",
-        "consejo": "Los tacos y tornillos, en los organizadores de la tapa: se acaban los cajones revueltos.",
-        "foto": "https://m.media-amazon.com/images/P/B013ERLQDK.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B013ERLQDK.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Caja Stanley Essential con cierres metálicos, asa ergonómica, organizadores en la tapa para tornillos y tacos, y bandeja extraíble. El tamaño de 16 pulgadas es el práctico para casa.",
-        "alt": "Stanley caja de herramientas Essential de 16 pulgadas",
-        "lista": [
-            "Cierres metálicos y asa ergonómica",
-            "Organizadores en la tapa para piezas pequeñas",
-            "Bandeja extraíble interior"
-        ],
-        "oferta": false,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B013ERLQDK/?tag=bricolajeprac-21"
-    },
     "bosch-brocas-103": {
         "cat": "Herramientas",
         "titulo": "Bosch set de brocas y puntas de 103 piezas Titanium",
@@ -944,126 +747,6 @@
         "oferta": true,
         "credito": "Foto original del producto en Amazon.",
         "url": "https://www.amazon.es/dp/B01GULTSSW/?tag=bricolajeprac-21"
-    },
-    "mannesmann-130": {
-        "cat": "Herramientas",
-        "titulo": "Mannesmann maletín de llaves de vaso y puntas, 130 piezas",
-        "uso": "Carraca de 1/4, vasos de 4 a 14 mm y 100 puntas: el maletín que lo aprieta casi todo.",
-        "consejo": "Aprieta con la carraca pequeña sin pasarte: en tornillos pequeños, la fuerza de más rompe la rosca.",
-        "foto": "https://m.media-amazon.com/images/P/B009I4HRDW.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B009I4HRDW.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Clásico maletín Mannesmann de 130 piezas con carraca de 1/4 pulgada, 13 vasos hexagonales de 4 a 14 mm, prolongador y 100 puntas surtidas. Para bici, coche, muebles y electrodomésticos.",
-        "alt": "Mannesmann maletín de llaves de vaso y puntas, 130 piezas",
-        "lista": [
-            "130 piezas con carraca de 1/4 pulgada",
-            "Vasos de 4 a 14 mm y 100 puntas",
-            "Maletín duro para tenerlo todo junto"
-        ],
-        "oferta": false,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B009I4HRDW/?tag=bricolajeprac-21"
-    },
-    "bosch-carraca-12": {
-        "cat": "Herramientas",
-        "titulo": "Bosch destornillador de carraca con 12 puntas",
-        "uso": "Un destornillador para todo, con las puntas guardadas en el propio mango.",
-        "consejo": "La carraca ayuda mucho en tornillos largos: gira sin soltar el mango.",
-        "foto": "https://m.media-amazon.com/images/P/B0BX9DT6C3.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B0BX9DT6C3.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Destornillador de carraca Bosch con depósito emergente de 12 puntas y portapuntas magnético. Alto par para atornillar a mano con fuerza y sin buscar la punta por el cajón.",
-        "alt": "Bosch destornillador de carraca con 12 puntas",
-        "lista": [
-            "12 puntas guardadas en el mango",
-            "Portapuntas magnético",
-            "Carraca de alto par, agarre ergonómico"
-        ],
-        "oferta": false,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B0BX9DT6C3/?tag=bricolajeprac-21"
-    },
-    "bosch-universalbrush": {
-        "cat": "Mantenimiento",
-        "titulo": "Bosch UniversalBrush, cepillo de limpieza eléctrico",
-        "uso": "Para juntas, grifos, fogones y rincones donde el estropajo no llega.",
-        "consejo": "Deja actuar el producto de limpieza unos minutos y luego pasa el cepillo: sale sin frotar fuerte.",
-        "foto": "https://m.media-amazon.com/images/P/B08VMRR821.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B08VMRR821.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Cepillo eléctrico Bosch con batería integrada de 3,6 V, carga por micro USB y 4 accesorios de limpieza. Hace el trabajo de frotar por ti en juntas de azulejo, grifería y cocina.",
-        "alt": "Bosch UniversalBrush, cepillo de limpieza eléctrico",
-        "lista": [
-            "Batería integrada de 3,6 V, carga USB",
-            "4 accesorios de limpieza incluidos",
-            "Resistente a salpicaduras"
-        ],
-        "oferta": true,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B08VMRR821/?tag=bricolajeprac-21"
-    },
-    "stanley-maletin-142": {
-        "cat": "Herramientas",
-        "titulo": "Stanley maletín de mantenimiento de 142 piezas",
-        "uso": "Alicates, llave, nivel, martillo, cúter y sierra: la caja completa de casa.",
-        "consejo": "Si empiezas de cero en casa, esta caja más un taladro te cubre casi todo.",
-        "foto": "https://m.media-amazon.com/images/P/B08J3TG4NF.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B08J3TG4NF.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Maletín Stanley de 142 piezas con alicates, llave ajustable, nivel, flexómetro, destornilladores, sierra para metales, cúter y martillo. Todo lo de los arreglos, en un solo maletín.",
-        "alt": "Stanley maletín de mantenimiento de 142 piezas",
-        "lista": [
-            "142 piezas de mantenimiento",
-            "Nivel, flexómetro, martillo y cúter incluidos",
-            "Maletín rígido con todo ordenado"
-        ],
-        "oferta": false,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B08J3TG4NF/?tag=bricolajeprac-21"
-    },
-    "bosch-amoladora-gws": {
-        "cat": "Herramientas",
-        "titulo": "Bosch Professional amoladora angular GWS 7-125, 720 W",
-        "uso": "Para cortar metal, baldosa y piedra y quitar óxido con disco de 125 mm.",
-        "consejo": "Siempre gafas y guantes, y disco adecuado para cada material: el de metal no es para piedra.",
-        "foto": "https://m.media-amazon.com/images/P/B018YPAKS4.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B018YPAKS4.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Amoladora Bosch Professional de 720 W para discos de 125 mm, con empuñadura auxiliar y cubierta protectora. La herramienta de corte para los trabajos que el taladro no puede hacer.",
-        "alt": "Bosch Professional amoladora angular GWS 7-125, 720 W",
-        "lista": [
-            "720 W y disco de 125 mm",
-            "Empuñadura auxiliar y cubierta protectora",
-            "Ligera para su potencia"
-        ],
-        "oferta": false,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B018YPAKS4/?tag=bricolajeprac-21"
-    },
-    "blackdecker-710": {
-        "cat": "Herramientas",
-        "titulo": "Black+Decker taladro percutor con cable de 710 W",
-        "uso": "Potencia con cable para pared dura, sin pensar en baterías.",
-        "consejo": "En hormigón, broca SDS no; broca de widia, percutor puesto y sin apretar de más.",
-        "foto": "https://m.media-amazon.com/images/P/B07KYQH55Y.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B07KYQH55Y.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Taladro percutor Black+Decker de 710 W con velocidad variable y accesorios en bolsa blanda. Con cable no se queda sin batería en mitad del agujero: ideal para ladrillo y hormigón ligero.",
-        "alt": "Black+Decker taladro percutor con cable de 710 W",
-        "lista": [
-            "710 W con percutor y velocidad variable",
-            "Incluye accesorios en bolsa blanda",
-            "Sin baterías que cargar"
-        ],
-        "oferta": true,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B07KYQH55Y/?tag=bricolajeprac-21"
     },
     "bosch-detector-voltaje": {
         "cat": "Electricidad",
@@ -1085,86 +768,6 @@
         "credito": "Foto original del producto en Amazon.",
         "url": "https://www.amazon.es/dp/B0F2N8FTYN/?tag=bricolajeprac-21"
     },
-    "bosch-quigo-green": {
-        "cat": "Herramientas",
-        "titulo": "Bosch Quigo Green, nivel láser de líneas cruzadas",
-        "uso": "Líneas láser verdes para colgar cuadros y estanterías bien rectos.",
-        "consejo": "Marca primero con lápiz sobre la línea láser y taladra después sin el láser encendido.",
-        "foto": "https://m.media-amazon.com/images/P/B0CGXNPX9X.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B0CGXNPX9X.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Nivel láser de líneas cruzadas Bosch con láser verde, más visible que el rojo, alcance de hasta 12 m y abrazadera universal MM 2 para fijarlo donde quieras. Cuadros, estanterías y azulejos a nivel.",
-        "alt": "Bosch Quigo Green, nivel láser de líneas cruzadas",
-        "lista": [
-            "Láser verde de alta visibilidad",
-            "Alcance hasta 12 m, precisión ±0,6 mm/m",
-            "Abrazadera universal MM 2 incluida"
-        ],
-        "oferta": true,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B0CGXNPX9X/?tag=bricolajeprac-21"
-    },
-    "bosch-grapadora-ptk14": {
-        "cat": "Herramientas",
-        "titulo": "Bosch grapadora eléctrica PTK 14 EDT",
-        "uso": "Para tapizar, fijar tela, cartón y cables finos sin martillo.",
-        "consejo": "Prueba primero en un retal: la grapa tiene que quedar a ras, ni hundida ni sobresaliendo.",
-        "foto": "https://m.media-amazon.com/images/P/B0078GBG4S.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B0078GBG4S.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Grapadora eléctrica Bosch para grapas y clavos, pensada para tapicería, manualidades y fijaciones ligeras en madera. Dispara con un toque y deja la grapa bien asentada.",
-        "alt": "Bosch grapadora eléctrica PTK 14 EDT",
-        "lista": [
-            "Eléctrica, para grapas y clavos",
-            "Ideal para tapizar y manualidades",
-            "Disparo rápido y preciso"
-        ],
-        "oferta": false,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B0078GBG4S/?tag=bricolajeprac-21"
-    },
-    "bosch-pex300": {
-        "cat": "Herramientas",
-        "titulo": "Bosch lijadora excéntrica PEX 300 AE, 270 W",
-        "uso": "Para dejar la madera lisa antes de barnizar o pintar.",
-        "consejo": "Empieza con grano grueso y termina con fino: saltarse pasos se nota en el acabado.",
-        "foto": "https://m.media-amazon.com/images/P/B00507FK4O.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B00507FK4O.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Lijadora excéntrica Bosch de 270 W en maletín de transporte, con plato de 125 mm y hojas de lija de fijación rápida. Para muebles, puertas y quitar barniz viejo sin dejar marcas circulares.",
-        "alt": "Bosch lijadora excéntrica PEX 300 AE, 270 W",
-        "lista": [
-            "270 W y plato de 125 mm",
-            "En maletín de transporte",
-            "Lijado sin marcas circulares"
-        ],
-        "oferta": false,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B00507FK4O/?tag=bricolajeprac-21"
-    },
-    "bosch-pst650": {
-        "cat": "Herramientas",
-        "titulo": "Bosch sierra de calar PST 650, 500 W",
-        "uso": "Cortes curvos y rectos en madera para estanterías y arreglos.",
-        "consejo": "Deja que la hoja corte a su ritmo: empujar fuerte desvía el corte y rompe hojas.",
-        "foto": "https://m.media-amazon.com/images/P/B0087OTTAS.01._SCLZZZZZZZ_.jpg",
-        "fotos": [
-            "https://m.media-amazon.com/images/P/B0087OTTAS.01._SCLZZZZZZZ_.jpg"
-        ],
-        "descripcion": "Sierra de calar Bosch de 500 W en maletín, la clásica para cortar tableros, hacer huecos y recortar madera en casa. Fácil de guiar y con cambio de hoja sencillo.",
-        "alt": "Bosch sierra de calar PST 650, 500 W",
-        "lista": [
-            "500 W, en maletín",
-            "Corta madera, plástico y metal fino",
-            "Fácil de guiar en curvas"
-        ],
-        "oferta": true,
-        "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B0087OTTAS/?tag=bricolajeprac-21"
-    },
     "wera-vde": {
         "cat": "Electricidad",
         "titulo": "Wera Kraftform VDE, juego de destornilladores aislados",
@@ -1185,65 +788,65 @@
         "credito": "Foto original del producto en Amazon.",
         "url": "https://www.amazon.es/dp/B007BSNOCU/?tag=bricolajeprac-21"
     },
-    "stanley-flexometro": {
-        "cat": "Herramientas",
-        "titulo": "Stanley flexómetro Tylon de 3 metros",
-        "uso": "El flexómetro de bolsillo para medir antes de taladrar o comprar.",
-        "consejo": "Mide dos veces y taladra una: el flexómetro evita la mayoría de agujeros mal puestos.",
-        "foto": "https://m.media-amazon.com/images/P/B0009VX1ZQ.01._SCLZZZZZZZ_.jpg",
+    "bosch-universalbrush": {
+        "cat": "Mantenimiento",
+        "titulo": "Bosch UniversalBrush, cepillo de limpieza eléctrico",
+        "uso": "Para juntas, grifos, fogones y rincones donde el estropajo no llega.",
+        "consejo": "Deja actuar el producto de limpieza unos minutos y luego pasa el cepillo: sale sin frotar fuerte.",
+        "foto": "https://m.media-amazon.com/images/P/B08VMRR821.01._SCLZZZZZZZ_.jpg",
         "fotos": [
-            "https://m.media-amazon.com/images/P/B0009VX1ZQ.01._SCLZZZZZZZ_.jpg"
+            "https://m.media-amazon.com/images/P/B08VMRR821.01._SCLZZZZZZZ_.jpg"
         ],
-        "descripcion": "Cinta métrica Stanley Tylon de 3 m con revestimiento antidesgaste, funda bimaterial y bloqueo preciso. Pequeño para el bolsillo y suficiente para casi todo en casa.",
-        "alt": "Stanley flexómetro Tylon de 3 metros",
+        "descripcion": "Cepillo eléctrico Bosch con batería integrada de 3,6 V, carga por micro USB y 4 accesorios de limpieza. Hace el trabajo de frotar por ti en juntas de azulejo, grifería y cocina.",
+        "alt": "Bosch UniversalBrush, cepillo de limpieza eléctrico",
         "lista": [
-            "3 metros con revestimiento Tylon",
-            "Bloqueo preciso y gancho Tru-Zero",
-            "Funda bimaterial antideslizante"
+            "Batería integrada de 3,6 V, carga USB",
+            "4 accesorios de limpieza incluidos",
+            "Resistente a salpicaduras"
         ],
-        "oferta": false,
+        "oferta": true,
         "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B0009VX1ZQ/?tag=bricolajeprac-21"
+        "url": "https://www.amazon.es/dp/B08VMRR821/?tag=bricolajeprac-21"
     },
-    "victorinox-bantam": {
-        "cat": "Navajas y multiherramientas",
-        "titulo": "Victorinox Bantam, navaja suiza de 8 funciones",
-        "uso": "La navaja suiza fina para llevar siempre encima sin que pese.",
-        "consejo": "Para abrir paquetes y apaños pequeños es perfecta; para tornillos duros, mejor un destornillador de verdad.",
-        "foto": "https://m.media-amazon.com/images/P/B001U502K2.01._SCLZZZZZZZ_.jpg",
+    "llave-fontaneria": {
+        "cat": "Fontanería",
+        "titulo": "Amazon Basics, llave ajustable de boca ancha para fontanería",
+        "uso": "Para grifos, tuercas y sifones: boca ancha y agarre suave para trabajar en sitios estrechos.",
+        "consejo": "Envuelve la tuerca con un trapo si es cromada, para no marcarla al apretar.",
+        "foto": "https://m.media-amazon.com/images/P/B08L6WJ5SM.01._SCLZZZZZZZ_.jpg",
         "fotos": [
-            "https://m.media-amazon.com/images/P/B001U502K2.01._SCLZZZZZZZ_.jpg"
+            "https://m.media-amazon.com/images/P/B08L6WJ5SM.01._SCLZZZZZZZ_.jpg"
         ],
-        "descripcion": "Victorinox Bantam de 84 mm con 8 funciones: hoja grande, abrelatas, destapador, destornillador, pelacables, pinzas y palillo. Fina, ligera y hecha en Suiza.",
-        "alt": "Victorinox Bantam, navaja suiza de 8 funciones",
+        "descripcion": "Llave ajustable de boca ancha pensada para fontanería de casa: cambiar un grifo, apretar el sifón o soltar una tuerca bajo el fregadero. Mango con agarre suave y tamaño compacto para huecos pequeños.",
+        "alt": "Amazon Basics, llave ajustable de boca ancha para fontanería",
         "lista": [
-            "8 funciones en 84 mm",
-            "Hoja, abrelatas, destornillador y pinzas",
-            "Fina y ligera para el bolsillo"
+            "Boca ancha ajustable para tuercas de fontanería",
+            "Agarre suave y cómodo",
+            "Compacta: entra bajo el fregadero y tras la cisterna"
         ],
         "oferta": false,
         "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B001U502K2/?tag=bricolajeprac-21"
+        "url": "https://www.amazon.es/dp/B08L6WJ5SM/?tag=bricolajeprac-21"
     },
-    "amazon-basics-precision": {
-        "cat": "Electricidad",
-        "titulo": "Amazon Basics juego de destornillador y puntas de precisión, 51 piezas",
-        "uso": "Para móvil, consola, gafas, reloj y tornillos diminutos.",
-        "consejo": "Trabaja sobre una bandeja: los tornillos de móvil ruedan y desaparecen en un segundo.",
-        "foto": "https://m.media-amazon.com/images/P/B07V843T2W.01._SCLZZZZZZZ_.jpg",
+    "wagner-rodillo-pintura": {
+        "cat": "Pintura",
+        "titulo": "Wagner EasyRoll, rodillo de pintura con depósito de 550 ml",
+        "uso": "Pinta paredes y techos sin ir y venir a la cubeta: la pintura va dentro del rodillo.",
+        "consejo": "Carga el depósito poco a poco y pasa el rodillo en forma de W para repartir bien la pintura.",
+        "foto": "https://m.media-amazon.com/images/P/B09GXXN4M6.01._SCLZZZZZZZ_.jpg",
         "fotos": [
-            "https://m.media-amazon.com/images/P/B07V843T2W.01._SCLZZZZZZZ_.jpg"
+            "https://m.media-amazon.com/images/P/B09GXXN4M6.01._SCLZZZZZZZ_.jpg"
         ],
-        "descripcion": "Juego de precisión de 51 piezas con mango, puntas intercambiables y accesorios para electrónica pequeña: móviles, consolas, gafas y relojes. Todo en su estuche.",
-        "alt": "Amazon Basics juego de destornillador y puntas de precisión, 51 piezas",
+        "descripcion": "Rodillo Wagner con depósito de 550 ml que se rellena de forma controlada: menos goteos y menos viajes a la cubeta. Rodillo de 23 cm para paredes y techos con pinturas al agua.",
+        "alt": "Wagner EasyRoll, rodillo de pintura con depósito de 550 ml",
         "lista": [
-            "51 piezas de precisión",
-            "Para móvil, consola, gafas y reloj",
-            "Estuche para tenerlo ordenado"
+            "Depósito de 550 ml integrado, sin cubeta",
+            "Rodillo de 23 cm para paredes y techos",
+            "Para pinturas al agua: dispersión, látex y acrílicas"
         ],
-        "oferta": false,
+        "oferta": true,
         "credito": "Foto original del producto en Amazon.",
-        "url": "https://www.amazon.es/dp/B07V843T2W/?tag=bricolajeprac-21"
+        "url": "https://www.amazon.es/dp/B09GXXN4M6/?tag=bricolajeprac-21"
     }
 };
 
