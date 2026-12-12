@@ -41,6 +41,18 @@ button:hover,.buy:hover{background:#F7CA00}
 .rotator h3{margin:0 0 4px;font-size:clamp(20px,3vw,30px);font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.35)}
 .rotator p{margin:0;color:#fff;font-size:clamp(13px,1.8vw,17px);text-shadow:0 1px 3px rgba(0,0,0,.35)}
 @media(max-width:640px){.rotator{height:104px}.rotator img{width:70px;height:70px}}
+
+/* Tarjetas cuadriculadas y alineadas */
+.grid{align-items:stretch}
+.card{display:flex;flex-direction:column;height:100%}
+.card img{height:220px;object-fit:contain;flex:0 0 auto}
+.card .body{display:flex;flex-direction:column;flex:1}
+.card h2{min-height:2.5em;display:flex;align-items:flex-start}
+.card .body p:first-of-type{min-height:4.4em}
+.card .price{margin-top:auto}
+.card button{margin-top:10px}
+@media(max-width:800px){.card img{height:180px}}
+@media(max-width:480px){.card img{height:220px}.card h2,.card .body p:first-of-type{min-height:0}}
 </style></head><body>
 <header class="topbar"><div class="logo">Lo Más Vendido <span>en Amazon</span></div><button class="loc" id="locbtn" type="button"><small>Entregar en</small><span id="locname">Zaragoza</span> ▾</button><form class="locform" id="locform"><input id="locinput" type="text" placeholder="Escribe tu ciudad o código postal" aria-label="Buscar ubicación"><button type="submit">Guardar</button></form><div class="search"><input id="q" type="search" placeholder="Buscar entre los 20 más vendidos…" aria-label="Buscar productos"><button type="button" id="qbtn">Buscar</button></div></header>
 <main class="wrap"><section class="banner"><h2>Descubre los productos más vendidos</h2><p>Los 20 productos que más se venden en Amazon España, del primero al último.</p></section><section class="rotator" aria-label="Categorías destacadas">
