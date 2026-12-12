@@ -447,10 +447,7 @@
     <button type="button" class="btn-ofertas" id="btn-ver-ofertas">Ver ofertas</button>
   </section>
 
-  <h1 id="productos-titulo">Herramientas y recambios para arreglos de casa</h1>
-  <p class="lede">Cien artículos para los arreglos de casa: veinte en cada menú, con <strong>foto del producto de verdad</strong>, no una foto parecida.
-  Pincha <strong>«Ver la oferta aquí»</strong> y seguirás en nuestra página, con la ficha completa.
-  Solo desde esa ficha, si decides comprar, pasarás a Amazon.</p>
+  
 
   <section class="grid" id="rejilla" aria-label="Productos">
 <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="bosch easydrill 18v 40 taladro atornillador a bateria 18 v">
@@ -4103,7 +4100,6 @@
   var buscadorCat = document.getElementById("buscador-cat");
   var tarjetas = Array.prototype.slice.call(document.querySelectorAll(".card"));
   var sinResultados = document.getElementById("sin-resultados");
-  var productosTitulo = document.getElementById("productos-titulo");
   var categoria = "todo";
 
   function normalizar(texto) {
@@ -4123,9 +4119,7 @@
       if (mostrar) visibles++;
     });
     sinResultados.hidden = visibles !== 0;
-    productosTitulo.textContent = categoria === "ofertas"
-      ? "Recomendados para arreglos de casa"
-      : "Herramientas y recambios para arreglos de casa";
+
   }
   function ponerCategoria(cat) {
     categoria = cat;
@@ -4136,7 +4130,6 @@
     filtrar();
   }
   function irAProductos() {
-    productosTitulo.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   buscador.addEventListener("input", filtrar);
   buscadorCat.addEventListener("change", function () { ponerCategoria(buscadorCat.value); });
