@@ -403,14 +403,10 @@
       <select id="buscador-cat" aria-label="Categoría de búsqueda">
         <option value="todo">Todo</option>
         <option value="ofertas">Recomendados</option>
-        <option value="taladro">Taladro y brocas</option>
-        <option value="cerraduras">Cerraduras</option>
-        <option value="persianas">Persianas</option>
-        <option value="electricidad">Electricidad</option>
-        <option value="fontaneria">Fontanería</option>
         <option value="herramientas">Herramientas</option>
+        <option value="mantenimiento">Mantenimiento</option>
       </select>
-      <input id="buscador" type="search" placeholder="Buscar en Bricolaje Práctico: taladro, brocas, cerradura, persiana…" aria-label="Buscar en la tienda" />
+      <input id="buscador" type="search" placeholder="Buscar en Bricolaje Práctico: WD-40, Knipex, Victorinox…" aria-label="Buscar en la tienda" />
       <button type="submit" aria-label="Buscar">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <circle cx="10.5" cy="10.5" r="7" stroke="#131921" stroke-width="2.6"/>
@@ -425,12 +421,8 @@
   <div class="cats-inner" id="categorias">
     <button type="button" class="chip" data-cat="todo" aria-pressed="true">☰ Todo</button>
     <button type="button" class="chip chip-ofertas" data-cat="ofertas" aria-pressed="false"><span class="punto" aria-hidden="true">●</span> Recomendados</button>
-    <button type="button" class="chip" data-cat="taladro" aria-pressed="false">Taladro y brocas</button>
-    <button type="button" class="chip" data-cat="cerraduras" aria-pressed="false">Cerraduras</button>
-    <button type="button" class="chip" data-cat="persianas" aria-pressed="false">Persianas</button>
-    <button type="button" class="chip" data-cat="electricidad" aria-pressed="false">Electricidad</button>
-    <button type="button" class="chip" data-cat="fontaneria" aria-pressed="false">Fontanería</button>
     <button type="button" class="chip" data-cat="herramientas" aria-pressed="false">Herramientas</button>
+    <button type="button" class="chip" data-cat="mantenimiento" aria-pressed="false">Mantenimiento</button>
     <span class="cats-derecha">Arreglos de casa, sin rodeos</span>
   </div>
 </nav>
@@ -450,147 +442,61 @@
   </section>
 
   <h1 id="productos-titulo">Herramientas y recambios para arreglos de casa</h1>
-  <p class="lede">Herramientas y recambios de los arreglos de cada día: <strong>cerraduras, persianas, taladro, electricidad y fontanería</strong>. Las fotos son orientativas; el producto exacto se ve en Amazon.
+  <p class="lede">Cuatro clásicos de los arreglos de casa, con <strong>foto del producto de verdad</strong>, no una foto parecida.
   Pincha <strong>«Ver la oferta aquí»</strong> y seguirás en nuestra página, con la ficha completa.
   Solo desde esa ficha, si decides comprar, pasarás a Amazon.</p>
 
   <section class="grid" id="rejilla" aria-label="Productos">
-    <article class="card" data-cat="taladro" data-oferta="si" data-buscar="taladro atornillador makita bateria">
+    <article class="card" data-cat="mantenimiento" data-oferta="si" data-buscar="wd-40 wd40 lubricante bisagra cerradura oxido spray aflojatodo">
       <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="taladro-makita" aria-label="Ver la ficha de Taladro atornillador inalámbrico Makita DF333DSAE 12V"><img src="https://images.pexels.com/photos/7411666/pexels-photo-7411666.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Taladro atornillador inalámbrico (foto orientativa)" loading="lazy" /></button>
+      <button type="button" class="card-photo" data-detalle="wd40-doble-accion" aria-label="Ver la ficha de WD-40 Producto Multi-Uso Doble Acción, spray 400 ml"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WD-40_Smart_Straw.JPG/960px-WD-40_Smart_Straw.JPG" alt="Bote de WD-40 Producto Multi-Uso con cánula Doble Acción" loading="lazy" /></button>
       <div class="card-body">
-        <span class="cat">Taladro y brocas</span>
-        <h2><button type="button" data-detalle="taladro-makita">Taladro atornillador inalámbrico Makita DF333DSAE 12V</button></h2>
-        <p class="use">Para atornillar y taladrar en casa sin cable: muebles, bisagras, tacos y arreglos de cada día.</p>
+        <span class="cat">Mantenimiento</span>
+        <h2><button type="button" data-detalle="wd40-doble-accion">WD-40 Producto Multi-Uso Doble Acción, spray 400 ml</button></h2>
+        <p class="use">El bote de siempre para bisagras que chirrían, cerraduras duras, tornillos agarrotados y piezas con óxido.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="taladro-makita">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="wd40-doble-accion">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
     </article>
-    <article class="card" data-cat="cerraduras" data-oferta="si" data-buscar="bombin cerradura ifam llave seguridad">
+    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="knipex tenaza llave alicate tuerca racor grifo fontaneria">
       <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="bombin-ifam" aria-label="Ver la ficha de Bombín de seguridad IFAM WX1000 30x40 níquel"><img src="https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Llave en una cerradura de puerta (foto orientativa)" loading="lazy" /></button>
-      <div class="card-body">
-        <span class="cat">Cerraduras</span>
-        <h2><button type="button" data-detalle="bombin-ifam">Bombín de seguridad IFAM WX1000 30x40 níquel</button></h2>
-        <p class="use">Para cambiar el bombín de la puerta y ganar seguridad sin cambiar toda la cerradura.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="bombin-ifam">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="persianas" data-oferta="no" data-buscar="persiana cinta enrollador electrico meross">
-      
-      <button type="button" class="card-photo" data-detalle="enrollador-meross" aria-label="Ver la ficha de Enrollador eléctrico de cinta de persiana Meross Matter"><img src="https://images.pexels.com/photos/10822336/pexels-photo-10822336.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Persiana en una ventana (foto orientativa)" loading="lazy" /></button>
-      <div class="card-body">
-        <span class="cat">Persianas</span>
-        <h2><button type="button" data-detalle="enrollador-meross">Enrollador eléctrico de cinta de persiana Meross Matter</button></h2>
-        <p class="use">Para subir y bajar la persiana de cinta sin tirar a mano, desde el móvil o con horarios.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="enrollador-meross">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="electricidad" data-oferta="si" data-buscar="detector voltaje corriente electricidad enchufe">
-      <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="detector-venlab" aria-label="Ver la ficha de Detector de voltaje sin contacto VENLAB VD200"><img src="https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Trabajo eléctrico con cables (foto orientativa)" loading="lazy" /></button>
-      <div class="card-body">
-        <span class="cat">Electricidad</span>
-        <h2><button type="button" data-detalle="detector-venlab">Detector de voltaje sin contacto VENLAB VD200</button></h2>
-        <p class="use">Para comprobar si un cable o enchufe tiene corriente sin tocarlo: lo primero antes de cambiar una lámpara o un enchufe.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="detector-venlab">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="taladro" data-oferta="no" data-buscar="brocas juego taladro multiusos">
-      
-      <button type="button" class="card-photo" data-detalle="brocas-multiusos" aria-label="Ver la ficha de Juego de 5 brocas multiusos 4, 5, 6, 8 y 10 mm"><img src="https://images.pexels.com/photos/11820640/pexels-photo-11820640.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Brocas de taladro (foto orientativa)" loading="lazy" /></button>
-      <div class="card-body">
-        <span class="cat">Taladro y brocas</span>
-        <h2><button type="button" data-detalle="brocas-multiusos">Juego de 5 brocas multiusos 4, 5, 6, 8 y 10 mm</button></h2>
-        <p class="use">Un juego para salir del paso en madera, chapa, yeso y mampostería sin cambiar de broca cada vez.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="brocas-multiusos">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="fontaneria" data-oferta="no" data-buscar="desatascador desague fregadero ducha sifon">
-      
-      <button type="button" class="card-photo" data-detalle="desatascador-hg" aria-label="Ver la ficha de Desatascador de cañerías HG, 1 litro"><img src="https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Desagüe de lavabo (foto orientativa)" loading="lazy" /></button>
-      <div class="card-body">
-        <span class="cat">Fontanería</span>
-        <h2><button type="button" data-detalle="desatascador-hg">Desatascador de cañerías HG, 1 litro</button></h2>
-        <p class="use">Para atascos de fregadero, ducha y sifones por pelo, jabón y restos, sin desmontar tuberías.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="desatascador-hg">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="electricidad" data-oferta="no" data-buscar="destornilladores electricista aislados">
-      
-      <button type="button" class="card-photo" data-detalle="destornilladores-blostm" aria-label="Ver la ficha de Juego de 7 destornilladores de electricista BLOSTM aislados 1000 V"><img src="https://images.pexels.com/photos/5583097/pexels-photo-5583097.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Destornilladores de trabajo (foto orientativa)" loading="lazy" /></button>
-      <div class="card-body">
-        <span class="cat">Electricidad</span>
-        <h2><button type="button" data-detalle="destornilladores-blostm">Juego de 7 destornilladores de electricista BLOSTM aislados 1000 V</button></h2>
-        <p class="use">Para enchufes, interruptores y cuadros: destornilladores aislados para trabajar con más seguridad.</p>
-        <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
-        <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="destornilladores-blostm">Ver la oferta aquí</button>
-          <p class="sigue-aqui">Sigues en nuestra página</p>
-        </div>
-      </div>
-    </article>
-    <article class="card" data-cat="herramientas" data-oferta="si" data-buscar="nivel laser colgar cuadros estanteria">
-      <span class="badge-oferta">Recomendado</span>
-      <button type="button" class="card-photo" data-detalle="nivel-laser-hychika" aria-label="Ver la ficha de Nivel láser autonivelante HYCHIKA verde, 15 m"><img src="https://images.pexels.com/photos/6474119/pexels-photo-6474119.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Nivel láser en una obra (foto orientativa)" loading="lazy" /></button>
+      <button type="button" class="card-photo" data-detalle="knipex-8603125" aria-label="Ver la ficha de Knipex mini-tenaza llave 86 03 125, 125 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Knipex_Zangenschl%C3%BCssel-8894.jpg/960px-Knipex_Zangenschl%C3%BCssel-8894.jpg" alt="Mini-tenaza llave Knipex 86 03 125 de 125 mm" loading="lazy" /></button>
       <div class="card-body">
         <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="nivel-laser-hychika">Nivel láser autonivelante HYCHIKA verde, 15 m</button></h2>
-        <p class="use">Para colgar cuadros, muebles y estanterías rectos a la primera, sin ir midiendo cada pocos centímetros.</p>
+        <h2><button type="button" data-detalle="knipex-8603125">Knipex mini-tenaza llave 86 03 125, 125 mm</button></h2>
+        <p class="use">Alicate y llave en una sola herramienta pequeña: aprieta tuercas y racores sin marcar el cromado.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="nivel-laser-hychika">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="knipex-8603125">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
     </article>
-    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="multiherramienta alicates navaja">
-      
-      <button type="button" class="card-photo" data-detalle="multiherramienta-flissa" aria-label="Ver la ficha de Multiherramienta FLISSA 15 en 1 con alicates"><img src="https://images.pexels.com/photos/5583076/pexels-photo-5583076.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Alicates y herramientas (foto orientativa)" loading="lazy" /></button>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="victorinox mountaineer navaja suiza multiherramienta bolsillo">
+      <button type="button" class="card-photo" data-detalle="victorinox-mountaineer" aria-label="Ver la ficha de Victorinox Mountaineer, navaja suiza de 18 funciones, 91 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Swiss_army_knife_closed_20050612.jpg/960px-Swiss_army_knife_closed_20050612.jpg" alt="Navaja suiza Victorinox Mountaineer roja cerrada" loading="lazy" /></button>
       <div class="card-body">
         <span class="cat">Herramientas</span>
-        <h2><button type="button" data-detalle="multiherramienta-flissa">Multiherramienta FLISSA 15 en 1 con alicates</button></h2>
-        <p class="use">Alicates, navaja, destornilladores, sierra y tijeras en el bolsillo para los arreglos pequeños del día a día.</p>
+        <h2><button type="button" data-detalle="victorinox-mountaineer">Victorinox Mountaineer, navaja suiza de 18 funciones, 91 mm</button></h2>
+        <p class="use">La navaja suiza de bolsillo para llevar siempre encima: hoja, tijeras, destornilladores, lima y sacacorchos.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="multiherramienta-flissa">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-mountaineer">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
     </article>
-    <article class="card" data-cat="fontaneria" data-oferta="no" data-buscar="moho humedad juntas bano antimoho">
-      
-      <button type="button" class="card-photo" data-detalle="antimoho-hg" aria-label="Ver la ficha de HG eliminador de manchas de humedad y moho, 500 ml"><img src="https://images.pexels.com/photos/4098761/pexels-photo-4098761.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Limpieza de baño con spray (foto orientativa)" loading="lazy" /></button>
+    <article class="card" data-cat="herramientas" data-oferta="no" data-buscar="victorinox swiss champ navaja suiza multiherramienta alicates">
+      <button type="button" class="card-photo" data-detalle="victorinox-swiss-champ" aria-label="Ver la ficha de Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg" alt="Navaja suiza Victorinox Swiss Champ con todas las herramientas abiertas" loading="lazy" /></button>
       <div class="card-body">
-        <span class="cat">Fontanería</span>
-        <h2><button type="button" data-detalle="antimoho-hg">HG eliminador de manchas de humedad y moho, 500 ml</button></h2>
-        <p class="use">Para las manchas negras de juntas, silicona y azulejos del baño y la cocina.</p>
+        <span class="cat">Herramientas</span>
+        <h2><button type="button" data-detalle="victorinox-swiss-champ">Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm</button></h2>
+        <p class="use">La Victorinox más completa de bolsillo: alicates, tijeras, lupa, sierras, destornilladores y mucho más.</p>
         <p class="price-note">Precio: <b>ver precio en Amazon</b></p>
         <div class="card-actions">
-          <button type="button" class="btn-ver-oferta" data-detalle="antimoho-hg">Ver la oferta aquí</button>
+          <button type="button" class="btn-ver-oferta" data-detalle="victorinox-swiss-champ">Ver la oferta aquí</button>
           <p class="sigue-aqui">Sigues en nuestra página</p>
         </div>
       </div>
@@ -637,7 +543,7 @@
       <img id="ficha-foto" alt="" />
       <div class="galeria">
         <div class="miniaturas" id="ficha-miniaturas" role="group" aria-label="Más fotos del producto"></div>
-        <p class="foto-nota">Fotos orientativas del tipo de producto; el producto exacto se ve en Amazon.</p>
+        <p class="foto-nota" id="ficha-foto-nota">Foto del producto.</p>
       </div>
     </div>
     <div>
@@ -671,6 +577,9 @@
   Bricolaje Práctico · Herramientas y recambios para arreglos de casa.
   Como Afiliado de Amazon, gano con las compras que cumplan los requisitos.
   Los precios y la disponibilidad se confirman en Amazon antes de pagar.
+  Fotos de producto de Wikimedia Commons: WD-40, ZooFari (CC BY); Knipex 86 03 125, © Raimond Spekking (CC BY-SA 4.0);
+  Victorinox Mountaineer, Bergsten (dominio público); Victorinox Swiss Champ, VSchagow (CC BY-SA 4.0).
+  Las marcas pertenecen a sus propietarios; se nombran solo para identificar cada producto.
 </footer>
 
 
@@ -719,177 +628,88 @@
   /* Aquí irán los productos reales, cada uno con su ficha:
      categoría, título, foto, uso, características y consejo. */
   var productos = {
-  "taladro-makita": {
-    "cat": "Taladro y brocas",
-    "titulo": "Taladro atornillador inalámbrico Makita DF333DSAE 12V",
-    "uso": "Para atornillar y taladrar en casa sin cable: muebles, bisagras, tacos y arreglos de cada día.",
-    "consejo": "Con dos baterías no te quedas tirado a mitad de faena: una trabajando y la otra cargando.",
-    "foto": "https://images.pexels.com/photos/7411666/pexels-photo-7411666.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/7411666/pexels-photo-7411666.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/7480246/pexels-photo-7480246.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/8832024/pexels-photo-8832024.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un taladro atornillador a batería de 12 V pensado para el trabajo de casa: montar muebles, colgar estanterías, poner bisagras, apretar tornillos y hacer agujeros para tacos sin ir arrastrando un cable por el piso. Al venir con dos baterías y cargador, mientras una trabaja la otra puede estar cargando, así no te quedas parado a mitad de un montaje. Para arreglos de cada día es el tamaño cómodo: más manejable que un taladro grande y suficiente para madera, yeso y los taladros habituales de un piso.",
-    "alt": "Taladro atornillador inalámbrico (foto orientativa)",
-    "lista": [
-      "12 V, con 2 baterías y cargador",
-      "Taladro y atornillador en una sola herramienta",
-      "Ideal para muebles, puertas y pequeños montajes"
-    ],
-    "oferta": true,
-    "url": "https://www.amazon.es/dp/B07MM56G1W/?tag=bricolajeprac-21"
-  },
-  "bombin-ifam": {
-    "cat": "Cerraduras",
-    "titulo": "Bombín de seguridad IFAM WX1000 30x40 níquel",
-    "uso": "Para cambiar el bombín de la puerta y ganar seguridad sin cambiar toda la cerradura.",
-    "consejo": "Mide bien tu bombín antes de pedir: 30 por fuera y 40 por dentro no es lo mismo que al revés.",
-    "foto": "https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/7641991/pexels-photo-7641991.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/792034/pexels-photo-792034.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/279810/pexels-photo-279810.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "El bombín es la parte de la cerradura donde metes la llave, y cambiarlo es la forma más sencilla de mejorar la seguridad de la puerta sin cambiar la cerradura entera: se quita un tornillo, sale el viejo y entra el nuevo. Este IFAM WX1000 es de medida 30x40 con acabado níquel, trae 5 llaves y protección antibumping y antitaladro, que son las dos formas más habituales de forzar un bombín flojo. Va bien cuando cambias de piso, pierdes llaves o el bombín de siempre ya gira duro y con holgura.",
-    "alt": "Llave en una cerradura de puerta (foto orientativa)",
-    "lista": [
-      "Medida 30x40, acabado níquel",
-      "5 llaves incluidas",
-      "Protección antibumping y antitaladro"
-    ],
-    "oferta": true,
-    "url": "https://www.amazon.es/dp/B07N2TQ91V/?tag=bricolajeprac-21"
-  },
-  "enrollador-meross": {
-    "cat": "Persianas",
-    "titulo": "Enrollador eléctrico de cinta de persiana Meross Matter",
-    "uso": "Para subir y bajar la persiana de cinta sin tirar a mano, desde el móvil o con horarios.",
-    "consejo": "Comprueba que tu persiana es de cinta y que el hueco de la pared da para el aparato antes de pedirlo.",
-    "foto": "https://images.pexels.com/photos/10822336/pexels-photo-10822336.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/10822336/pexels-photo-10822336.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/19166538/pexels-photo-19166538.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/9270061/pexels-photo-9270061.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un recogedor eléctrico que sustituye a la cajita manual de la pared donde se enrolla la cinta de la persiana. En vez de tirar de la cinta a mano, la persiana sube y baja con motor, y al ser WiFi y compatible con Matter se puede manejar desde el móvil y poner horarios, por ejemplo que suba sola por la mañana. Está pensado para persianas de cinta de hasta 45 kg, que cubre la mayoría de persianas de piso. Es de esos arreglos que se notan cada día, sobre todo en persianas grandes o que van duras.",
-    "alt": "Persiana en una ventana (foto orientativa)",
-    "lista": [
-      "Para persianas de cinta de hasta 45 kg",
-      "Conexión WiFi y compatible con Matter",
-      "Sustituye al recogedor manual de la pared"
-    ],
-    "oferta": false,
-    "url": "https://www.amazon.es/dp/B0F3CR6MSF/?tag=bricolajeprac-21"
-  },
-  "detector-venlab": {
-    "cat": "Electricidad",
-    "titulo": "Detector de voltaje sin contacto VENLAB VD200",
-    "uso": "Para comprobar si un cable o enchufe tiene corriente sin tocarlo: lo primero antes de cambiar una lámpara o un enchufe.",
-    "consejo": "Aunque no pite, corta siempre la corriente en el cuadro antes de tocar cables. El detector avisa, no protege.",
-    "foto": "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/34054464/pexels-photo-34054464.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5691588/pexels-photo-5691588.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un detector de voltaje sin contacto: lo acercas a un cable, un enchufe o una lámpara y te avisa si hay corriente sin tener que tocar nada ni desmontar. Es la comprobación que hay que hacer antes de cambiar un enchufe, un interruptor o una lámpara, para saber si de verdad has cortado la corriente que toca. Este VENLAB VD200 tiene doble rango de 12 a 1000 V y linterna incorporada, útil cuando trabajas en un hueco oscuro o en el cuadro. Ojo: avisa, pero no protege; la corriente se corta siempre en el cuadro antes de tocar cables.",
-    "alt": "Trabajo eléctrico con cables (foto orientativa)",
-    "lista": [
-      "Doble rango: 12-1000 V",
-      "Detección sin contacto",
-      "Linterna incorporada"
-    ],
-    "oferta": true,
-    "url": "https://www.amazon.es/dp/B0B292F21Q/?tag=bricolajeprac-21"
-  },
-  "brocas-multiusos": {
-    "cat": "Taladro y brocas",
-    "titulo": "Juego de 5 brocas multiusos 4, 5, 6, 8 y 10 mm",
-    "uso": "Un juego para salir del paso en madera, chapa, yeso y mampostería sin cambiar de broca cada vez.",
-    "consejo": "Para tacos de 6 y 8 mm, que son los que más se usan en casa, aquí tienes la broca justa.",
-    "foto": "https://images.pexels.com/photos/11820640/pexels-photo-11820640.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/11820640/pexels-photo-11820640.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/7479039/pexels-photo-7479039.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/16679649/pexels-photo-16679649.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un juego de cinco brocas multiusos de 4, 5, 6, 8 y 10 mm, que son las medidas que más se usan en casa: la de 6 y la de 8 para los tacos habituales de estanterías, cuadros y muebles de baño, y las demás para salir del paso. Están pensadas para madera, chapa, placas de yeso y mampostería sin ir cambiando de tipo de broca en cada agujero, y el vástago hexagonal agarra bien en el taladro sin patinar. Para tener en la caja y no quedarte sin broca el día que toca colgar algo.",
-    "alt": "Brocas de taladro (foto orientativa)",
-    "lista": [
-      "5 medidas: 4, 5, 6, 8 y 10 mm",
-      "Para madera, chapas, placas de yeso y mampostería",
-      "Vástago hexagonal, agarra bien en el taladro"
-    ],
-    "oferta": false,
-    "url": "https://www.amazon.es/dp/B08H8P6JYL/?tag=bricolajeprac-21"
-  },
-  "desatascador-hg": {
-    "cat": "Fontanería",
-    "titulo": "Desatascador de cañerías HG, 1 litro",
-    "uso": "Para atascos de fregadero, ducha y sifones por pelo, jabón y restos, sin desmontar tuberías.",
-    "consejo": "Si el atasco vuelve cada poco, el problema suele estar en el sifón: ábrelo y límpialo, que es gratis.",
-    "foto": "https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/31213992/pexels-photo-31213992.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/4194980/pexels-photo-4194980.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un desatascador líquido de 1 litro, listo para usar, para los atascos típicos de fregadero, ducha y lavabo: pelo, jabón, grasa y restos que van cerrando el desagüe poco a poco. Se echa por el desagüe, se deja actuar el tiempo que marca el fabricante y se enjuaga, sin desmontar tuberías ni llamar a nadie. Según la ficha actúa en menos de 30 minutos y es delicado con las tuberías de plástico, que son las de la mayoría de pisos. Si el atasco vuelve cada poco, revisa también el sifón, que a veces el tapón está ahí.",
-    "alt": "Desagüe de lavabo (foto orientativa)",
-    "lista": [
-      "Botella de 1 litro, listo para usar",
-      "Actúa en menos de 30 minutos según el fabricante",
-      "Delicado con tuberías de plástico"
-    ],
-    "oferta": false,
-    "url": "https://www.amazon.es/dp/B008OENKKG/?tag=bricolajeprac-21"
-  },
-  "destornilladores-blostm": {
-    "cat": "Electricidad",
-    "titulo": "Juego de 7 destornilladores de electricista BLOSTM aislados 1000 V",
-    "uso": "Para enchufes, interruptores y cuadros: destornilladores aislados para trabajar con más seguridad.",
-    "consejo": "Aun con destornilladores aislados, corta la corriente antes. Y si el tornillo está pasado, no fuerces: cambia el mecanismo.",
-    "foto": "https://images.pexels.com/photos/5583097/pexels-photo-5583097.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/5583097/pexels-photo-5583097.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5583095/pexels-photo-5583095.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5583091/pexels-photo-5583091.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un juego de siete destornilladores de electricista, planos y de estrella, aislados VDE hasta 1000 V. Son los de usar en enchufes, interruptores, lámparas y cuadros, donde un destornillador normal con el mango pelado o la varilla al aire es un riesgo si queda corriente. Las puntas son magnéticas y endurecidas, así el tornillo se queda pegado y no se cae dentro de la caja del mecanismo. Aun con aislamiento, la norma sigue siendo la misma: cortar la corriente en el cuadro antes de tocar.",
-    "alt": "Destornilladores de trabajo (foto orientativa)",
-    "lista": [
-      "7 piezas: planos y de estrella",
-      "Aislados VDE hasta 1000 V",
-      "Puntas magnéticas y endurecidas"
-    ],
-    "oferta": false,
-    "url": "https://www.amazon.es/dp/B09GBJHHYT/?tag=bricolajeprac-21"
-  },
-  "nivel-laser-hychika": {
-    "cat": "Herramientas",
-    "titulo": "Nivel láser autonivelante HYCHIKA verde, 15 m",
-    "uso": "Para colgar cuadros, muebles y estanterías rectos a la primera, sin ir midiendo cada pocos centímetros.",
-    "consejo": "Marca la línea con lápiz en dos puntos antes de taladrar: si mueves el nivel, no pierdes la referencia.",
-    "foto": "https://images.pexels.com/photos/6474119/pexels-photo-6474119.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/6474119/pexels-photo-6474119.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/6473973/pexels-photo-6473973.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/5493674/pexels-photo-5493674.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un nivel láser autonivelante de luz verde con alcance de 15 m: lo pones en un punto de la habitación y te marca la línea recta en la pared para colgar cuadros, muebles, estanterías o azulejos sin ir midiendo cada pocos centímetros ni fiarte del ojo. Se nivela solo y tiene modo manual para marcar ángulos, por ejemplo en una escalera. Trae soporte magnético giratorio de 360 grados y dos pilas incluidas, así que se puede pegar a un perfil o apoyar donde convenga. Para que todo quede recto a la primera y no haya que rehacer agujeros.",
-    "alt": "Nivel láser en una obra (foto orientativa)",
-    "lista": [
-      "Láser verde, alcance de 15 m",
-      "Autonivelante, con modo manual para ángulos",
-      "Soporte magnético giratorio 360° y 2 pilas incluidas"
-    ],
-    "oferta": true,
-    "url": "https://www.amazon.es/dp/B0D5CX7SFL/?tag=bricolajeprac-21"
-  },
-  "multiherramienta-flissa": {
-    "cat": "Herramientas",
-    "titulo": "Multiherramienta FLISSA 15 en 1 con alicates",
-    "uso": "Alicates, navaja, destornilladores, sierra y tijeras en el bolsillo para los arreglos pequeños del día a día.",
-    "consejo": "No sustituye a la caja de herramientas, pero para apretar, cortar y salir del paso va de maravilla.",
-    "foto": "https://images.pexels.com/photos/5583076/pexels-photo-5583076.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/5583076/pexels-photo-5583076.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/7019392/pexels-photo-7019392.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/6412542/pexels-photo-6412542.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Una multiherramienta plegable 15 en 1 de acero inoxidable, con alicates como pieza principal y además cortador de alambre, navaja, destornilladores, sierra y tijeras, con bolsita de transporte. No sustituye a la caja de herramientas, pero para los arreglos pequeños del día a día —apretar una tuerca, cortar una brida, abrir un paquete, sacar un tornillo flojo— lo llevas en el bolsillo y resuelves sin ir a buscar nada. Muy práctica para llevar encima cuando vas de piso en piso.",
-    "alt": "Alicates y herramientas (foto orientativa)",
-    "lista": [
-      "15 funciones en una sola herramienta plegable",
-      "Acero inoxidable, con bolsita de transporte",
-      "Alicates, cortador de alambre, navaja y destornilladores"
-    ],
-    "oferta": false,
-    "url": "https://www.amazon.es/dp/B0C5QL3YJR/?tag=bricolajeprac-21"
-  },
-  "antimoho-hg": {
-    "cat": "Fontanería",
-    "titulo": "HG eliminador de manchas de humedad y moho, 500 ml",
-    "uso": "Para las manchas negras de juntas, silicona y azulejos del baño y la cocina.",
-    "consejo": "Ventila bien, usa guantes y busca de dónde viene la humedad: si no se arregla el origen, el moho vuelve.",
-    "foto": "https://images.pexels.com/photos/4098761/pexels-photo-4098761.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "fotos": ["https://images.pexels.com/photos/4098761/pexels-photo-4098761.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/4098576/pexels-photo-4098576.jpeg?auto=compress&cs=tinysrgb&w=900", "https://images.pexels.com/photos/4239101/pexels-photo-4239101.jpeg?auto=compress&cs=tinysrgb&w=900"],
-    "descripcion": "Un spray de 500 ml para eliminar las manchas de humedad y moho que salen en juntas, silicona, azulejos y paredes del baño y la cocina, esas manchas negras que no salen frotando con el limpiador normal. Sirve para interior y exterior. Como todo producto de este tipo, hay que ventilar bien y usar guantes. Y lo importante: limpia la mancha, pero si la humedad viene de una fuga o de condensación constante, hay que arreglar el origen, porque si no el moho vuelve a salir en unas semanas.",
-    "alt": "Limpieza de baño con spray (foto orientativa)",
-    "lista": [
-      "Spray de 500 ml",
-      "Para juntas, silicona, azulejos y paredes",
-      "Interior y exterior"
-    ],
-    "oferta": false,
-    "url": "https://www.amazon.es/dp/B01FXNE9S2/?tag=bricolajeprac-21"
-  }
-};
+    "wd40-doble-accion": {
+      "cat": "Mantenimiento",
+      "titulo": "WD-40 Producto Multi-Uso Doble Acción, spray 400 ml",
+      "uso": "El bote de siempre para bisagras que chirrían, cerraduras duras, tornillos agarrotados y piezas con óxido.",
+      "consejo": "Echa poco y espera un minuto antes de forzar: en tornillos y cerraduras, la paciencia afloja más que la fuerza. Y no lo uses como aceite de cerradura a la larga; para el bombín, mejor grafito.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WD-40_Smart_Straw.JPG/960px-WD-40_Smart_Straw.JPG",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WD-40_Smart_Straw.JPG/960px-WD-40_Smart_Straw.JPG"
+      ],
+      "descripcion": "El WD-40 de toda la vida en bote de 400 ml con cánula Doble Acción: levantada, pulveriza fino y llega al rincón; bajada, spray ancho para cubrir más superficie. Sirve para lubricar bisagras, rodamientos y cadenas, aflojar tuercas y tornillos agarrotados, desplazar la humedad de contactos y piezas mojadas, limpiar grasa y restos, y proteger el metal del óxido. Es el bote que conviene tener en el cajón de los arreglos: puerta que chirría, persiana que va dura, candado que no gira o tornillo que no sale, primero WD-40 y luego ya se mira si hace falta cambiar la pieza.",
+      "alt": "Bote de WD-40 Producto Multi-Uso con cánula Doble Acción",
+      "lista": [
+        "Bote de 400 ml con cánula Doble Acción: chorro preciso o spray ancho",
+        "Lubrica, afloja piezas agarrotadas y protege del óxido",
+        "Desplaza la humedad y limpia grasa y suciedad"
+      ],
+      "oferta": true,
+      "credito": "Foto del producto: ZooFari, vía Wikimedia Commons (CC BY).",
+      "url": "https://www.amazon.es/dp/B07KGJLSKS/?tag=bricolajeprac-21"
+    },
+    "knipex-8603125": {
+      "cat": "Herramientas",
+      "titulo": "Knipex mini-tenaza llave 86 03 125, 125 mm",
+      "uso": "Alicate y llave en una sola herramienta pequeña: aprieta tuercas y racores sin marcar el cromado.",
+      "consejo": "Para racores de grifo y latiguillos es de lo mejor: boca plana y paralela, aprieta sin comerse las caras como una llave inglesa floja.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Knipex_Zangenschl%C3%BCssel-8894.jpg/960px-Knipex_Zangenschl%C3%BCssel-8894.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Knipex_Zangenschl%C3%BCssel-8894.jpg/960px-Knipex_Zangenschl%C3%BCssel-8894.jpg"
+      ],
+      "descripcion": "La mini-tenaza llave de Knipex, referencia 86 03 125: 125 mm de largo, cabe en el bolsillo y sustituye a un juego de llaves fijas pequeñas. Las mordazas son planas y se cierran en paralelo, así que aprietan tuercas, racores y piezas cromadas sin marcarlas, cosa que una tenaza normal no hace. Se ajusta en varias posiciones y agarra tuercas de hasta unos 23 mm. Para fontanería fina, grifería, latiguillos, bicis y mecánica pequeña es una herramienta de las que se quedan para años: acero bueno, ajuste fino y cero holgura.",
+      "alt": "Mini-tenaza llave Knipex 86 03 125 de 125 mm",
+      "lista": [
+        "Referencia Knipex 86 03 125, 125 mm de largo",
+        "Mordazas planas y paralelas: no marca cromados ni caras planas",
+        "Ajuste en varias posiciones, tuercas hasta unos 23 mm"
+      ],
+      "oferta": true,
+      "credito": "Foto del producto: © Raimond Spekking, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B00I8N282O/?tag=bricolajeprac-21"
+    },
+    "victorinox-mountaineer": {
+      "cat": "Herramientas",
+      "titulo": "Victorinox Mountaineer, navaja suiza de 18 funciones, 91 mm",
+      "uso": "La navaja suiza de bolsillo para llevar siempre encima: hoja, tijeras, destornilladores, lima y sacacorchos.",
+      "consejo": "No sustituye a la caja de herramientas, pero para abrir, cortar, apretar un tornillo flojo y salir del paso es la que siempre va encima.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Swiss_army_knife_closed_20050612.jpg/960px-Swiss_army_knife_closed_20050612.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Swiss_army_knife_closed_20050612.jpg/960px-Swiss_army_knife_closed_20050612.jpg"
+      ],
+      "descripcion": "La Mountaineer es la Victorinox clásica de 91 mm y 18 funciones, artículo 1.3743, con las cachas rojas de siempre. Trae hoja grande y pequeña, tijeras, sacacorchos, abrelatas con destornillador de 3 mm, abrebotellas con destornillador de 6 mm y pelacables, escariador, lima de uñas, lima y sierra de metal, gancho multiusos, anilla, pinzas y palillo. Pesa poco más de 100 gramos y cabe en cualquier bolsillo. Para el día a día de arreglos pequeños —un tornillo flojo, una brida que cortar, un paquete que abrir— es la multiherramienta que no estorba y siempre está.",
+      "alt": "Navaja suiza Victorinox Mountaineer roja cerrada",
+      "lista": [
+        "18 funciones, 91 mm cerrada, artículo Victorinox 1.3743",
+        "Hoja grande y pequeña, tijeras, sacacorchos y destornilladores",
+        "Lima y sierra de metal, pinzas y palillo incluidos"
+      ],
+      "oferta": false,
+      "credito": "Foto del producto: Bergsten, vía Wikimedia Commons (dominio público).",
+      "url": "https://www.amazon.es/dp/B0001P1580/?tag=bricolajeprac-21"
+    },
+    "victorinox-swiss-champ": {
+      "cat": "Herramientas",
+      "titulo": "Victorinox Swiss Champ, navaja suiza de 33 funciones, 91 mm",
+      "uso": "La Victorinox más completa de bolsillo: alicates, tijeras, lupa, sierras, destornilladores y mucho más.",
+      "consejo": "Es más gruesa que una navaja normal: para llevar en la caja de herramientas o en la mochila va perfecta; en el bolsillo del pantalón se nota.",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg",
+      "fotos": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg/960px-2021051303_Draufsicht_Victorinox_Swiss_Champ_alle_Werkzeuge_2021.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2021051304_Vier_Werkzeuge_Oberseite_Swiss_Champ_2021.jpg/960px-2021051304_Vier_Werkzeuge_Oberseite_Swiss_Champ_2021.jpg"
+      ],
+      "descripcion": "La Swiss Champ es el modelo grande de Victorinox en formato bolsillo: 91 mm cerrada y 33 funciones. Además de hojas, tijeras, sacacorchos y destornilladores planos y Phillips, trae alicates multiuso con cortaalambres, lupa, sierra de madera, sierra y lima de metal, cincel, regla, bolígrafo, pinzas y palillo. Es, en pequeño, media caja de herramientas: para tener en casa, en el coche o en la mochila de los arreglos y no quedarse tirado por una tontería. Fabricada en Suiza, con la calidad de siempre de la marca.",
+      "alt": "Navaja suiza Victorinox Swiss Champ con todas las herramientas abiertas",
+      "lista": [
+        "33 funciones, 91 mm cerrada",
+        "Alicates multiuso, tijeras, lupa y sierras de madera y metal",
+        "Destornilladores planos y Phillips, cincel y bolígrafo"
+      ],
+      "oferta": false,
+      "credito": "Fotos del producto: VSchagow, vía Wikimedia Commons (CC BY-SA 4.0).",
+      "url": "https://www.amazon.es/dp/B0001GS19U/?tag=bricolajeprac-21"
+    }
+  };
 
   var paginaProducto = document.getElementById("pagina-producto");
   var mainEl = document.querySelector("main");
@@ -938,6 +758,7 @@
     var foto = document.getElementById("ficha-foto");
     foto.src = p.foto;
     foto.alt = p.alt;
+    document.getElementById("ficha-foto-nota").textContent = p.credito || "Foto del producto.";
     document.getElementById("ficha-descripcion").textContent = p.descripcion || p.uso;
     var miniaturas = document.getElementById("ficha-miniaturas");
     miniaturas.innerHTML = "";
