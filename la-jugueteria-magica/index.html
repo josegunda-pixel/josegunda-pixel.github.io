@@ -339,16 +339,6 @@
         <a class="btn" href="#tienda">Entrar en la tienda <span class="arrow" aria-hidden="true">→</span></a>
         <span class="cta-note">99 juguetes ★ Los más vendidos</span>
       </div>
-      <p class="contador-visitas" style="display:inline-block;margin:16px 0 0;padding:6px 14px;border:1px solid rgba(212,175,55,.7);border-radius:999px;color:#fff7e0;background:rgba(90,10,20,.45);font-size:.9rem;letter-spacing:.04em">👁 Visitas: <span id="contador-visitas">…</span></p>
-      <script>
-      (function() {
-        var el = document.getElementById("contador-visitas");
-        fetch("https://abacus.jasoncameron.dev/hit/josegunda-pixel-tiendas/la-jugueteria-magica")
-          .then(function(r) { return r.json(); })
-          .then(function(d) { el.textContent = Number(d.value).toLocaleString("es-ES"); })
-          .catch(function() { el.parentNode.style.display = "none"; });
-      })();
-      </script>
     </div>
   </div>
 
