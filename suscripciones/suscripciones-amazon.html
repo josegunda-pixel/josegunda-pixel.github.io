@@ -38,6 +38,8 @@ a{color:inherit}
 .hero p.lead{color:#e2eaf8;font-size:19px;margin:16px 0 24px;max-width:34em;text-shadow:0 1px 12px rgba(0,0,0,.6)}
 .hero .btn-ghost{background:rgba(10,19,38,.45);backdrop-filter:blur(6px);border-color:#8fa3c8}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .cta-row{display:grid;grid-template-columns:1fr 1fr;max-width:600px}
+.hero .cta-row .btn{justify-content:center;text-align:center;white-space:nowrap;padding-left:16px;padding-right:16px}
 .btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:999px;font-family:Archivo,sans-serif;font-weight:800;font-size:16.5px;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
 .btn:active{transform:scale(.98)}
 .btn-orange{background:var(--orange);color:#1a1200}
@@ -103,6 +105,7 @@ footer p{max-width:60em}
   .hero .wrap{padding-top:44px;padding-bottom:48px}
   .hero::before{background-position:68% 42%;opacity:.68}
   .hero::after{background:linear-gradient(180deg,rgba(10,19,38,.82) 0%,rgba(10,19,38,.62) 55%,rgba(10,19,38,.40) 100%)}
+  .hero .cta-row{grid-template-columns:1fr;max-width:420px}
   .cards,.steps{grid-template-columns:1fr}
   .sticky{display:flex}
   section{padding-top:40px}
@@ -122,10 +125,10 @@ footer p{max-width:60em}
       <h1>Prime gratis 30 días y Audible <span class="hl">por 0,99 €/mes</span></h1>
       <p class="lead">Envíos rápidos sin gastos de envío, películas y series con Prime Video, y miles de audiolibros para escuchar donde quieras. Prime es gratis el primer mes y Audible cuesta solo 0,99 € al mes durante los tres primeros meses. Cancela cuando quieras si no te convence.</p>
       <div class="cta-row">
-        <a class="btn btn-orange" href="https://www.amazon.es/amazonprime?tag=bricolajeprac-21" target="_blank" rel="nofollow sponsored noopener">Empezar mi mes gratis de Prime</a>
+        <a class="btn btn-orange" href="https://www.amazon.es/amazonprime?tag=bricolajeprac-21" target="_blank" rel="nofollow sponsored noopener">Prime gratis 30 días</a>
         <a class="btn btn-teal" href="https://www.amazon.es/hz/audible/arya/mlp?linkCode=sl2&tag=bricolajeprac-21" target="_blank" rel="nofollow sponsored noopener">Audible por 0,99 €/mes</a>
       </div>
-      <small>Sin permanencia · Cancela en cualquier momento desde tu cuenta de Amazon</small>
+      <small>Audible: 0,99 €/mes durante los 3 primeros meses · Sin permanencia, cancela cuando quieras</small>
     </div>
   </div>
 </header>
