@@ -110,7 +110,12 @@
       }
       .back:hover, .back:focus-visible { text-decoration: underline; }
       .hero { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
-      .hero > img { display: block; width: 100%; height: auto; aspect-ratio: 243 / 90; object-fit: cover; background: #f7f7f5; }
+      /* Entrada de cada marca pequeña, para que la foto no se difumine al estirarla */
+      .hero > img {
+        display: block; width: min(210px, 55vw); height: auto;
+        aspect-ratio: 243 / 90; object-fit: contain;
+        margin: 22px 22px 0; border-radius: 10px; background: #f7f7f5;
+      }
       .hero-body { padding: 22px 22px 26px; color: #131921; }
       .hero-body .tagline { margin: 0 0 18px; font-size: 1.125rem; color: #4b5563; max-width: 40em; line-height: 1.5; }
       .cats { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
