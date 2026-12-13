@@ -411,7 +411,17 @@
           <a class="cta" href="#tienda">Entrar en la tienda <span class="flecha" aria-hidden="true">→</span></a>
           <a class="cta2" href="#como-elegimos">Cómo elegimos</a>
         </div>
-        <ul class="mini-lista">
+        <p class="contador-visitas" style="display:inline-block;margin:18px 0 0;padding:6px 14px;border:1px solid rgba(45,212,238,.45);border-radius:999px;color:#a5f3fc;background:rgba(8,47,73,.55);font-size:.9rem;letter-spacing:.04em">👁 Visitas: <span id="contador-visitas">…</span></p>
+      <script>
+      (function() {
+        var el = document.getElementById("contador-visitas");
+        fetch("https://abacus.jasoncameron.dev/hit/josegunda-pixel-tiendas/robots-con-ia")
+          .then(function(r) { return r.json(); })
+          .then(function(d) { el.textContent = Number(d.value).toLocaleString("es-ES"); })
+          .catch(function() { el.parentNode.style.display = "none"; });
+      })();
+      </script>
+      <ul class="mini-lista">
           <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a3e635" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg> Rankings claros</li>
           <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a3e635" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg> Fichas completas</li>
           <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a3e635" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg> Enlaces a Amazon</li>
