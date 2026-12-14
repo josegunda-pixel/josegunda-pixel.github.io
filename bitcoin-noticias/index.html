@@ -556,6 +556,15 @@
   @media (min-width:1100px){.side-ad-right{display:flex;height:300px}}
   .side-ad-left{display:flex;justify-content:center;width:160px;height:300px;margin:24px auto;overflow:hidden}
   .side-ad iframe{display:block;border:0}
+
+  /* Segunda unidad Adsterra 160x300 bajo cada lateral (solo pantallas anchas) */
+  .side-ad-2{display:none}
+  @media (min-width:1100px){
+    .side-ad-2{display:flex;position:fixed;top:632px;z-index:30;width:160px;height:300px;margin:0;padding:0;align-items:flex-start;justify-content:center;overflow:hidden}
+    .side-ad-2-left{left:max(8px,calc(50% - 510px - 176px))}
+    .side-ad-2-right{right:max(8px,calc(50% - 510px - 176px))}
+    .side-ad-2 iframe{display:block;border:0}
+  }
   @media (min-width:1100px){
     .wrap{max-width:min(1020px,calc(100vw - 384px))}
     .side-ad{
@@ -1029,7 +1038,13 @@
 <div class="side-ad side-ad-left adsterra-side" aria-label="Publicidad">
 <iframe title="Publicidad" width="160" height="300" scrolling="no" style="border:0;display:block" srcdoc="<!DOCTYPE html><html><head><meta charset='utf-8'><style>html,body{margin:0;padding:0;overflow:hidden}</style></head><body><script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script><script data-cfasync='false' src='https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24'></script></body></html>"></iframe>
 </div>
+<div class="side-ad-2 side-ad-2-left adsterra-side" aria-label="Publicidad">
+<iframe title="Publicidad" width="160" height="300" scrolling="no" style="border:0;display:block" srcdoc="<!DOCTYPE html><html><head><meta charset='utf-8'><style>html,body{margin:0;padding:0;overflow:hidden}</style></head><body><script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script><script data-cfasync='false' src='https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24'></script></body></html>"></iframe>
+</div>
 <div class="side-ad side-ad-right adsterra-side" aria-label="Publicidad">
+<iframe title="Publicidad" width="160" height="300" scrolling="no" style="border:0;display:block" srcdoc="<!DOCTYPE html><html><head><meta charset='utf-8'><style>html,body{margin:0;padding:0;overflow:hidden}</style></head><body><script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script><script data-cfasync='false' src='https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24'></script></body></html>"></iframe>
+</div>
+<div class="side-ad-2 side-ad-2-right adsterra-side" aria-label="Publicidad">
 <iframe title="Publicidad" width="160" height="300" scrolling="no" style="border:0;display:block" srcdoc="<!DOCTYPE html><html><head><meta charset='utf-8'><style>html,body{margin:0;padding:0;overflow:hidden}</style></head><body><script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script><script data-cfasync='false' src='https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24'></script></body></html>"></iframe>
 </div>
 
