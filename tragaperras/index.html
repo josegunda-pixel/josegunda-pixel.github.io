@@ -3,184 +3,238 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tragaperras gratis — 5 carretes, 4 temas, sin dinero real</title>
-<meta name="description" content="Tragaperras gratis de 5 carretes y 10 líneas con temas de Egipto, frutas, tesoro y gemas. Fichas virtuales, sin registro y sin dinero real.">
+<title>Tesoro del Nilo — Tragaperras</title>
+<meta name="description" content="Máquina tragaperras de temática egipcia: 5 carretes, 10 líneas, comodín y tiradas bonus.">
 <style>
-*{box-sizing:border-box}
-:root{--bg1:#3b1d7a;--bg2:#150a33;--frame1:#5b2bd9;--frame2:#34147e;--accent:#ffd23f;--soft:#cfc6ff}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:radial-gradient(1200px 620px at 50% -120px,var(--bg1),var(--bg2) 62%);color:#fff;text-align:center;min-height:100vh;transition:background .5s}
-body.egipto{--bg1:#8a5a12;--bg2:#241503;--frame1:#b07d1e;--frame2:#5e3d08;--accent:#ffe08a;--soft:#f3ddae}
-body.frutas{--bg1:#7a1d4e;--bg2:#2b0a1e;--frame1:#c22b6e;--frame2:#6e123c;--accent:#ffd23f;--soft:#ffd3e6}
-body.tesoro{--bg1:#0d5c63;--bg2:#04272b;--frame1:#12808a;--frame2:#07454c;--accent:#ffd23f;--soft:#bfeef2}
-body.gemas{--bg1:#1d2f7a;--bg2:#070f33;--frame1:#2743c2;--frame2:#101f63;--accent:#7ee7ff;--soft:#c6d4ff}
-header{padding:22px 16px 4px}
-h1{margin:0;font-size:clamp(28px,5vw,46px);letter-spacing:.5px}
-h1 .gold{color:var(--accent)}
-.sub{color:var(--soft);margin:8px auto 0;max-width:680px;font-size:16px;line-height:1.45}
-.free{display:inline-block;margin-top:10px;background:rgba(0,0,0,.35);border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
-.ad{margin:18px auto;display:flex;justify-content:center;max-width:100%;overflow:hidden}
-.themes{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:4px 12px 0}
-.themes button{cursor:pointer;border:2px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);color:#fff;border-radius:16px;padding:10px 18px;font-size:17px;font-weight:800}
-.themes button.sel{border-color:var(--accent);background:var(--accent);color:#22103f}
-.machine{margin:16px auto 8px;max-width:720px;background:linear-gradient(180deg,var(--frame1),var(--frame2));border:4px solid var(--accent);border-radius:28px;padding:20px 16px 24px;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:background .5s}
-.machine h2{margin:0 0 14px;font-size:clamp(22px,4vw,30px)}
-.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;background:rgba(0,0,0,.35);border-radius:18px;padding:10px}
-.cell{background:linear-gradient(180deg,#ffffff,#e8e4f5);border-radius:12px;font-size:clamp(34px,8.5vw,62px);line-height:1.3;padding:8px 0;box-shadow:inset 0 -8px 0 rgba(0,0,0,.08)}
-.cell.spinning{animation:shake .12s infinite;filter:blur(.6px)}
-.cell.win{background:linear-gradient(180deg,#fff3b0,#ffd23f);outline:3px solid #ff7a00;animation:pulse .45s infinite alternate}
-@keyframes shake{0%{transform:translateY(-3px)}50%{transform:translateY(3px)}100%{transform:translateY(-3px)}}
-@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.06)}}
-.panel{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.box{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 16px;min-width:128px}
-.box small{display:block;color:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:1px}
-.box strong{font-size:26px;color:var(--accent)}
-.controls{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:18px}
-button{cursor:pointer;border:0;border-radius:14px;font-weight:800}
-#spin{background:linear-gradient(180deg,#ffb300,#ff7a00);color:#fff;font-size:27px;padding:16px 54px;box-shadow:0 8px 0 #b35400}
-#spin:active{transform:translateY(4px);box-shadow:0 4px 0 #b35400}
-#spin:disabled{opacity:.55;cursor:wait}
-#auto{background:rgba(255,255,255,.16);color:#fff;font-size:16px;padding:14px 20px}
-#auto.on{background:var(--accent);color:#22103f}
-.bets{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.bets button{background:rgba(255,255,255,.14);color:#fff;padding:9px 16px;font-size:16px}
-.bets button.sel{background:var(--accent);color:#22103f}
-#msg{min-height:30px;font-size:20px;font-weight:700;margin:16px 0 0;color:#ffe98a}
-.how{max-width:680px;margin:16px auto 0;color:var(--soft);font-size:15px;line-height:1.55;padding:0 8px}
-table{margin:14px auto;border-collapse:collapse;color:#eee}
-td{padding:5px 14px;font-size:17px;text-align:left}
-td:last-child{text-align:right;color:var(--accent);font-weight:700}
-.note{color:var(--soft);font-size:13px;max-width:680px;margin:22px auto 34px;padding:0 16px;line-height:1.5}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#12081f;color:#fff;overflow-x:hidden}
+/* ===== ESCENARIO PANTALLA COMPLETA ===== */
+.stage{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 8px 14px;
+background:
+ radial-gradient(900px 420px at 50% -60px,rgba(255,190,60,.45),transparent 65%),
+ radial-gradient(700px 500px at 8% 90%,rgba(255,120,0,.28),transparent 60%),
+ radial-gradient(700px 500px at 92% 90%,rgba(255,120,0,.28),transparent 60%),
+ linear-gradient(180deg,#2b1450 0%,#4a1e63 34%,#6e2a4d 58%,#3a1408 100%)}
+.stage::before,.stage::after{content:"";position:absolute;top:0;bottom:0;width:110px;pointer-events:none;opacity:.85;
+background:
+ repeating-linear-gradient(90deg,rgba(0,0,0,.45) 0 8px,rgba(255,205,110,.28) 8px 22px,rgba(120,60,10,.55) 22px 40px,rgba(0,0,0,.5) 40px 48px),
+ linear-gradient(180deg,#8a5a1e,#5c3408 60%,#2e1804)}
+.stage::before{left:0;box-shadow:inset -28px 0 34px rgba(0,0,0,.75)}
+.stage::after{right:0;box-shadow:inset 28px 0 34px rgba(0,0,0,.75)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:120px;pointer-events:none;
+background:linear-gradient(180deg,transparent,rgba(20,8,0,.9)),repeating-linear-gradient(90deg,rgba(255,190,90,.13) 0 2px,transparent 2px 90px)}
+h1{position:relative;z-index:2;margin:2px 0 8px;text-align:center;font-size:clamp(30px,6.2vw,64px);letter-spacing:2px;line-height:1;
+background:linear-gradient(180deg,#fff7c4 5%,#ffd23f 35%,#ff8a00 62%,#ffe98a 88%);-webkit-background-clip:text;background-clip:text;color:transparent;
+filter:drop-shadow(0 3px 0 #5c2400) drop-shadow(0 6px 14px rgba(0,0,0,.7))}
+h1 .ankh{-webkit-text-fill-color:#ffd23f;font-size:.72em;vertical-align:.08em}
+.wrap{position:relative;z-index:2;display:flex;align-items:center;gap:14px;width:min(1240px,100%);justify-content:center}
+/* ===== PANELES LATERALES ===== */
+.side{flex:0 0 168px;text-align:center;background:linear-gradient(180deg,#4a0e2e,#2a0718);border:3px solid #d99a26;border-radius:18px;
+padding:18px 12px;box-shadow:0 0 0 3px #6e4300,0 18px 40px rgba(0,0,0,.65),inset 0 0 30px rgba(255,160,0,.18)}
+.side h3{margin:0 0 8px;font-size:21px;letter-spacing:1px;color:#ffd23f;text-shadow:0 2px 0 #000}
+.side p{margin:6px 0;font-size:15px;line-height:1.35;color:#ffe9c4}
+.side .big{font-size:30px;font-weight:900;color:#fff;text-shadow:0 2px 0 #000}
+.side button{margin-top:10px;width:100%;padding:11px 6px;border-radius:11px;border:2px solid #ffd23f;background:linear-gradient(180deg,#ffb300,#e66d00);
+color:#fff;font-family:inherit;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 5px 0 #7a3c00}
+.side button:active{transform:translateY(3px);box-shadow:0 2px 0 #7a3c00}
+.side button.on{background:linear-gradient(180deg,#37d67a,#128a43);box-shadow:0 5px 0 #075c29}
+.gem{width:20px;height:20px;margin:-30px auto 12px;transform:rotate(45deg);background:radial-gradient(circle at 35% 35%,#fff,#ff5a5a 45%,#a30000);
+border:2px solid #ffd23f;box-shadow:0 0 16px rgba(255,80,80,.9)}
+/* ===== MÁQUINA ===== */
+.machine{flex:1 1 auto;max-width:880px;background:linear-gradient(180deg,#a86f14,#6e4300 55%,#4a2c00);border:4px solid #ffd23f;border-radius:22px;
+padding:14px;box-shadow:0 0 0 4px #7a4d00,0 30px 70px rgba(0,0,0,.75),inset 0 2px 0 rgba(255,255,255,.55)}
+.hiero{text-align:center;color:#ffe98a;font-size:clamp(13px,2vw,19px);letter-spacing:10px;text-shadow:0 2px 2px #000;padding:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;background:#1c0b02;padding:9px;border-radius:14px;
+box-shadow:inset 0 0 0 3px #d99a26,inset 0 0 44px #000}
+.cell{position:relative;aspect-ratio:1/.92;display:flex;align-items:center;justify-content:center;border-radius:10px;overflow:hidden;
+background:radial-gradient(120% 100% at 50% 0%,#5a2d10,#331704 70%);box-shadow:inset 0 0 0 2px rgba(255,190,80,.28),inset 0 -14px 22px rgba(0,0,0,.55);
+font-size:clamp(38px,7.4vw,76px);line-height:1;user-select:none}
+.cell .sym{filter:drop-shadow(0 5px 4px rgba(0,0,0,.65));transition:transform .15s}
+.cell.spin .sym{filter:blur(2px) drop-shadow(0 5px 4px rgba(0,0,0,.65));animation:roll .09s infinite}
+@keyframes roll{0%{transform:translateY(-7px)}50%{transform:translateY(7px)}100%{transform:translateY(-7px)}}
+.cell.win{background:radial-gradient(120% 100% at 50% 0%,#ffe98a,#b96a00 75%);box-shadow:inset 0 0 0 3px #fff2b0,0 0 26px rgba(255,210,63,.95)}
+.cell.win .sym{transform:scale(1.16)}
+.card{font-weight:900;font-style:italic;text-shadow:0 3px 0 rgba(0,0,0,.55),0 0 18px currentColor}
+.cA{color:#ff3b30}.cK{color:#35c759}.cQ{color:#e040fb}.cJ{color:#30d158}.c10{color:#32ade6}
+/* ===== BARRA INFERIOR ===== */
+.bar{position:relative;z-index:2;width:min(1240px,100%);margin-top:12px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between;
+background:linear-gradient(180deg,rgba(70,32,4,.96),rgba(34,14,0,.98));border:3px solid #d99a26;border-radius:18px;padding:12px 18px;
+box-shadow:0 18px 44px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,230,160,.5)}
+.readout{font-size:clamp(15px,2.2vw,21px);letter-spacing:1px;color:#ffe9c4;line-height:1.5}
+.readout b{color:#ffd23f;font-size:1.18em}
+#msg{flex:1;text-align:center;font-size:clamp(18px,3vw,30px);font-weight:900;letter-spacing:1px;color:#fff;text-shadow:0 3px 0 #000,0 0 22px rgba(255,190,60,.65);min-width:200px}
+.controls{display:flex;align-items:center;gap:12px}
+.round{width:54px;height:54px;border-radius:50%;border:3px solid #ffd23f;background:radial-gradient(circle at 35% 30%,#6b4a1e,#241100);
+color:#fff;font-size:30px;font-weight:900;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.6)}
+.round:active{transform:scale(.94)}
+#spin{width:104px;height:104px;border-radius:50%;border:5px solid #ffd23f;cursor:pointer;color:#fff;font-family:inherit;
+background:radial-gradient(circle at 35% 28%,#ffb35c,#e66d00 58%,#9c4300);box-shadow:0 10px 0 #5c2400,0 22px 40px rgba(0,0,0,.7),inset 0 3px 8px rgba(255,255,255,.65);
+font-size:34px;line-height:1}
+#spin small{display:block;font-size:14px;font-weight:900;letter-spacing:2px;margin-top:3px}
+#spin:active{transform:translateY(6px);box-shadow:0 4px 0 #5c2400,0 14px 28px rgba(0,0,0,.7)}
+#spin:disabled{opacity:.6;cursor:wait}
+#auto.on{background:radial-gradient(circle at 35% 30%,#37d67a,#0c6e35)}
+.coin{position:fixed;z-index:50;font-size:30px;pointer-events:none;animation:fall 1.5s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.15}}
+/* ===== PUBLICIDAD Y PIE ===== */
+.ads{background:linear-gradient(180deg,#1c0b02,#12081f);padding:26px 12px 8px;text-align:center}
+.ad{margin:20px auto;display:flex;justify-content:center;max-width:100%;overflow:hidden}
+.pay{max-width:760px;margin:8px auto;color:#e8dcc0;font-size:16px;line-height:1.55;padding:0 14px}
+.pay td{padding:4px 16px;text-align:left}.pay td:last-child{text-align:right;color:#ffd23f;font-weight:700}
+table{margin:10px auto;border-collapse:collapse}
+.note{color:#9d8fc0;font-size:12px;max-width:680px;margin:24px auto 30px;padding:0 16px;line-height:1.5;text-align:center}
+@media(max-width:980px){.side{display:none}.stage::before,.stage::after{width:34px}}
+@media(max-width:560px){.bar{justify-content:center}.readout{text-align:center}#spin{width:88px;height:88px}}
 </style>
 </head>
-<body class="egipto">
-<header>
-<h1>🎰 Tragaperras <span class="gold">gratis</span></h1>
-<p class="sub">Máquina de 5 carretes y 10 líneas, con cuatro pantallas para cambiar: Egipto, Frutas, Tesoro y Gemas.</p>
-<span class="free">100% gratis · fichas virtuales · sin dinero real ni premios</span>
-</header>
+<body>
+<section class="stage">
+<div class="floor"></div>
+<h1><span class="ankh">☥</span> TESORO DEL NILO <span class="ankh">☥</span></h1>
+<div class="wrap">
+<aside class="side"><div class="gem"></div><h3>SUPER GIRO</h3><p>Apuesta</p><div class="big" id="superBet">40</div>
+<p>Premios ×2 en cada tirada</p><button id="superBtn">ACTIVAR</button></aside>
 
+<main class="machine">
+<div class="hiero">☥ 👁 ☀ 🪲 ☥ 👁 ☀ 🪲 ☥</div>
+<div class="grid" id="grid"></div>
+</main>
+
+<aside class="side"><div class="gem"></div><h3>BONUS</h3><p>10 tiradas bonus</p><p>por</p><div class="big" id="buyPrice">2.000</div>
+<button id="buyBtn">COMPRAR</button></aside>
+</div>
+
+<div class="bar">
+<div class="readout">CRÉDITO <b id="credits">1.000</b><br>APUESTA <b id="betview">20</b></div>
+<div id="msg">¡GIRA PARA GANAR!</div>
+<div class="controls">
+<button class="round" id="minus" aria-label="Bajar apuesta">−</button>
+<button id="spin" aria-label="Girar">↻<small>GIRAR</small></button>
+<button class="round" id="plus" aria-label="Subir apuesta">+</button>
+<button class="round" id="auto" aria-label="Automático" title="Automático">▶</button>
+</div>
+</div>
+</section>
+
+<section class="ads">
 <div class="ad">
 <script>atOptions={'key':'7ee26093ac2691d8c7fa83897cd0a04a','format':'iframe','height':90,'width':728,'params':{}};</script>
 <script data-cfasync="false" src="https://bicea.org/22/7ee26093ac2691d8c7fa83897cd0a04a"></script>
 </div>
-
-<nav class="themes" id="themes" aria-label="Elige el tema de la máquina">
-<button data-theme="egipto" class="sel">🏺 Egipto</button>
-<button data-theme="frutas">🍒 Frutas</button>
-<button data-theme="tesoro">🪙 Tesoro</button>
-<button data-theme="gemas">💎 Gemas</button>
-</nav>
-
-<main class="machine">
-<h2 id="themetitle">🏺 Tesoros de Egipto</h2>
-<div class="grid" id="grid"></div>
-<div class="panel">
-<div class="box"><small>Fichas</small><strong id="credits">1000</strong></div>
-<div class="box"><small>Apuesta total</small><strong id="betview">20</strong></div>
-<div class="box"><small>Líneas</small><strong>10</strong></div>
-<div class="box"><small>Premio</small><strong id="win">0</strong></div>
+<div class="pay">
+<p><b>Cómo se juega:</b> elige tu apuesta y pulsa GIRAR. Hay 10 líneas de premio: si en una línea salen 3, 4 o 5 símbolos iguales seguidos desde la izquierda, esa línea paga. El 📖 es comodín, sustituye a cualquier símbolo, y si salen 3 o más 📖 en cualquier sitio ganas 10 tiradas bonus con premios dobles.</p>
+<table>
+<tr><td>👑 Faraón ×5</td><td>x500</td></tr>
+<tr><td>🐺 Anubis ×5</td><td>x250</td></tr>
+<tr><td>👁️ Ojo ×5</td><td>x150</td></tr>
+<tr><td>🪲 Escarabajo ×5</td><td>x100</td></tr>
+<tr><td>A / K ×5</td><td>x60</td></tr>
+<tr><td>Q / J / 10 ×5</td><td>x40</td></tr>
+</table>
 </div>
-<div class="controls">
-<button id="spin">¡GIRAR!</button>
-<button id="auto">Giro auto: no</button>
-</div>
-<div class="bets" id="bets">
-<button data-bet="10">10</button>
-<button data-bet="20" class="sel">20</button>
-<button data-bet="50">50</button>
-<button data-bet="100">100</button>
-<button data-bet="200">200</button>
-</div>
-<p id="msg">Elige pantalla, apuesta y pulsa GIRAR.</p>
-<p class="how"><strong>Cómo se gana:</strong> salen 5 carretes × 3 filas. Hay 10 líneas de premio (las 3 filas, las diagonales y las formas en V). Si en una línea salen 3, 4 o 5 símbolos iguales seguidos desde la izquierda, esa línea paga según la tabla. Varias líneas pueden pagar en la misma tirada.</p>
-<table id="paytable"></table>
-</main>
-
 <div class="ad">
 <script>atOptions={'key':'960b8f66cd13ede4411fdd39ee9167fd','format':'iframe','height':250,'width':300,'params':{}};</script>
 <script data-cfasync="false" src="https://bicea.org/22/960b8f66cd13ede4411fdd39ee9167fd"></script>
 </div>
-
 <div class="ad">
 <script async data-cfasync="false" src="https://bicea.org/21/8a5ebb3dbc20bb40e89c9cac9c5fe9d1"></script>
 <div id="container-8a5ebb3dbc20bb40e89c9cac9c5fe9d1"></div>
 </div>
-
 <div class="ad">
 <script>atOptions={'key':'f4336df8f4abeea8a5eacd8bc17e0031','format':'iframe','height':50,'width':320,'params':{}};</script>
 <script data-cfasync="false" src="https://bicea.org/22/f4336df8f4abeea8a5eacd8bc17e0031"></script>
 </div>
-
-<p class="note">Juego gratuito de entretenimiento. Las fichas son virtuales, no tienen valor y no se pueden cambiar por dinero ni premios. No es un casino con dinero real. Esta página contiene publicidad.</p>
+<p class="note">Entretenimiento con fichas virtuales sin valor: no se apuesta ni se gana dinero real. Esta página contiene publicidad.</p>
+</section>
 
 <script>
-var THEMES={
- egipto:{title:'🏺 Tesoros de Egipto',symbols:['☀️','🪲','🐪','🏺','👁️','🔺','👑','💎']},
- frutas:{title:'🍒 Frutas de la suerte',symbols:['🍒','🍋','🍊','🍇','🍓','🍉','⭐','💎']},
- tesoro:{title:'🪙 Isla del tesoro',symbols:['⚓','🦜','🗝️','🏝️','🪙','💰','👑','💎']},
- gemas:{title:'💎 Gemas de neón',symbols:['🔔','🍀','⭐','♣️','♥️','♠️','7️⃣','💎']}
-};
-var WEIGHTS=[26,24,20,16,11,7,4,2];
-var PAY=[null,null,null,[5,10,15,25,40,60,100,200],[15,25,40,60,100,150,300,600],[50,80,120,200,300,500,1000,2000]];
-var LINES=[[1,1,1,1,1],[0,0,0,0,0],[2,2,2,2,2],[0,1,2,1,0],[2,1,0,1,2],[0,0,1,0,0],[2,2,1,2,2],[1,0,0,0,1],[1,2,2,2,1],[0,1,1,1,0]];
-var theme='egipto',credits=1000,bet=20,busy=false,auto=false;
-var grid=document.getElementById('grid'),cells=[];
-for(var r=0;r<3;r++)for(var c=0;c<5;c++){var d=document.createElement('div');d.className='cell';grid.appendChild(d);cells.push(d)}
-function cell(row,col){return cells[row*5+col]}
-function symbols(){return THEMES[theme].symbols}
-function pick(){var t=WEIGHTS.reduce(function(a,b){return a+b},0),n=Math.random()*t;for(var i=0;i<8;i++){n-=WEIGHTS[i];if(n<0)return i}return 0}
-function show(){document.getElementById('credits').textContent=credits;document.getElementById('betview').textContent=bet}
-function paintPaytable(){
- var s=symbols(),html='<tr><td><strong>Símbolo</strong></td><td><strong>3 · 4 · 5 en línea</strong></td></tr>';
- for(var i=7;i>=0;i--)html+='<tr><td>'+s[i].repeat(3)+'</td><td>x'+PAY[3][i]+' · x'+PAY[4][i]+' · x'+PAY[5][i]+'</td></tr>';
- document.getElementById('paytable').innerHTML=html;
-}
-function setTheme(name){
- theme=name;document.body.className=name;
- document.getElementById('themetitle').textContent=THEMES[name].title;
- var bs=document.querySelectorAll('#themes button');
- for(var i=0;i<bs.length;i++)bs[i].classList.toggle('sel',bs[i].dataset.theme===name);
- for(var r=0;r<3;r++)for(var c=0;c<5;c++){cell(r,c).classList.remove('win');cell(r,c).textContent=symbols()[(r*5+c)%8]}
- paintPaytable();
-}
-document.getElementById('themes').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'&&!busy)setTheme(e.target.dataset.theme)});
-document.getElementById('bets').addEventListener('click',function(e){
- if(e.target.tagName!=='BUTTON'||busy)return;bet=+e.target.dataset.bet;
- var bs=this.querySelectorAll('button');for(var i=0;i<bs.length;i++)bs[i].classList.toggle('sel',bs[i]===e.target);show();
-});
-var msg=document.getElementById('msg'),spinBtn=document.getElementById('spin'),autoBtn=document.getElementById('auto');
-autoBtn.addEventListener('click',function(){auto=!auto;autoBtn.textContent='Giro auto: '+(auto?'sí':'no');autoBtn.classList.toggle('on',auto);if(auto&&!busy)spin()});
-spinBtn.addEventListener('click',spin);
+var SYMS=[
+ {s:'👑',w:3,pay:[0,0,50,200,500]},
+ {s:'🐺',w:5,pay:[0,0,30,100,250]},
+ {s:'👁️',w:7,pay:[0,0,20,60,150]},
+ {s:'🪲',w:9,pay:[0,0,15,40,100]},
+ {s:'🏺',w:11,pay:[0,0,10,30,80]},
+ {s:'A',w:14,pay:[0,0,5,20,60],cls:'card cA'},
+ {s:'K',w:14,pay:[0,0,5,20,60],cls:'card cK'},
+ {s:'Q',w:16,pay:[0,0,5,15,40],cls:'card cQ'},
+ {s:'J',w:16,pay:[0,0,5,15,40],cls:'card cJ'},
+ {s:'10',w:18,pay:[0,0,5,15,40],cls:'card c10'},
+ {s:'📖',w:3,pay:[0,0,0,0,0],wild:true}
+];
+var LINES=[[0,0,0,0,0],[1,1,1,1,1],[2,2,2,2,2],[0,1,2,1,0],[2,1,0,1,2],[0,0,1,2,2],[2,2,1,0,0],[1,0,0,0,1],[1,2,2,2,1],[0,1,1,1,0]];
+var BETS=[10,20,30,50,100,200];
+var credits=parseInt(localStorage.getItem('niloCredits')||'1000',10),betIdx=1,superMode=false,busy=false,auto=false,freeSpins=0;
+var grid=document.getElementById('grid'),cells=[],msg=document.getElementById('msg'),spinBtn=document.getElementById('spin');
+for(var i=0;i<15;i++){var d=document.createElement('div');d.className='cell';d.innerHTML='<span class="sym"></span>';grid.appendChild(d);cells.push(d)}
+function fmt(n){return n.toLocaleString('es-ES')}
+function bet(){return BETS[betIdx]*(superMode?2:1)}
+function show(){document.getElementById('credits').textContent=fmt(credits);document.getElementById('betview').textContent=fmt(bet());
+ document.getElementById('superBet').textContent=fmt(BETS[betIdx]*2);document.getElementById('buyPrice').textContent=fmt(BETS[betIdx]*100);
+ localStorage.setItem('niloCredits',credits)}
+function pick(){var t=0;SYMS.forEach(function(x){t+=x.w});var n=Math.random()*t;
+ for(var i=0;i<SYMS.length;i++){n-=SYMS[i].w;if(n<0)return i}return 0}
+function draw(col,row,symIdx){var c=cells[row*5+col],sp=c.querySelector('.sym'),sy=SYMS[symIdx];
+ sp.textContent=sy.s;sp.className='sym '+(sy.cls||'')}
+function board(){var b=[];for(var c=0;c<5;c++){b.push([pick(),pick(),pick()])}return b}
+var cur=board();cur.forEach(function(col,c){col.forEach(function(s,r){draw(c,r,s)})});show();
+document.getElementById('minus').onclick=function(){if(!busy&&betIdx>0){betIdx--;show()}};
+document.getElementById('plus').onclick=function(){if(!busy&&betIdx<BETS.length-1){betIdx++;show()}};
+var superBtn=document.getElementById('superBtn');
+superBtn.onclick=function(){if(busy)return;superMode=!superMode;superBtn.textContent=superMode?'ACTIVADO':'ACTIVAR';
+ superBtn.classList.toggle('on',superMode);show()};
+document.getElementById('buyBtn').onclick=function(){if(busy)return;var price=BETS[betIdx]*100;
+ if(credits<price){msg.textContent='SIN CRÉDITO SUFICIENTE';return}
+ credits-=price;freeSpins+=10;show();msg.textContent='¡10 TIRADAS BONUS!';setTimeout(spin,600)};
+var autoBtn=document.getElementById('auto');
+autoBtn.onclick=function(){auto=!auto;autoBtn.textContent=auto?'⏸':'▶';autoBtn.classList.toggle('on',auto);
+ if(auto&&!busy)spin()};
+spinBtn.onclick=function(){spin()};
+function coins(){for(var i=0;i<26;i++){var s=document.createElement('span');s.className='coin';s.textContent='🪙';
+ s.style.left=(Math.random()*96)+'vw';s.style.top='-40px';s.style.animationDelay=(Math.random()*.5)+'s';
+ document.body.appendChild(s);setTimeout(function(el){el.remove()},2200,s)}}
 function spin(){
  if(busy)return;
- if(credits<bet){credits=1000;msg.textContent='Te has quedado sin fichas: te regalo 1000 más. ¡A seguir!';show();auto=false;autoBtn.textContent='Giro auto: no';autoBtn.classList.remove('on');return}
- busy=true;spinBtn.disabled=true;credits-=bet;document.getElementById('win').textContent=0;msg.textContent='Girando…';show();
- var s=symbols(),final=[],timers=[];
- for(var c=0;c<5;c++){final.push([pick(),pick(),pick()])}
- for(var col=0;col<5;col++)(function(col){
-   for(var row=0;row<3;row++){cell(row,col).classList.remove('win');cell(row,col).classList.add('spinning')}
-   timers[col]=setInterval(function(){for(var row=0;row<3;row++)cell(row,col).textContent=s[Math.floor(Math.random()*8)]},80);
-   setTimeout(function(){
-     clearInterval(timers[col]);
-     for(var row=0;row<3;row++){cell(row,col).classList.remove('spinning');cell(row,col).textContent=s[final[col][row]]}
-     if(col===4)finish(final);
-   },650+col*380);
- })(col);
+ var cost=freeSpins>0?0:bet();
+ if(credits<cost){credits=1000;msg.textContent='CRÉDITO RECARGADO: 1.000';show();auto=false;autoBtn.textContent='▶';autoBtn.classList.remove('on');return}
+ busy=true;spinBtn.disabled=true;credits-=cost;window._bonusSpin=freeSpins>0;if(freeSpins>0)freeSpins--;
+ cells.forEach(function(c){c.classList.remove('win')});
+ msg.textContent=freeSpins>0?('TIRADAS BONUS: '+freeSpins):'¡GIRANDO…!';show();
+ var final=board(),timers=[];
+ for(var c=0;c<5;c++)(function(col){
+  for(var r=0;r<3;r++)cells[r*5+col].classList.add('spin');
+  timers[col]=setInterval(function(){for(var r=0;r<3;r++)draw(col,r,pick())},70);
+  setTimeout(function(){clearInterval(timers[col]);
+   for(var r=0;r<3;r++){cells[r*5+col].classList.remove('spin');draw(col,r,final[col][r])}
+   if(col===4)finish(final);
+  },650+col*330);
+ })(c);
 }
-function finish(final){
- var lineBet=bet/10,prize=0,won=[];
- LINES.forEach(function(line,li){
-   var sym=final[0][line[0]],count=1;
-   for(var c=1;c<5;c++){if(final[c][line[c]]===sym)count++;else break}
-   if(count>=3){var p=Math.round(lineBet*PAY[count][sym]);prize+=p;won.push('línea '+(li+1)+' +'+p);
-     for(var k=0;k<count;k++)cell(line[k],k).classList.add('win');}
+function finish(b){
+ var lineBet=bet()/10,total=0,winCells={};
+ LINES.forEach(function(line){
+  var first=b[0][line[0]],target=first,count=1;
+  for(var c=1;c<5;c++){var s=b[c][line[c]];
+   if(SYMS[s].wild){count++}
+   else if(SYMS[target].wild){target=s;count++}
+   else if(s===target){count++}
+   else break}
+  if(count>=3&&!SYMS[target].wild){var p=SYMS[target].pay[count-1]*lineBet;
+   if(p>0){total+=p;for(var c2=0;c2<count;c2++)winCells[line[c2]*5+c2]=1}}
  });
- credits+=prize;document.getElementById('win').textContent=prize;
- msg.textContent=prize>0?('🎉 ¡Premio! +'+prize+' fichas ('+won.join(', ')+')'):'Nada esta vez. ¡Otra tirada!';
+ var books=0;b.forEach(function(col){col.forEach(function(s){if(SYMS[s].wild)books++})});
+ if(superMode)total*=2; if(window._bonusSpin)total*=2;
+ if(books>=3){freeSpins+=10}
+ credits+=total;
+ Object.keys(winCells).forEach(function(k){cells[k].classList.add('win')});
+ if(books>=3)msg.textContent='📖 ¡10 TIRADAS BONUS!';
+ else if(total>0)msg.textContent='🎉 ¡GANAS '+fmt(total)+'!';
+ else msg.textContent=freeSpins>0?('TIRADAS BONUS: '+freeSpins):'¡GIRA PARA GANAR!';
+ if(total>=bet()*10)coins();
  busy=false;spinBtn.disabled=false;show();
- if(auto)setTimeout(spin,900);
+ if(freeSpins>0)setTimeout(spin,1100);
+ else if(auto)setTimeout(spin,900);
 }
-setTheme('egipto');show();
 </script>
 </body>
 </html>
