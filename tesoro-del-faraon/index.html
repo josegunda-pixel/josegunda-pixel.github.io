@@ -242,6 +242,14 @@ td b{color:var(--accent)}
   /* AUTO iba solapado bajo GIRAR (margin-top negativo) y quedaba tapado:
      en movil va debajo, separado y por encima, visible y pulsable. */
   .autobtn{position:relative;z-index:10002;margin-top:6px;touch-action:manipulation}
+  /* Botones pegados justo bajo la maquina, arriba en movil, antes que los
+     anuncios laterales; al bajar quedan pegados arriba (sticky). */
+  .cabinet{display:contents}
+  .topbar{order:1}
+  .frame{order:2;width:100%}
+  .controls{order:3;position:sticky;top:8px;bottom:auto;width:100%}
+  .winlines{order:4}
+  .cabinet .ad{order:5;align-self:center}
 }
 @media (prefers-reduced-motion:reduce){
   .cell.spinning .symimg,.cell.spinning .sym,.cell.win .symimg,.cell.win .sym,.bigwin .bw-t,#spin:disabled svg{animation:none}
