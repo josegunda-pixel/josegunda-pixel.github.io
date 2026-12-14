@@ -173,12 +173,138 @@ box-shadow:0 20px 48px rgba(0,0,0,.75),0 0 42px rgba(255,170,0,.22),inset 0 2px 
 @keyframes spinpulse{0%,100%{box-shadow:0 10px 0 #5c2400,0 22px 40px rgba(0,0,0,.7),0 0 0 0 rgba(255,210,63,.55)}50%{box-shadow:0 10px 0 #5c2400,0 22px 40px rgba(0,0,0,.7),0 0 0 16px rgba(255,210,63,0)}}
 .coin{filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))}
 @media(max-width:980px){.stage::before,.stage::after{width:38px}.machine{border-radius:38px 38px 22px 22px}}
+
+/* ===== SÚPER PROFESIONAL: PIRÁMIDES, ESTATUAS Y PREMIO GIGANTE ===== */
+.scenery{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.scenery svg{width:100%;height:100%;display:block}
+.stage{background:linear-gradient(180deg,#24104d 0%,#5a2458 42%,#a34a24 72%,#2a1202 100%)}
+.statue{position:absolute;bottom:0;z-index:1;height:min(82svh,860px);width:auto;pointer-events:none;
+filter:drop-shadow(0 18px 26px rgba(0,0,0,.75)) drop-shadow(0 0 26px rgba(255,180,60,.28))}
+.statue.left{left:-8px}
+.statue.right{right:-8px}
+.statue .gloweye{animation:eyeglow 2.6s ease-in-out infinite}
+@keyframes eyeglow{0%,100%{opacity:.55}50%{opacity:1}}
+.cell{padding:0}
+.cell .sym{font-size:1.42em;transform:scale(1.08)}
+.sym.card{font-size:1.62em}
+.sym.c10{font-size:1.34em}
+.cell.win .sym{transform:scale(1.34) rotate(-2deg)}
+/* Premio gigante + montones de monedas */
+#winOverlay{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;
+pointer-events:none;opacity:0;visibility:hidden}
+#winOverlay.show{visibility:visible;animation:winshow 2.6s ease forwards}
+#winOverlay .winrays{position:absolute;left:50%;top:46%;width:150vmax;height:150vmax;transform:translate(-50%,-50%);
+background:repeating-conic-gradient(from 0deg,rgba(255,220,120,.30) 0deg 7deg,transparent 7deg 16deg);
+-webkit-mask-image:radial-gradient(circle,#000 0%,transparent 62%);mask-image:radial-gradient(circle,#000 0%,transparent 62%);
+animation:winspin 9s linear infinite}
+@keyframes winspin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+#winTitle{position:relative;font-family:'Cinzel Decorative','Cinzel',Georgia,serif;font-weight:900;letter-spacing:3px;
+font-size:clamp(38px,9vw,104px);line-height:1;text-align:center;
+background:linear-gradient(180deg,#fffbe0,#ffe98a 30%,#ffb300 58%,#c96a00 78%,#fff3b0);
+-webkit-background-clip:text;background-clip:text;color:transparent;
+filter:drop-shadow(0 3px 0 #6e3400) drop-shadow(0 8px 0 rgba(60,26,0,.85)) drop-shadow(0 16px 30px rgba(0,0,0,.85))}
+#winAmount{position:relative;margin-top:10px;font-family:'Cinzel Decorative','Cinzel',Georgia,serif;font-weight:900;
+font-size:clamp(52px,13vw,150px);line-height:1;color:#fff;
+text-shadow:0 4px 0 #8a4d00,0 10px 0 rgba(70,34,0,.85),0 0 34px rgba(255,205,60,.95),0 22px 44px rgba(0,0,0,.9)}
+#winOverlay .piles{position:absolute;left:0;right:0;bottom:-8px;height:110px;overflow:hidden}
+#winOverlay .pile{position:absolute;bottom:-46px;width:340px;height:130px;border-radius:50% 50% 0 0;
+background:
+ radial-gradient(circle at 18% 62%,#fff3b0 0 9px,#ffb300 10px 17px,transparent 18px),
+ radial-gradient(circle at 38% 44%,#fff8d6 0 10px,#ffd23f 11px 19px,transparent 20px),
+ radial-gradient(circle at 58% 58%,#fff3b0 0 9px,#ff9d00 10px 18px,transparent 19px),
+ radial-gradient(circle at 78% 40%,#fff8d6 0 10px,#ffb300 11px 19px,transparent 20px),
+ radial-gradient(ellipse at 50% 100%,#ffe98a 0%,#e69a00 52%,#8a5200 100%);
+filter:drop-shadow(0 -6px 18px rgba(255,190,60,.55))}
+#winOverlay .pile.l{left:-70px}
+#winOverlay .pile.c{left:50%;transform:translateX(-50%);width:460px;height:160px;bottom:-58px}
+#winOverlay .pile.r{right:-70px}
+@keyframes winshow{0%{opacity:0;transform:scale(.72)}12%{opacity:1;transform:scale(1.06)}20%{transform:scale(1)}82%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.04)}}
+.coin{z-index:61}
+@media(max-width:1180px){.statue{height:64svh;opacity:.5}}
+@media(max-width:760px){.statue{height:52svh;opacity:.34}.statue.left{left:-56px}.statue.right{right:-56px}}
 </style>
 </head>
 <body>
 <section class="stage">
+<div class="scenery" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d0b45"/><stop offset=".42" stop-color="#5a2458"/><stop offset=".72" stop-color="#c65a24"/><stop offset="1" stop-color="#f2a541"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff8d6"/><stop offset=".55" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff8a00" stop-opacity="0"/></radialGradient>
+<linearGradient id="pyrL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a2a"/><stop offset="1" stop-color="#4a2a10"/></linearGradient>
+<linearGradient id="pyrR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6e421c"/><stop offset="1" stop-color="#331a08"/></linearGradient>
+<linearGradient id="dune" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98a3e"/><stop offset="1" stop-color="#5c3408"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g fill="#fff8d6"><circle cx="180" cy="90" r="2.4"/><circle cx="420" cy="60" r="1.8"/><circle cx="700" cy="110" r="2.2"/><circle cx="980" cy="70" r="1.7"/><circle cx="1240" cy="120" r="2.4"/><circle cx="1450" cy="80" r="1.9"/><circle cx="560" cy="170" r="1.5"/><circle cx="1120" cy="180" r="1.5"/></g>
+<circle cx="800" cy="560" r="300" fill="url(#sun)" opacity=".85"/>
+<circle cx="800" cy="560" r="118" fill="#ffe98a" opacity=".9"/>
+<polygon points="60,700 430,330 800,700" fill="url(#pyrL)" opacity=".88"/>
+<polygon points="430,330 800,700 430,700" fill="#2e1806" opacity=".45"/>
+<polygon points="760,720 1160,380 1560,720" fill="url(#pyrR)" opacity=".92"/>
+<polygon points="1160,380 1560,720 1160,720" fill="#1c0d02" opacity=".5"/>
+<polygon points="430,330 478,378 382,378" fill="#ffe98a" opacity=".85"/>
+<polygon points="1160,380 1202,422 1118,422" fill="#ffe98a" opacity=".8"/>
+<g stroke="rgba(255,220,150,.20)" stroke-width="3"><path d="M180 580 H680"/><path d="M260 500 H600"/><path d="M900 610 H1420"/><path d="M980 530 H1340"/></g>
+<path d="M0 760 Q 300 690 620 748 T 1600 730 V900 H0 Z" fill="url(#dune)"/>
+<path d="M0 830 Q 420 770 900 822 T 1600 812 V900 H0 Z" fill="#3a1e05" opacity=".88"/>
+<g fill="#1c0d02" opacity=".8"><rect x="118" y="650" width="16" height="92"/><path d="M126 650 q-58-44-96-26 q44 8 66 34 q-50-30-88-12 q46 6 72 30 q-34-44-70-44 q34 22 52 50 l18 8 q16-30 50-52 q-36 2-68 44 q26-24 72-30 q-38-18-88 12 q22-26 66-34 q-38-18-96 26" transform="translate(116,0) scale(.8)"/></g>
+</svg></div>
+
 <div class="rays"></div><div class="dust" aria-hidden="true"><i style="left:11.4%;width:9px;height:5px;animation-duration:9.2s;animation-delay:-3.6s"></i><i style="left:72.2%;width:7px;height:6px;animation-duration:10.7s;animation-delay:-12.2s"></i><i style="left:39.2%;width:4px;height:6px;animation-duration:8.8s;animation-delay:-12.6s"></i><i style="left:35.7%;width:6px;height:6px;animation-duration:13.4s;animation-delay:-8.8s"></i><i style="left:15.5%;width:9px;height:6px;animation-duration:8.3s;animation-delay:-9.1s"></i><i style="left:12.9%;width:6px;height:4px;animation-duration:7.7s;animation-delay:-2.9s"></i><i style="left:95.9%;width:7px;height:9px;animation-duration:14.9s;animation-delay:-6.1s"></i><i style="left:59.9%;width:4px;height:9px;animation-duration:11.7s;animation-delay:-8.9s"></i><i style="left:18.6%;width:4px;height:7px;animation-duration:11.1s;animation-delay:-2.7s"></i><i style="left:44.9%;width:5px;height:7px;animation-duration:13.4s;animation-delay:-7.0s"></i><i style="left:10.9%;width:4px;height:6px;animation-duration:9.2s;animation-delay:-0.4s"></i><i style="left:72.8%;width:4px;height:9px;animation-duration:11.7s;animation-delay:-6.0s"></i><i style="left:95.5%;width:5px;height:9px;animation-duration:10.1s;animation-delay:-4.3s"></i><i style="left:45.6%;width:7px;height:9px;animation-duration:13.6s;animation-delay:-3.6s"></i><i style="left:39.2%;width:7px;height:9px;animation-duration:14.5s;animation-delay:-0.9s"></i><i style="left:14.9%;width:6px;height:9px;animation-duration:10.5s;animation-delay:-11.6s"></i><i style="left:40.4%;width:7px;height:4px;animation-duration:9.8s;animation-delay:-8.0s"></i><i style="left:92.1%;width:6px;height:6px;animation-duration:9.4s;animation-delay:-2.6s"></i><i style="left:62.0%;width:7px;height:6px;animation-duration:7.8s;animation-delay:-1.4s"></i><i style="left:19.7%;width:4px;height:4px;animation-duration:11.7s;animation-delay:-4.0s"></i><i style="left:91.8%;width:6px;height:6px;animation-duration:7.9s;animation-delay:-13.4s"></i><i style="left:76.2%;width:4px;height:5px;animation-duration:9.0s;animation-delay:-7.0s"></i><i style="left:18.7%;width:5px;height:9px;animation-duration:12.4s;animation-delay:-4.6s"></i><i style="left:71.0%;width:6px;height:4px;animation-duration:11.5s;animation-delay:-8.3s"></i><i style="left:92.4%;width:5px;height:9px;animation-duration:12.2s;animation-delay:-2.8s"></i><i style="left:48.6%;width:5px;height:7px;animation-duration:11.4s;animation-delay:-10.8s"></i><i style="left:31.5%;width:9px;height:4px;animation-duration:9.0s;animation-delay:-13.1s"></i><i style="left:46.5%;width:6px;height:4px;animation-duration:9.1s;animation-delay:-1.4s"></i><i style="left:20.5%;width:5px;height:5px;animation-duration:9.1s;animation-delay:-6.3s"></i><i style="left:53.8%;width:7px;height:4px;animation-duration:13.3s;animation-delay:-3.6s"></i></div>
 <div class="floor"></div>
+<svg class="statue left" viewBox="0 0 300 760" aria-hidden="true">
+<defs><linearGradient id="goldA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset=".5" stop-color="#c98a12"/><stop offset="1" stop-color="#6e4300"/></linearGradient>
+<linearGradient id="blackA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3f52"/><stop offset=".55" stop-color="#141722"/><stop offset="1" stop-color="#05070d"/></linearGradient></defs>
+<ellipse cx="150" cy="736" rx="128" ry="20" fill="rgba(0,0,0,.55)"/>
+<rect x="58" y="690" width="184" height="42" rx="8" fill="url(#goldA)" stroke="#5c3408" stroke-width="4"/>
+<path d="M92 692 L108 430 Q150 402 192 430 L208 692 Z" fill="url(#blackA)" stroke="#d99a26" stroke-width="5"/>
+<path d="M108 470 Q150 500 192 470 L198 560 Q150 592 102 560 Z" fill="url(#goldA)" opacity=".92"/>
+<g fill="#123a7a"><circle cx="122" cy="512" r="11"/><circle cx="150" cy="526" r="13"/><circle cx="178" cy="512" r="11"/></g>
+<circle cx="150" cy="526" r="6" fill="#ff4d6d"/>
+<path d="M96 452 Q52 540 66 650" stroke="url(#blackA)" stroke-width="34" fill="none" stroke-linecap="round"/>
+<path d="M204 452 Q248 540 234 650" stroke="url(#blackA)" stroke-width="34" fill="none" stroke-linecap="round"/>
+<line x1="238" y1="300" x2="238" y2="700" stroke="url(#goldA)" stroke-width="11" stroke-linecap="round"/>
+<circle cx="238" cy="268" r="25" fill="none" stroke="url(#goldA)" stroke-width="11"/>
+<line x1="238" y1="293" x2="238" y2="340" stroke="url(#goldA)" stroke-width="11"/>
+<line x1="212" y1="312" x2="264" y2="312" stroke="url(#goldA)" stroke-width="11"/>
+<path d="M104 150 L84 22 L132 108 Z" fill="url(#blackA)" stroke="#d99a26" stroke-width="5"/>
+<path d="M196 150 L216 22 L168 108 Z" fill="url(#blackA)" stroke="#d99a26" stroke-width="5"/>
+<path d="M104 132 L96 58 L122 112 Z" fill="#8a2b3d"/><path d="M196 132 L204 58 L178 112 Z" fill="#8a2b3d"/>
+<ellipse cx="150" cy="205" rx="66" ry="88" fill="url(#blackA)" stroke="#d99a26" stroke-width="5"/>
+<path d="M104 258 Q150 232 196 258 L182 330 Q150 350 118 330 Z" fill="url(#blackA)" stroke="#d99a26" stroke-width="4"/>
+<ellipse cx="150" cy="322" rx="17" ry="11" fill="#05070d" stroke="#d99a26" stroke-width="3"/>
+<circle class="gloweye" cx="124" cy="202" r="9" fill="#ffd23f"/><circle class="gloweye" cx="176" cy="202" r="9" fill="#ffd23f"/>
+<path d="M104 182 Q124 168 144 182 M156 182 Q176 168 196 182" stroke="#ffd23f" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M92 392 Q150 362 208 392 L200 448 Q150 420 100 448 Z" fill="url(#goldA)" stroke="#5c3408" stroke-width="4"/>
+<g fill="#0e7a6e"><circle cx="116" cy="408" r="9"/><circle cx="150" cy="420" r="11"/><circle cx="184" cy="408" r="9"/></g>
+</svg>
+<svg class="statue right" viewBox="0 0 300 760" aria-hidden="true">
+<defs><linearGradient id="goldP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#d99a26"/><stop offset="1" stop-color="#7a4d00"/></linearGradient>
+<linearGradient id="skinP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8a86b"/><stop offset="1" stop-color="#9c5a24"/></linearGradient></defs>
+<ellipse cx="150" cy="736" rx="128" ry="20" fill="rgba(0,0,0,.55)"/>
+<rect x="58" y="690" width="184" height="42" rx="8" fill="url(#goldP)" stroke="#5c3408" stroke-width="4"/>
+<path d="M88 692 L104 438 Q150 408 196 438 L212 692 Z" fill="#123a7a" stroke="#d99a26" stroke-width="5"/>
+<g stroke="#ffd23f" stroke-width="9" opacity=".85"><path d="M104 520 H196"/><path d="M100 580 H200"/><path d="M96 640 H204"/></g>
+<path d="M94 458 Q48 548 62 652" stroke="url(#skinP)" stroke-width="34" fill="none" stroke-linecap="round"/>
+<path d="M206 458 Q252 548 238 652" stroke="url(#skinP)" stroke-width="34" fill="none" stroke-linecap="round"/>
+<line x1="60" y1="320" x2="60" y2="700" stroke="url(#goldP)" stroke-width="11" stroke-linecap="round"/>
+<path d="M60 320 q-34-42 6-70 q38 30 8 66" fill="none" stroke="url(#goldP)" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 150 Q58 330 92 402 L118 402 Q104 300 108 210 Z" fill="#123a7a" stroke="#d99a26" stroke-width="4"/>
+<path d="M238 150 Q242 330 208 402 L182 402 Q196 300 192 210 Z" fill="#123a7a" stroke="#d99a26" stroke-width="4"/>
+<g stroke="#ffd23f" stroke-width="10"><path d="M70 210 L112 196"/><path d="M72 268 L110 254"/><path d="M78 326 L112 312"/><path d="M230 210 L188 196"/><path d="M228 268 L190 254"/><path d="M222 326 L188 312"/></g>
+<path d="M66 168 Q74 52 150 44 Q226 52 234 168 Q196 128 150 128 Q104 128 66 168 Z" fill="#123a7a" stroke="#ffd23f" stroke-width="6"/>
+<g stroke="#ffd23f" stroke-width="11"><path d="M88 118 Q150 82 212 118"/><path d="M102 84 Q150 58 198 84"/></g>
+<ellipse cx="150" cy="228" rx="58" ry="76" fill="url(#skinP)" stroke="#7a3c00" stroke-width="4"/>
+<circle cx="150" cy="96" r="17" fill="url(#goldP)" stroke="#5c3408" stroke-width="4"/>
+<path d="M150 76 q22-30 40-12 q-22 6-24 28" fill="none" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>
+<circle class="gloweye" cx="128" cy="222" r="7" fill="#241100"/><circle class="gloweye" cx="172" cy="222" r="7" fill="#241100"/>
+<path d="M108 204 Q128 192 148 204 M152 204 Q172 192 192 204" stroke="#241100" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M128 268 Q150 282 172 268" stroke="#7a3c00" stroke-width="6" fill="none" stroke-linecap="round"/>
+<rect x="138" y="292" width="24" height="58" rx="10" fill="#123a7a" stroke="#ffd23f" stroke-width="4"/>
+<path d="M88 396 Q150 364 212 396 L202 456 Q150 426 98 456 Z" fill="url(#goldP)" stroke="#5c3408" stroke-width="4"/>
+<g fill="#c21847"><circle cx="114" cy="414" r="10"/><circle cx="150" cy="428" r="12"/><circle cx="186" cy="414" r="10"/></g>
+</svg>
+
 <h1><span class="ankh">☥</span> TESORO DEL NILO <span class="ankh">☥</span></h1>
 <div class="wrap">
 <aside class="side"><div class="gem"></div><h3>SUPER GIRO</h3><p>Apuesta</p><div class="big" id="superBet">40</div>
@@ -203,6 +329,10 @@ box-shadow:0 20px 48px rgba(0,0,0,.75),0 0 42px rgba(255,170,0,.22),inset 0 2px 
 <button class="round" id="auto" aria-label="Automático" title="Automático">▶</button>
 </div>
 </div>
+
+<div id="winOverlay" aria-hidden="true"><div class="winrays"></div>
+<div id="winTitle">¡PREMIO!</div><div id="winAmount">0</div>
+<div class="piles"><div class="pile l"></div><div class="pile c"></div><div class="pile r"></div></div></div>
 </section>
 
 <section class="ads">
@@ -278,9 +408,19 @@ var autoBtn=document.getElementById('auto');
 autoBtn.onclick=function(){auto=!auto;autoBtn.textContent=auto?'⏸':'▶';autoBtn.classList.toggle('on',auto);
  if(auto&&!busy)spin()};
 spinBtn.onclick=function(){spin()};
-function coins(){for(var i=0;i<26;i++){var s=document.createElement('span');s.className='coin';s.textContent='🪙';
- s.style.left=(Math.random()*96)+'vw';s.style.top='-40px';s.style.animationDelay=(Math.random()*.5)+'s';
- document.body.appendChild(s);setTimeout(function(el){el.remove()},2200,s)}}
+function coins(n){n=n||80;for(var i=0;i<n;i++){var s=document.createElement('span');s.className='coin';s.textContent='🪙';
+ s.style.left=(Math.random()*97)+'vw';s.style.top='-50px';
+ s.style.fontSize=(22+Math.random()*34)+'px';
+ s.style.animationDelay=(Math.random()*1.1)+'s';s.style.animationDuration=(1.4+Math.random()*1.4)+'s';
+ document.body.appendChild(s);setTimeout(function(el){el.remove()},3400,s)}}
+var winOverlay=document.getElementById('winOverlay'),winTimer=null;
+function showWin(total){
+ document.getElementById('winTitle').textContent=total>=bet()*20?'¡GRAN PREMIO!':'¡PREMIO!';
+ document.getElementById('winAmount').textContent=fmt(total);
+ winOverlay.classList.remove('show');void winOverlay.offsetWidth;winOverlay.classList.add('show');
+ coins(total>=bet()*20?130:80);
+ clearTimeout(winTimer);winTimer=setTimeout(function(){winOverlay.classList.remove('show')},2650);
+}
 function spin(){
  if(busy)return;
  var cost=freeSpins>0?0:bet();
@@ -318,10 +458,11 @@ function finish(b){
  if(books>=3)msg.textContent='📖 ¡10 TIRADAS BONUS!';
  else if(total>0)msg.textContent='🎉 ¡GANAS '+fmt(total)+'!';
  else msg.textContent=freeSpins>0?('TIRADAS BONUS: '+freeSpins):'¡GIRA PARA GANAR!';
- if(total>=bet()*10)coins();
+ if(total>0)showWin(total);
  busy=false;spinBtn.disabled=false;show();
- if(freeSpins>0)setTimeout(spin,1100);
- else if(auto)setTimeout(spin,900);
+ var wait=total>0?2750:0;
+ if(freeSpins>0)setTimeout(spin,1100+wait);
+ else if(auto)setTimeout(spin,900+wait);
 }
 </script>
 </body>
