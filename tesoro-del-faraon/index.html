@@ -239,6 +239,9 @@ td b{color:var(--accent)}
   .controls{position:sticky;bottom:8px;z-index:9999}
   .spinwrap{position:relative;z-index:10000}
   #spin{position:relative;z-index:10001;touch-action:manipulation}
+  /* AUTO iba solapado bajo GIRAR (margin-top negativo) y quedaba tapado:
+     en movil va debajo, separado y por encima, visible y pulsable. */
+  .autobtn{position:relative;z-index:10002;margin-top:6px;touch-action:manipulation}
 }
 @media (prefers-reduced-motion:reduce){
   .cell.spinning .symimg,.cell.spinning .sym,.cell.win .symimg,.cell.win .sym,.bigwin .bw-t,#spin:disabled svg{animation:none}
