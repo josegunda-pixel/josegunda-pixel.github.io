@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tesoro del Nilo — Tragaperras</title>
 <meta name="description" content="Máquina tragaperras de temática egipcia: 5 carretes, 10 líneas, comodín y tiradas bonus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
@@ -86,10 +89,95 @@ table{margin:10px auto;border-collapse:collapse}
 .note{color:#9d8fc0;font-size:12px;max-width:680px;margin:24px auto 30px;padding:0 16px;line-height:1.5;text-align:center}
 @media(max-width:980px){.side{display:none}.stage::before,.stage::after{width:34px}}
 @media(max-width:560px){.bar{justify-content:center}.readout{text-align:center}#spin{width:88px;height:88px}}
+
+/* ===== POTENCIA GRÁFICA: MÁQUINA DE BAR / CASINO ===== */
+body{font-family:'Cinzel',Georgia,serif}
+.stage{isolation:isolate;background:
+ radial-gradient(1100px 520px at 50% -80px,rgba(255,214,110,.65),rgba(255,140,0,.18) 42%,transparent 68%),
+ radial-gradient(760px 560px at 4% 88%,rgba(255,110,0,.42),transparent 62%),
+ radial-gradient(760px 560px at 96% 88%,rgba(255,110,0,.42),transparent 62%),
+ radial-gradient(140% 90% at 50% 115%,rgba(0,0,0,.0) 40%,rgba(0,0,0,.55) 100%),
+ linear-gradient(180deg,#1d0b3d 0%,#3d145e 30%,#7a2b45 55%,#8a4a12 78%,#2a1202 100%)}
+.rays{position:absolute;inset:-20% -10%;z-index:0;pointer-events:none;opacity:.5;mix-blend-mode:screen;
+background:repeating-conic-gradient(from -90deg at 50% 0%,rgba(255,220,140,.20) 0deg 4deg,transparent 4deg 11deg);
+-webkit-mask-image:radial-gradient(75% 62% at 50% 0%,#000 0%,transparent 72%);mask-image:radial-gradient(75% 62% at 50% 0%,#000 0%,transparent 72%);
+animation:raysway 14s ease-in-out infinite alternate}
+@keyframes raysway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.dust{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.dust i{position:absolute;bottom:-12px;border-radius:50%;background:radial-gradient(circle,#fff8d6,#ffd23f 55%,rgba(255,170,0,0) 72%);
+box-shadow:0 0 10px 2px rgba(255,210,90,.75);animation:rise linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0) translateX(0) scale(.7);opacity:0}12%{opacity:.95}70%{opacity:.7}100%{transform:translateY(-108svh) translateX(46px) scale(1.15);opacity:0}}
+.stage::before,.stage::after{width:132px;opacity:.96;
+background:
+ linear-gradient(180deg,rgba(255,230,160,.95) 0 14px,rgba(150,90,20,.9) 14px 30px,transparent 30px),
+ repeating-linear-gradient(180deg,transparent 0 64px,rgba(0,0,0,.42) 64px 70px,rgba(255,215,140,.30) 70px 74px),
+ repeating-linear-gradient(90deg,rgba(0,0,0,.58) 0 10px,rgba(255,222,150,.42) 10px 26px,rgba(146,84,18,.72) 26px 48px,rgba(0,0,0,.6) 48px 58px),
+ linear-gradient(180deg,#a8742a,#6e430e 55%,#331a03)}
+h1{font-family:'Cinzel Decorative','Cinzel',Georgia,serif;font-weight:900;letter-spacing:3px;
+background:linear-gradient(180deg,#fffbe0 0%,#ffe98a 26%,#ffb300 52%,#c96a00 68%,#ffe98a 88%,#fff3b0 100%);
+background-size:100% 220%;-webkit-background-clip:text;background-clip:text;
+filter:drop-shadow(0 2px 0 #6e3400) drop-shadow(0 5px 0 rgba(60,26,0,.85)) drop-shadow(0 10px 22px rgba(0,0,0,.8));
+animation:titleshine 5s ease-in-out infinite}
+@keyframes titleshine{0%,100%{background-position:50% 0%}50%{background-position:50% 92%}}
+.machine{position:relative;border-radius:54px 54px 26px 26px;padding:20px 16px 16px;
+background:linear-gradient(180deg,#e0aa3e 0%,#a86f14 16%,#6e4300 55%,#3d2400 100%);
+border:4px solid #ffe98a;
+box-shadow:0 0 0 4px #7a4d00,0 0 0 7px rgba(255,210,63,.35),0 34px 80px rgba(0,0,0,.82),0 0 64px rgba(255,170,0,.35),
+inset 0 3px 0 rgba(255,255,255,.75),inset 0 -18px 34px rgba(0,0,0,.5)}
+.machine::before{content:"";position:absolute;left:6%;right:6%;top:-17px;height:34px;pointer-events:none;
+background:linear-gradient(180deg,#ffe98a,#c98a12 65%,#7a4d00);clip-path:polygon(50% 0,100% 100%,0 100%);
+filter:drop-shadow(0 4px 6px rgba(0,0,0,.65))}
+.machine::after{content:"◆";position:absolute;left:50%;top:-25px;transform:translateX(-50%);font-size:30px;color:#ff4d6d;
+text-shadow:0 0 6px #fff,0 0 20px rgba(255,60,100,.95),0 3px 3px #000;pointer-events:none}
+.hiero{font-size:clamp(15px,2.2vw,22px);letter-spacing:14px;color:#fff2b0;text-shadow:0 0 12px rgba(255,210,63,.9),0 2px 2px #000}
+.grid{gap:6px;padding:11px;border-radius:18px;background:linear-gradient(180deg,#2a1202,#140701);
+box-shadow:inset 0 0 0 3px #e0aa3e,inset 0 0 0 6px rgba(0,0,0,.65),inset 0 0 60px #000,0 2px 0 rgba(255,240,190,.45)}
+.cell{border-radius:13px;aspect-ratio:1/1.02;
+background:
+ radial-gradient(130% 90% at 50% -12%,rgba(255,224,150,.42),transparent 55%),
+ repeating-linear-gradient(45deg,rgba(255,205,110,.045) 0 6px,transparent 6px 12px),
+ radial-gradient(120% 110% at 50% 0%,#6e3a12,#3d1c05 62%,#241003 100%);
+box-shadow:inset 0 0 0 2px rgba(255,205,110,.4),inset 0 14px 20px rgba(255,220,150,.14),inset 0 -18px 26px rgba(0,0,0,.66),inset 0 0 34px rgba(0,0,0,.55)}
+.cell::after{content:"";position:absolute;inset:0;pointer-events:none;
+background:linear-gradient(115deg,rgba(255,255,255,.20) 0%,transparent 34%),radial-gradient(90% 60% at 50% 112%,rgba(255,170,0,.22),transparent 65%)}
+.cell .sym{position:relative;z-index:1;font-size:1.12em;filter:drop-shadow(0 6px 5px rgba(0,0,0,.72)) drop-shadow(0 0 14px rgba(255,205,90,.38))}
+.cell.spin .sym{animation:rollfast .07s infinite}
+@keyframes rollfast{0%{transform:translateY(-13px) scaleY(1.12)}50%{transform:translateY(13px) scaleY(.94)}100%{transform:translateY(-13px) scaleY(1.12)}}
+.cell.win{animation:winpulse .55s ease-in-out infinite alternate;
+background:radial-gradient(130% 100% at 50% 0%,#fff7c4,#ffb300 58%,#a85c00 100%)}
+@keyframes winpulse{from{box-shadow:inset 0 0 0 3px #fff2b0,0 0 18px rgba(255,210,63,.8)}to{box-shadow:inset 0 0 0 4px #ffffff,0 0 44px rgba(255,225,120,1)}}
+.cell.win .sym{transform:scale(1.22) rotate(-2deg)}
+/* Letras A K Q J 10 estilo egipcio: serifas decorativas, joya, relieve dorado 3D */
+.card{font-family:'Cinzel Decorative','Cinzel',Georgia,serif;font-weight:900;font-style:normal;letter-spacing:-.04em;
+-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+filter:none;
+text-shadow:none;
+paint-order:stroke fill}
+.card-wrap{position:relative;display:inline-block}
+.cA{background-image:linear-gradient(180deg,#fff1d6 0%,#ffb35c 28%,#ff3b30 58%,#8f0f0f 82%,#ffd23f 115%)}
+.cK{background-image:linear-gradient(180deg,#eafff2 0%,#7dffc4 28%,#00c853 58%,#005c2e 84%,#c8ffd9 115%)}
+.cQ{background-image:linear-gradient(180deg,#ffe6ff 0%,#ff8aff 28%,#d500f9 58%,#5e008f 84%,#ffd6ff 115%)}
+.cJ{background-image:linear-gradient(180deg,#f4ffe0 0%,#c6ff6b 28%,#64dd17 58%,#2e6b00 84%,#ecffb0 115%)}
+.c10{background-image:linear-gradient(180deg,#e6f7ff 0%,#6be4ff 28%,#0091ea 58%,#003d8f 84%,#c8f2ff 115%)}
+.sym.card{font-size:1.28em;-webkit-text-stroke:1.5px rgba(255,215,120,.92);
+text-shadow:0 2px 0 rgba(90,45,0,.9),0 5px 0 rgba(50,24,0,.75),0 9px 14px rgba(0,0,0,.8)}
+.sym.c10{font-size:1.08em;letter-spacing:-.09em}
+.side{border-radius:22px 22px 30px 30px;background:linear-gradient(180deg,#5e1236,#2a0718 70%);
+box-shadow:0 0 0 3px #6e4300,0 0 34px rgba(255,150,0,.28),0 20px 44px rgba(0,0,0,.7),inset 0 2px 0 rgba(255,240,190,.55),inset 0 0 36px rgba(255,160,0,.22)}
+.side h3{font-family:'Cinzel Decorative','Cinzel',Georgia,serif;text-shadow:0 2px 0 #000,0 0 16px rgba(255,210,63,.75)}
+.bar{border-radius:22px;background:linear-gradient(180deg,rgba(96,48,8,.97),rgba(40,18,0,.99));
+box-shadow:0 20px 48px rgba(0,0,0,.75),0 0 42px rgba(255,170,0,.22),inset 0 2px 0 rgba(255,240,190,.6),inset 0 -12px 24px rgba(0,0,0,.55)}
+#msg{font-family:'Cinzel Decorative','Cinzel',Georgia,serif}
+#spin{animation:spinpulse 1.8s ease-in-out infinite}
+#spin:disabled{animation:none}
+@keyframes spinpulse{0%,100%{box-shadow:0 10px 0 #5c2400,0 22px 40px rgba(0,0,0,.7),0 0 0 0 rgba(255,210,63,.55)}50%{box-shadow:0 10px 0 #5c2400,0 22px 40px rgba(0,0,0,.7),0 0 0 16px rgba(255,210,63,0)}}
+.coin{filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))}
+@media(max-width:980px){.stage::before,.stage::after{width:38px}.machine{border-radius:38px 38px 22px 22px}}
 </style>
 </head>
 <body>
 <section class="stage">
+<div class="rays"></div><div class="dust" aria-hidden="true"><i style="left:11.4%;width:9px;height:5px;animation-duration:9.2s;animation-delay:-3.6s"></i><i style="left:72.2%;width:7px;height:6px;animation-duration:10.7s;animation-delay:-12.2s"></i><i style="left:39.2%;width:4px;height:6px;animation-duration:8.8s;animation-delay:-12.6s"></i><i style="left:35.7%;width:6px;height:6px;animation-duration:13.4s;animation-delay:-8.8s"></i><i style="left:15.5%;width:9px;height:6px;animation-duration:8.3s;animation-delay:-9.1s"></i><i style="left:12.9%;width:6px;height:4px;animation-duration:7.7s;animation-delay:-2.9s"></i><i style="left:95.9%;width:7px;height:9px;animation-duration:14.9s;animation-delay:-6.1s"></i><i style="left:59.9%;width:4px;height:9px;animation-duration:11.7s;animation-delay:-8.9s"></i><i style="left:18.6%;width:4px;height:7px;animation-duration:11.1s;animation-delay:-2.7s"></i><i style="left:44.9%;width:5px;height:7px;animation-duration:13.4s;animation-delay:-7.0s"></i><i style="left:10.9%;width:4px;height:6px;animation-duration:9.2s;animation-delay:-0.4s"></i><i style="left:72.8%;width:4px;height:9px;animation-duration:11.7s;animation-delay:-6.0s"></i><i style="left:95.5%;width:5px;height:9px;animation-duration:10.1s;animation-delay:-4.3s"></i><i style="left:45.6%;width:7px;height:9px;animation-duration:13.6s;animation-delay:-3.6s"></i><i style="left:39.2%;width:7px;height:9px;animation-duration:14.5s;animation-delay:-0.9s"></i><i style="left:14.9%;width:6px;height:9px;animation-duration:10.5s;animation-delay:-11.6s"></i><i style="left:40.4%;width:7px;height:4px;animation-duration:9.8s;animation-delay:-8.0s"></i><i style="left:92.1%;width:6px;height:6px;animation-duration:9.4s;animation-delay:-2.6s"></i><i style="left:62.0%;width:7px;height:6px;animation-duration:7.8s;animation-delay:-1.4s"></i><i style="left:19.7%;width:4px;height:4px;animation-duration:11.7s;animation-delay:-4.0s"></i><i style="left:91.8%;width:6px;height:6px;animation-duration:7.9s;animation-delay:-13.4s"></i><i style="left:76.2%;width:4px;height:5px;animation-duration:9.0s;animation-delay:-7.0s"></i><i style="left:18.7%;width:5px;height:9px;animation-duration:12.4s;animation-delay:-4.6s"></i><i style="left:71.0%;width:6px;height:4px;animation-duration:11.5s;animation-delay:-8.3s"></i><i style="left:92.4%;width:5px;height:9px;animation-duration:12.2s;animation-delay:-2.8s"></i><i style="left:48.6%;width:5px;height:7px;animation-duration:11.4s;animation-delay:-10.8s"></i><i style="left:31.5%;width:9px;height:4px;animation-duration:9.0s;animation-delay:-13.1s"></i><i style="left:46.5%;width:6px;height:4px;animation-duration:9.1s;animation-delay:-1.4s"></i><i style="left:20.5%;width:5px;height:5px;animation-duration:9.1s;animation-delay:-6.3s"></i><i style="left:53.8%;width:7px;height:4px;animation-duration:13.3s;animation-delay:-3.6s"></i></div>
 <div class="floor"></div>
 <h1><span class="ankh">☥</span> TESORO DEL NILO <span class="ankh">☥</span></h1>
 <div class="wrap">
