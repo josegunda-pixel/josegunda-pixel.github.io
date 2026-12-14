@@ -4,16 +4,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Página de prueba de publicidad</title>
-<style>body{font-family:system-ui,Arial,sans-serif;background:#fff;color:#111;text-align:center;margin:0;padding:20px}section{margin:40px auto}h1{font-size:28px}h2{font-size:20px;margin:0 0 12px}.bonos{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}.bono{border:1px solid #ddd;border-radius:12px;padding:20px;width:260px;text-align:left}.bono h3{margin:0 0 8px;font-size:22px}.bono p{margin:0 0 12px;color:#444}.bono .codigo{font-weight:bold;background:#f3f3f3;padding:4px 8px;border-radius:6px;display:inline-block;margin-bottom:14px}.bono a{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:bold}</style>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Arial,sans-serif;background:#f4f6fb;color:#111;text-align:center;margin:0;padding:24px 16px}
+section{margin:40px auto;max-width:1000px}
+h1{font-size:28px;margin:0 0 8px}
+h2{font-size:20px;margin:0 0 12px}
+.bonos-sec{background:linear-gradient(135deg,#0f2a5c,#1463d8);border-radius:20px;padding:28px 20px 24px;margin-top:16px;box-shadow:0 10px 30px rgba(15,42,92,.25)}
+.bonos-sec h2{color:#fff;font-size:30px;margin:0 0 6px;letter-spacing:.2px}
+.bonos-sec .sub{color:#d7e6ff;margin:0 0 20px;font-size:15px}
+.bonos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.bono{background:#fff;border-radius:16px;padding:22px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.bono h3{margin:0 0 10px;font-size:26px}
+.bono .dto{font-size:34px;font-weight:800;color:#1463d8;line-height:1.1;margin:0 0 8px}
+.bono p{margin:0 0 14px;color:#444;font-size:15px;line-height:1.45;flex:1}
+.bono .codigo{font-weight:700;background:#fff3cd;border:1px dashed #d9a400;color:#7a5b00;padding:6px 12px;border-radius:8px;display:inline-block;margin-bottom:16px;letter-spacing:1px}
+.bono a{display:block;width:100%;background:#ff7a00;color:#fff;text-decoration:none;padding:13px 18px;border-radius:10px;font-weight:800;font-size:16px}
+.bono a:hover{background:#e66d00}
+@media(max-width:760px){.bonos{grid-template-columns:1fr}.bonos-sec h2{font-size:26px}h1{font-size:24px}}
+</style>
 </head>
 <body>
 <h1>Página de prueba de publicidad</h1>
-<section>
-<h2>Bonos y ofertas (Adsterra Freebies and Bonuses)</h2>
+<section class="bonos-sec">
+<h2>🎁 Bonos y ofertas</h2>
+<p class="sub">Ofertas de partners de Adsterra. Usa el código en cada una.</p>
 <div class="bonos">
-<div class="bono"><h3>BeMob</h3><p>25% de descuento los dos primeros meses.</p><span class="codigo">Código: ADSTERRA</span><br><a href="https://panel.bemob.com/register?promo=ADSTERRA" target="_blank" rel="noopener sponsored">Activar oferta</a></div>
-<div class="bono"><h3>AdsBridge</h3><p>15% de descuento en todos los planes excepto Starter.</p><span class="codigo">Código: ADSTERRA</span><br><a href="https://www.adsbridge.com/?utm_source=adsterra&utm_medium=pr&utm_campaign=freebies-and-bonuses" target="_blank" rel="noopener sponsored">Activar oferta</a></div>
-<div class="bono"><h3>Binom</h3><p>Primer mes gratis y 40% de descuento el segundo mes.</p><span class="codigo">Código: ADSTERRA</span><br><a href="https://binom.org/signup?from=ADSTERRA" target="_blank" rel="noopener sponsored">Activar oferta</a></div>
+<div class="bono"><h3>BeMob</h3><div class="dto">−25%</div><p>25% de descuento los dos primeros meses.</p><span class="codigo">Código: ADSTERRA</span><br><a href="https://panel.bemob.com/register?promo=ADSTERRA" target="_blank" rel="noopener sponsored">Activar oferta</a></div>
+<div class="bono"><h3>AdsBridge</h3><div class="dto">−15%</div><p>15% de descuento en todos los planes excepto Starter.</p><span class="codigo">Código: ADSTERRA</span><br><a href="https://www.adsbridge.com/?utm_source=adsterra&utm_medium=pr&utm_campaign=freebies-and-bonuses" target="_blank" rel="noopener sponsored">Activar oferta</a></div>
+<div class="bono"><h3>Binom</h3><div class="dto">1 mes gratis</div><p>Primer mes gratis y 40% de descuento el segundo mes.</p><span class="codigo">Código: ADSTERRA</span><br><a href="https://binom.org/signup?from=ADSTERRA" target="_blank" rel="noopener sponsored">Activar oferta</a></div>
 </div>
 </section>
 <section>
