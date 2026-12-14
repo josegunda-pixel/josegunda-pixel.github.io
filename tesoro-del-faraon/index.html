@@ -231,6 +231,14 @@ td b{color:var(--accent)}
   .info{grid-template-columns:1fr}
   .bonusbar{font-size:12.5px;max-width:94%;white-space:normal;text-align:center}
   .iconbtn{padding:9px 13px;font-size:12.5px}
+  /* En móvil los anuncios laterales van debajo de la máquina y tapaban el
+     botón de girar: los controles quedan pegados abajo, por encima de la
+     publicidad, siempre visibles y pulsables. */
+  .stage{overflow:visible}
+  .cabinet .ad,.below .ad{position:relative;z-index:1}
+  .controls{position:sticky;bottom:8px;z-index:9999}
+  .spinwrap{position:relative;z-index:10000}
+  #spin{position:relative;z-index:10001;touch-action:manipulation}
 }
 @media (prefers-reduced-motion:reduce){
   .cell.spinning .symimg,.cell.spinning .sym,.cell.win .symimg,.cell.win .sym,.bigwin .bw-t,#spin:disabled svg{animation:none}
