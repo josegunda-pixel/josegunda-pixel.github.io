@@ -550,17 +550,21 @@
 
   /* Pantallas anchas: un cartel distinto a cada lado, algo mas ancho
      que antes para que el titular se lea; el centro se estrecha lo justo */
-  .side-ad{display:none}
-  @media (min-width:1366px){
-    .wrap{max-width:min(1020px,calc(100vw - 412px))}
+  /* Adsterra: en movil el banner izquierdo se ve dentro del contenido;
+     en pantallas >=1100px van fijos a los dos lados */
+  .side-ad-right{display:none}
+  .side-ad-left{display:flex;justify-content:center;width:160px;height:300px;margin:24px auto;overflow:hidden}
+  .side-ad iframe{display:block;border:0}
+  @media (min-width:1100px){
+    .wrap{max-width:min(1020px,calc(100vw - 384px))}
     .side-ad{
       display:flex;
-      position:fixed;top:262px;z-index:30;
-      width:184px;height:auto;min-height:0;
-      padding:12px;align-items:center;justify-content:center;
+      position:fixed;top:150px;z-index:30;
+      width:160px;height:auto;min-height:300px;margin:0;
+      padding:0;align-items:flex-start;justify-content:center;overflow:hidden;
     }
-    .side-ad-left{left:max(10px,calc(50% - 510px - 196px))}
-    .side-ad-right{right:max(10px,calc(50% - 510px - 196px))}
+    .side-ad-left{left:max(8px,calc(50% - 510px - 176px))}
+    .side-ad-right{right:max(8px,calc(50% - 510px - 176px))}
     .side-ad .ad-logo{width:128px}
     .side-ad .ad-headline{font-size:18.5px;margin:15px 0 9px}
     .side-ad .ad-sub{font-size:13.5px}
@@ -1020,14 +1024,14 @@
   </div>
 </main>
 
-<!-- Publicidad Adsterra 160x300 en cada lado (pantallas anchas) -->
+<!-- Publicidad Adsterra: 160x300 izquierda (tambien visible en movil) y 160x600 derecha -->
 <div class="side-ad side-ad-left adsterra-side" aria-label="Publicidad">
 <script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script>
 <script data-cfasync="false" src="https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24"></script>
 </div>
 <div class="side-ad side-ad-right adsterra-side" aria-label="Publicidad">
-<script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script>
-<script data-cfasync="false" src="https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24"></script>
+<script>atOptions={'key':'23e5ca36900e03ba42e43b08684d7ecf','format':'iframe','height':600,'width':160,'params':{}};</script>
+<script data-cfasync="false" src="https://bicea.org/22/23e5ca36900e03ba42e43b08684d7ecf"></script>
 </div>
 
 <!-- Pie con textos legales -->
