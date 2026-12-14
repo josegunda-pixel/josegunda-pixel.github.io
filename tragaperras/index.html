@@ -3,43 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tragaperras gratis — juega sin dinero real</title>
-<meta name="description" content="Tragaperras gratis con fichas virtuales. Juega a la máquina de frutas sin registro y sin dinero real.">
+<title>Tragaperras gratis — 5 carretes, 4 temas, sin dinero real</title>
+<meta name="description" content="Tragaperras gratis de 5 carretes y 10 líneas con temas de Egipto, frutas, tesoro y gemas. Fichas virtuales, sin registro y sin dinero real.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Arial,sans-serif;background:radial-gradient(1200px 600px at 50% -100px,#3b1d7a,#150a33 60%);color:#fff;text-align:center;min-height:100vh}
-header{padding:22px 16px 6px}
-h1{margin:0;font-size:clamp(28px,5vw,44px);letter-spacing:.5px}
-h1 .gold{color:#ffd23f}
-.sub{color:#cfc6ff;margin:8px auto 0;max-width:640px;font-size:16px;line-height:1.45}
+:root{--bg1:#3b1d7a;--bg2:#150a33;--frame1:#5b2bd9;--frame2:#34147e;--accent:#ffd23f;--soft:#cfc6ff}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:radial-gradient(1200px 620px at 50% -120px,var(--bg1),var(--bg2) 62%);color:#fff;text-align:center;min-height:100vh;transition:background .5s}
+body.egipto{--bg1:#8a5a12;--bg2:#241503;--frame1:#b07d1e;--frame2:#5e3d08;--accent:#ffe08a;--soft:#f3ddae}
+body.frutas{--bg1:#7a1d4e;--bg2:#2b0a1e;--frame1:#c22b6e;--frame2:#6e123c;--accent:#ffd23f;--soft:#ffd3e6}
+body.tesoro{--bg1:#0d5c63;--bg2:#04272b;--frame1:#12808a;--frame2:#07454c;--accent:#ffd23f;--soft:#bfeef2}
+body.gemas{--bg1:#1d2f7a;--bg2:#070f33;--frame1:#2743c2;--frame2:#101f63;--accent:#7ee7ff;--soft:#c6d4ff}
+header{padding:22px 16px 4px}
+h1{margin:0;font-size:clamp(28px,5vw,46px);letter-spacing:.5px}
+h1 .gold{color:var(--accent)}
+.sub{color:var(--soft);margin:8px auto 0;max-width:680px;font-size:16px;line-height:1.45}
+.free{display:inline-block;margin-top:10px;background:rgba(0,0,0,.35);border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
 .ad{margin:18px auto;display:flex;justify-content:center;max-width:100%;overflow:hidden}
-.machine{margin:10px auto 8px;max-width:560px;background:linear-gradient(180deg,#5b2bd9,#34147e);border:4px solid #ffd23f;border-radius:28px;padding:22px 18px 24px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
-.reels{display:flex;gap:12px;justify-content:center}
-.reel{flex:1;background:#fff;border-radius:16px;font-size:clamp(52px,13vw,84px);line-height:1.25;padding:14px 0;box-shadow:inset 0 -10px 0 rgba(0,0,0,.08)}
-.reel.spinning{animation:shake .12s infinite}
+.themes{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:4px 12px 0}
+.themes button{cursor:pointer;border:2px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);color:#fff;border-radius:16px;padding:10px 18px;font-size:17px;font-weight:800}
+.themes button.sel{border-color:var(--accent);background:var(--accent);color:#22103f}
+.machine{margin:16px auto 8px;max-width:720px;background:linear-gradient(180deg,var(--frame1),var(--frame2));border:4px solid var(--accent);border-radius:28px;padding:20px 16px 24px;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:background .5s}
+.machine h2{margin:0 0 14px;font-size:clamp(22px,4vw,30px)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;background:rgba(0,0,0,.35);border-radius:18px;padding:10px}
+.cell{background:linear-gradient(180deg,#ffffff,#e8e4f5);border-radius:12px;font-size:clamp(34px,8.5vw,62px);line-height:1.3;padding:8px 0;box-shadow:inset 0 -8px 0 rgba(0,0,0,.08)}
+.cell.spinning{animation:shake .12s infinite;filter:blur(.6px)}
+.cell.win{background:linear-gradient(180deg,#fff3b0,#ffd23f);outline:3px solid #ff7a00;animation:pulse .45s infinite alternate}
 @keyframes shake{0%{transform:translateY(-3px)}50%{transform:translateY(3px)}100%{transform:translateY(-3px)}}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.06)}}
 .panel{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.box{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 16px;min-width:130px}
-.box small{display:block;color:#cfc6ff;font-size:12px;text-transform:uppercase;letter-spacing:1px}
-.box strong{font-size:26px;color:#ffd23f}
+.box{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 16px;min-width:128px}
+.box small{display:block;color:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.box strong{font-size:26px;color:var(--accent)}
+.controls{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:18px}
 button{cursor:pointer;border:0;border-radius:14px;font-weight:800}
-#spin{margin-top:18px;background:linear-gradient(180deg,#ffb300,#ff7a00);color:#fff;font-size:26px;padding:16px 54px;box-shadow:0 8px 0 #b35400}
+#spin{background:linear-gradient(180deg,#ffb300,#ff7a00);color:#fff;font-size:27px;padding:16px 54px;box-shadow:0 8px 0 #b35400}
 #spin:active{transform:translateY(4px);box-shadow:0 4px 0 #b35400}
 #spin:disabled{opacity:.55;cursor:wait}
-.bets{margin-top:14px;display:flex;gap:8px;justify-content:center}
+#auto{background:rgba(255,255,255,.16);color:#fff;font-size:16px;padding:14px 20px}
+#auto.on{background:var(--accent);color:#22103f}
+.bets{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
 .bets button{background:rgba(255,255,255,.14);color:#fff;padding:9px 16px;font-size:16px}
-.bets button.sel{background:#ffd23f;color:#34147e}
+.bets button.sel{background:var(--accent);color:#22103f}
 #msg{min-height:30px;font-size:20px;font-weight:700;margin:16px 0 0;color:#ffe98a}
+.how{max-width:680px;margin:16px auto 0;color:var(--soft);font-size:15px;line-height:1.55;padding:0 8px}
 table{margin:14px auto;border-collapse:collapse;color:#eee}
 td{padding:5px 14px;font-size:17px;text-align:left}
-td:last-child{text-align:right;color:#ffd23f;font-weight:700}
-.note{color:#b9aef0;font-size:13px;max-width:640px;margin:22px auto 34px;padding:0 16px;line-height:1.5}
+td:last-child{text-align:right;color:var(--accent);font-weight:700}
+.note{color:var(--soft);font-size:13px;max-width:680px;margin:22px auto 34px;padding:0 16px;line-height:1.5}
 </style>
 </head>
-<body>
+<body class="egipto">
 <header>
 <h1>🎰 Tragaperras <span class="gold">gratis</span></h1>
-<p class="sub">La máquina de frutas de siempre, con fichas virtuales. Sin registro, sin dinero real y sin premios: solo a jugar.</p>
+<p class="sub">Máquina de 5 carretes y 10 líneas, con cuatro pantallas para cambiar: Egipto, Frutas, Tesoro y Gemas.</p>
+<span class="free">100% gratis · fichas virtuales · sin dinero real ni premios</span>
 </header>
 
 <div class="ad">
@@ -47,33 +64,36 @@ td:last-child{text-align:right;color:#ffd23f;font-weight:700}
 <script data-cfasync="false" src="https://bicea.org/22/7ee26093ac2691d8c7fa83897cd0a04a"></script>
 </div>
 
+<nav class="themes" id="themes" aria-label="Elige el tema de la máquina">
+<button data-theme="egipto" class="sel">🏺 Egipto</button>
+<button data-theme="frutas">🍒 Frutas</button>
+<button data-theme="tesoro">🪙 Tesoro</button>
+<button data-theme="gemas">💎 Gemas</button>
+</nav>
+
 <main class="machine">
-<div class="reels">
-<div class="reel" id="r0">🍒</div>
-<div class="reel" id="r1">🍋</div>
-<div class="reel" id="r2">💎</div>
-</div>
+<h2 id="themetitle">🏺 Tesoros de Egipto</h2>
+<div class="grid" id="grid"></div>
 <div class="panel">
 <div class="box"><small>Fichas</small><strong id="credits">1000</strong></div>
-<div class="box"><small>Apuesta</small><strong id="betview">10</strong></div>
+<div class="box"><small>Apuesta total</small><strong id="betview">20</strong></div>
+<div class="box"><small>Líneas</small><strong>10</strong></div>
 <div class="box"><small>Premio</small><strong id="win">0</strong></div>
 </div>
+<div class="controls">
 <button id="spin">¡GIRAR!</button>
+<button id="auto">Giro auto: no</button>
+</div>
 <div class="bets" id="bets">
-<button data-bet="5">5</button>
-<button data-bet="10" class="sel">10</button>
-<button data-bet="25">25</button>
+<button data-bet="10">10</button>
+<button data-bet="20" class="sel">20</button>
 <button data-bet="50">50</button>
 <button data-bet="100">100</button>
+<button data-bet="200">200</button>
 </div>
-<p id="msg">Pulsa GIRAR y a ver qué sale.</p>
-<table>
-<tr><td>💎💎💎</td><td>x100</td></tr>
-<tr><td>7️⃣7️⃣7️⃣</td><td>x50</td></tr>
-<tr><td>⭐⭐⭐</td><td>x25</td></tr>
-<tr><td>🍒🍒🍒</td><td>x10</td></tr>
-<tr><td>Dos iguales</td><td>x2</td></tr>
-</table>
+<p id="msg">Elige pantalla, apuesta y pulsa GIRAR.</p>
+<p class="how"><strong>Cómo se gana:</strong> salen 5 carretes × 3 filas. Hay 10 líneas de premio (las 3 filas, las diagonales y las formas en V). Si en una línea salen 3, 4 o 5 símbolos iguales seguidos desde la izquierda, esa línea paga según la tabla. Varias líneas pueden pagar en la misma tirada.</p>
+<table id="paytable"></table>
 </main>
 
 <div class="ad">
@@ -91,34 +111,76 @@ td:last-child{text-align:right;color:#ffd23f;font-weight:700}
 <script data-cfasync="false" src="https://bicea.org/22/f4336df8f4abeea8a5eacd8bc17e0031"></script>
 </div>
 
-<p class="note">Juego gratuito de entretenimiento. Las fichas son virtuales, no tienen valor y no se pueden cambiar por dinero ni premios. Esta página contiene publicidad.</p>
+<p class="note">Juego gratuito de entretenimiento. Las fichas son virtuales, no tienen valor y no se pueden cambiar por dinero ni premios. No es un casino con dinero real. Esta página contiene publicidad.</p>
 
 <script>
-var symbols=['🍒','🍋','🍇','🍉','⭐','7️⃣','💎'];
-var weights=[30,26,20,14,6,3,1];
-var credits=1000,bet=10,busy=false;
-var reels=[document.getElementById('r0'),document.getElementById('r1'),document.getElementById('r2')];
-var msg=document.getElementById('msg'),spinBtn=document.getElementById('spin');
-function pick(){var t=weights.reduce(function(a,b){return a+b},0),n=Math.random()*t;for(var i=0;i<symbols.length;i++){n-=weights[i];if(n<0)return symbols[i]}return symbols[0]}
+var THEMES={
+ egipto:{title:'🏺 Tesoros de Egipto',symbols:['☀️','🪲','🐪','🏺','👁️','🔺','👑','💎']},
+ frutas:{title:'🍒 Frutas de la suerte',symbols:['🍒','🍋','🍊','🍇','🍓','🍉','⭐','💎']},
+ tesoro:{title:'🪙 Isla del tesoro',symbols:['⚓','🦜','🗝️','🏝️','🪙','💰','👑','💎']},
+ gemas:{title:'💎 Gemas de neón',symbols:['🔔','🍀','⭐','♣️','♥️','♠️','7️⃣','💎']}
+};
+var WEIGHTS=[26,24,20,16,11,7,4,2];
+var PAY=[null,null,null,[5,10,15,25,40,60,100,200],[15,25,40,60,100,150,300,600],[50,80,120,200,300,500,1000,2000]];
+var LINES=[[1,1,1,1,1],[0,0,0,0,0],[2,2,2,2,2],[0,1,2,1,0],[2,1,0,1,2],[0,0,1,0,0],[2,2,1,2,2],[1,0,0,0,1],[1,2,2,2,1],[0,1,1,1,0]];
+var theme='egipto',credits=1000,bet=20,busy=false,auto=false;
+var grid=document.getElementById('grid'),cells=[];
+for(var r=0;r<3;r++)for(var c=0;c<5;c++){var d=document.createElement('div');d.className='cell';grid.appendChild(d);cells.push(d)}
+function cell(row,col){return cells[row*5+col]}
+function symbols(){return THEMES[theme].symbols}
+function pick(){var t=WEIGHTS.reduce(function(a,b){return a+b},0),n=Math.random()*t;for(var i=0;i<8;i++){n-=WEIGHTS[i];if(n<0)return i}return 0}
 function show(){document.getElementById('credits').textContent=credits;document.getElementById('betview').textContent=bet}
-document.getElementById('bets').addEventListener('click',function(e){if(e.target.tagName!=='BUTTON'||busy)return;bet=+e.target.dataset.bet;var bs=this.querySelectorAll('button');for(var i=0;i<bs.length;i++)bs[i].classList.toggle('sel',bs[i]===e.target);show()});
-spinBtn.addEventListener('click',function(){
- if(busy)return;
- if(credits<bet){credits=1000;msg.textContent='Te has quedado sin fichas: te regalo 1000 más. ¡A seguir!';show();return}
- busy=true;spinBtn.disabled=true;credits-=bet;document.getElementById('win').textContent=0;msg.textContent='Girando…';show();
- var final=[pick(),pick(),pick()],timers=[];
- reels.forEach(function(r,i){r.classList.add('spinning');timers[i]=setInterval(function(){r.textContent=symbols[Math.floor(Math.random()*symbols.length)]},80)});
- reels.forEach(function(r,i){setTimeout(function(){clearInterval(timers[i]);r.classList.remove('spinning');r.textContent=final[i];if(i===2)finish(final)},700+i*450)});
-});
-function finish(f){
- var mult=0;
- if(f[0]===f[1]&&f[1]===f[2]){mult={'💎':100,'7️⃣':50,'⭐':25,'🍒':10}[f[0]]||5}
- else if(f[0]===f[1]||f[1]===f[2]||f[0]===f[2]){mult=2}
- var prize=bet*mult;credits+=prize;document.getElementById('win').textContent=prize;
- msg.textContent=prize>0?('🎉 ¡Premio! +'+prize+' fichas'):'Nada esta vez. ¡Otra tirada!';
- busy=false;spinBtn.disabled=false;show();
+function paintPaytable(){
+ var s=symbols(),html='<tr><td><strong>Símbolo</strong></td><td><strong>3 · 4 · 5 en línea</strong></td></tr>';
+ for(var i=7;i>=0;i--)html+='<tr><td>'+s[i].repeat(3)+'</td><td>x'+PAY[3][i]+' · x'+PAY[4][i]+' · x'+PAY[5][i]+'</td></tr>';
+ document.getElementById('paytable').innerHTML=html;
 }
-show();
+function setTheme(name){
+ theme=name;document.body.className=name;
+ document.getElementById('themetitle').textContent=THEMES[name].title;
+ var bs=document.querySelectorAll('#themes button');
+ for(var i=0;i<bs.length;i++)bs[i].classList.toggle('sel',bs[i].dataset.theme===name);
+ for(var r=0;r<3;r++)for(var c=0;c<5;c++){cell(r,c).classList.remove('win');cell(r,c).textContent=symbols()[(r*5+c)%8]}
+ paintPaytable();
+}
+document.getElementById('themes').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'&&!busy)setTheme(e.target.dataset.theme)});
+document.getElementById('bets').addEventListener('click',function(e){
+ if(e.target.tagName!=='BUTTON'||busy)return;bet=+e.target.dataset.bet;
+ var bs=this.querySelectorAll('button');for(var i=0;i<bs.length;i++)bs[i].classList.toggle('sel',bs[i]===e.target);show();
+});
+var msg=document.getElementById('msg'),spinBtn=document.getElementById('spin'),autoBtn=document.getElementById('auto');
+autoBtn.addEventListener('click',function(){auto=!auto;autoBtn.textContent='Giro auto: '+(auto?'sí':'no');autoBtn.classList.toggle('on',auto);if(auto&&!busy)spin()});
+spinBtn.addEventListener('click',spin);
+function spin(){
+ if(busy)return;
+ if(credits<bet){credits=1000;msg.textContent='Te has quedado sin fichas: te regalo 1000 más. ¡A seguir!';show();auto=false;autoBtn.textContent='Giro auto: no';autoBtn.classList.remove('on');return}
+ busy=true;spinBtn.disabled=true;credits-=bet;document.getElementById('win').textContent=0;msg.textContent='Girando…';show();
+ var s=symbols(),final=[],timers=[];
+ for(var c=0;c<5;c++){final.push([pick(),pick(),pick()])}
+ for(var col=0;col<5;col++)(function(col){
+   for(var row=0;row<3;row++){cell(row,col).classList.remove('win');cell(row,col).classList.add('spinning')}
+   timers[col]=setInterval(function(){for(var row=0;row<3;row++)cell(row,col).textContent=s[Math.floor(Math.random()*8)]},80);
+   setTimeout(function(){
+     clearInterval(timers[col]);
+     for(var row=0;row<3;row++){cell(row,col).classList.remove('spinning');cell(row,col).textContent=s[final[col][row]]}
+     if(col===4)finish(final);
+   },650+col*380);
+ })(col);
+}
+function finish(final){
+ var lineBet=bet/10,prize=0,won=[];
+ LINES.forEach(function(line,li){
+   var sym=final[0][line[0]],count=1;
+   for(var c=1;c<5;c++){if(final[c][line[c]]===sym)count++;else break}
+   if(count>=3){var p=Math.round(lineBet*PAY[count][sym]);prize+=p;won.push('línea '+(li+1)+' +'+p);
+     for(var k=0;k<count;k++)cell(line[k],k).classList.add('win');}
+ });
+ credits+=prize;document.getElementById('win').textContent=prize;
+ msg.textContent=prize>0?('🎉 ¡Premio! +'+prize+' fichas ('+won.join(', ')+')'):'Nada esta vez. ¡Otra tirada!';
+ busy=false;spinBtn.disabled=false;show();
+ if(auto)setTimeout(spin,900);
+}
+setTheme('egipto');show();
 </script>
 </body>
 </html>
