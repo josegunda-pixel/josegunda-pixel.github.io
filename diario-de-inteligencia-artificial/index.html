@@ -196,10 +196,7 @@ footer b{color:var(--muted)}
       </div>
       <div class="banner" aria-label="Publicidad">
         <span class="adlabel">Publicidad</span>
-        <div class="adbox" id="adbox">
-          <span>Hueco del banner 300 × 250</span>
-          <button type="button" id="adbtn">Cargar el anuncio</button>
-        </div>
+        <div class="adbox" id="adbox"></div>
       </div>
     </aside>
   </div>
@@ -273,22 +270,12 @@ footer b{color:var(--muted)}
     <p class="vacio" id="vacio" hidden>No hay noticias en esta categoría hoy.</p>
   </section>
 
-  <div class="rutina">
-    <h2>Así funcionaría cada día</h2>
-    <p>Este es el boceto: misma estructura todas las mañanas, para que el lector sepa dónde mirar y tú puedas publicar rápido.</p>
-    <div class="pasos">
-      <div class="paso"><span class="hora">08:00</span><b>Resumen del día</b><span>Las 5 claves en 30 segundos, arriba del todo.</span></div>
-      <div class="paso"><span class="hora">08:05</span><b>Noticia principal</b><span>La más importante, o el destacado de la casa, con imagen.</span></div>
-      <div class="paso"><span class="hora">08:10</span><b>Siete breves</b><span>Agentes, modelos, herramientas y regulación, con fuente.</span></div>
-      <div class="paso"><span class="hora">DESPUÉS</span><b>Archivo por días</b><span>Cada edición queda guardada para buscarla luego.</span></div>
-    </div>
-  </div>
 </main>
 
 <footer>
   <div class="wrap">
-    <b>Diario de inteligencia artificial</b> · Boceto de la edición del miércoles 16 de diciembre de 2026.<br>
-    El destacado sobre Muse es una pieza propia del Diario; el resto son noticias resumidas de las fuentes enlazadas en cada pieza. La ilustración principal es generada para este boceto.
+    <b>Diario de inteligencia artificial</b> · Edición del miércoles 16 de diciembre de 2026.<br>
+    El destacado sobre Muse es una pieza propia del Diario; el resto son noticias resumidas de las fuentes enlazadas en cada pieza. La ilustración principal es generada para esta edición.
   </div>
 </footer>
 
@@ -324,7 +311,6 @@ botones.forEach(function(b){
     f.title='Publicidad';
     f.width=300;f.height=250;
     f.setAttribute('scrolling','no');
-    f.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
     f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
     f.srcdoc="<!doctype html><html><head><meta charset='utf-8'><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style></head><body><script>atOptions={'key':'960b8f66cd13ede4411fdd39ee9167fd','format':'iframe','height':250,'width':300,'params':{}};<\/script><script data-cfasync='false' src='https://bicea.org/22/960b8f66cd13ede4411fdd39ee9167fd'><\/script></body></html>";
     caja.parentNode.replaceChild(f,caja);
