@@ -52,12 +52,8 @@ h1{margin:0;text-align:center;font-family:'Cinzel Decorative',Cinzel,serif;font-
     drop-shadow(0 9px 18px rgba(0,0,0,.75)) drop-shadow(0 0 26px rgba(255,176,0,.35))}
 
 /* ===== Mueble: paneles + marco ===== */
-.cabinet{flex:1;display:grid;grid-template-columns:160px minmax(0,880px) 160px;gap:16px;align-items:center;justify-content:center;
+.cabinet{flex:1;display:grid;grid-template-columns:minmax(0,880px);gap:16px;align-items:center;justify-content:center;
   width:min(1240px,100%);margin:0 auto}
-.ad.side-ad{width:160px;height:600px;min-height:600px;margin:0;align-self:center;justify-self:center;flex:none;
-  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;overflow:hidden;border-radius:10px;
-  background:rgba(10,5,1,.55);outline:1px solid rgba(243,201,105,.45);outline-offset:-1px}
-.side-ad iframe{display:block;max-width:100%;flex:none}
 .frame{position:relative;padding:20px 22px;border-radius:22px;border:5px solid transparent;
   background:
     radial-gradient(120% 90% at 50% 0%,rgba(255,205,90,.35),transparent 55%) padding-box,
@@ -186,8 +182,6 @@ h1{margin:0;text-align:center;font-family:'Cinzel Decorative',Cinzel,serif;font-
 
 /* ===== Debajo de la máquina ===== */
 .below{background:linear-gradient(180deg,#170b02,#0d0602);padding:6px 0 10px}
-.ad{margin:20px auto;display:flex;justify-content:center;max-width:100%;overflow:hidden}
-.ad iframe{max-width:100%}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
 .card{background:rgba(255,255,255,.045);border:1px solid rgba(233,185,73,.35);border-radius:18px;padding:18px 20px}
 .card h2{margin:0 0 12px;font-family:'Cinzel Decorative',Cinzel,serif;font-size:20px;letter-spacing:1px;color:var(--accent)}
@@ -211,14 +205,12 @@ td b{color:var(--accent)}
 .published a{color:var(--accent);font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 14px}
 
 @media (max-width:900px){
-  .cabinet{grid-template-columns:1fr 1fr;grid-template-areas:"frame frame" "left right";gap:14px 10px}
-  .side-ad.left{grid-area:left}.side-ad.right{grid-area:right}.frame{grid-area:frame}
-  .ad.side-ad{height:auto;min-height:0}
+  .cabinet{grid-template-columns:1fr;grid-template-areas:"frame";gap:14px 10px}
+  .frame{grid-area:frame}
 }
 @media (max-width:820px){
-  .cabinet{grid-template-columns:1fr 1fr;grid-template-areas:"frame frame" "left right";gap:12px 8px;align-content:center}
-  .side-ad.left{grid-area:left}.side-ad.right{grid-area:right}.frame{grid-area:frame}
-  .ad.side-ad{width:min(160px,46vw);height:auto;min-height:0}
+  .cabinet{grid-template-columns:1fr;grid-template-areas:"frame";gap:12px 8px;align-content:center}
+  .frame{grid-area:frame}
   .frame{padding:9px;border-radius:16px}
   .controls{flex-wrap:wrap;gap:10px;padding:10px 12px}
   #msg{order:-1;flex:1 1 100%}
@@ -231,25 +223,20 @@ td b{color:var(--accent)}
   .info{grid-template-columns:1fr}
   .bonusbar{font-size:12.5px;max-width:94%;white-space:normal;text-align:center}
   .iconbtn{padding:9px 13px;font-size:12.5px}
-  /* En móvil los anuncios laterales van debajo de la máquina y tapaban el
-     botón de girar: los controles quedan pegados abajo, por encima de la
-     publicidad, siempre visibles y pulsables. */
+  /* En móvil los controles quedan pegados abajo, siempre visibles y pulsables. */
   .stage{overflow:visible}
-  .cabinet .ad,.below .ad{position:relative;z-index:1}
   .controls{position:sticky;bottom:8px;z-index:9999}
   .spinwrap{position:relative;z-index:10000}
   #spin{position:relative;z-index:10001;touch-action:manipulation}
   /* AUTO iba solapado bajo GIRAR (margin-top negativo) y quedaba tapado:
      en movil va debajo, separado y por encima, visible y pulsable. */
   .autobtn{position:relative;z-index:10002;margin-top:6px;touch-action:manipulation}
-  /* Botones pegados justo bajo la maquina, arriba en movil, antes que los
-     anuncios laterales; al bajar quedan pegados arriba (sticky). */
+  /* Botones pegados justo bajo la maquina, arriba en movil; al bajar quedan pegados arriba (sticky). */
   .cabinet{display:contents}
   .topbar{order:1}
   .frame{order:2;width:100%}
   .controls{order:3;position:sticky;top:8px;bottom:auto;width:100%}
   .winlines{order:4}
-  .cabinet .ad{order:5;align-self:center}
 }
 @media (prefers-reduced-motion:reduce){
   .cell.spinning .symimg,.cell.spinning .sym,.cell.win .symimg,.cell.win .sym,.bigwin .bw-t,#spin:disabled svg{animation:none}
@@ -269,10 +256,6 @@ td b{color:var(--accent)}
   </div>
 
   <div class="cabinet">
-    <div class="ad side-ad left">
-<script>atOptions={'key':'23e5ca36900e03ba42e43b08684d7ecf','format':'iframe','height':600,'width':160,'params':{}};</script>
-<script data-cfasync="false" src="https://bicea.org/22/23e5ca36900e03ba42e43b08684d7ecf"></script>
-</div>
 
     <main class="frame">
       <svg class="crest" viewBox="0 0 320 66" aria-hidden="true">
@@ -310,13 +293,6 @@ td b{color:var(--accent)}
         </div>
       </div>
     </main>
-
-    <div class="ad side-ad right">
-<script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script>
-<script data-cfasync="false" src="https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24"></script>
-<script>atOptions={'key':'9f95ace62b0aaa9ebdcc8ecb750f0f24','format':'iframe','height':300,'width':160,'params':{}};</script>
-<script data-cfasync="false" src="https://bicea.org/22/9f95ace62b0aaa9ebdcc8ecb750f0f24"></script>
-</div>
   </div>
 
   <div class="winlines" id="winlines"></div>
@@ -349,10 +325,6 @@ td b{color:var(--accent)}
 <div class="below">
 <div class="wrap">
 
-<div class="ad">
-<script>atOptions={'key':'7ee26093ac2691d8c7fa83897cd0a04a','format':'iframe','height':90,'width':728,'params':{}};</script>
-<script data-cfasync="false" src="https://bicea.org/22/7ee26093ac2691d8c7fa83897cd0a04a"></script>
-</div>
 
 <section class="info" id="info">
   <div class="card">
@@ -375,22 +347,11 @@ td b{color:var(--accent)}
   </div>
 </section>
 
-<div class="ad">
-<script>atOptions={'key':'960b8f66cd13ede4411fdd39ee9167fd','format':'iframe','height':250,'width':300,'params':{}};</script>
-<script data-cfasync="false" src="https://bicea.org/22/960b8f66cd13ede4411fdd39ee9167fd"></script>
+
 </div>
 
-<div class="ad">
-<script async data-cfasync="false" src="https://bicea.org/21/8a5ebb3dbc20bb40e89c9cac9c5fe9d1"></script>
-<div id="container-8a5ebb3dbc20bb40e89c9cac9c5fe9d1"></div>
-</div>
 
-<div class="ad">
-<script>atOptions={'key':'f4336df8f4abeea8a5eacd8bc17e0031','format':'iframe','height':50,'width':320,'params':{}};</script>
-<script data-cfasync="false" src="https://bicea.org/22/f4336df8f4abeea8a5eacd8bc17e0031"></script>
-</div>
-
-<p class="note">Las fichas son virtuales y no tienen valor. Esta página contiene publicidad.</p>
+<p class="note">Las fichas son virtuales y no tienen valor..</p>
 <p class="published"><a href="https://josegunda-pixel.github.io/tragaperras/" target="_blank" rel="noopener">Abrir la página publicada en tu web ↗</a></p>
 </div>
 </div>
