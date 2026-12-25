@@ -52,10 +52,10 @@ h2{font-size:1.3rem;margin:36px 0 16px}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 20px 36px}
 .marcas-banner{position:relative;display:block;margin:24px 0 4px;border-radius:16px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.22);aspect-ratio:3/1;background:#0b3d2e}.marcas-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.marcas-banner img:first-child{opacity:1}.marcas-banner img:not(:first-child){opacity:1;-webkit-mask-image:linear-gradient(90deg,#000 0 45%,transparent 55% 100%);-webkit-mask-size:300% 100%;-webkit-mask-repeat:no-repeat;-webkit-mask-position:85% 0;mask-image:linear-gradient(90deg,#000 0 45%,transparent 55% 100%);mask-size:300% 100%;mask-repeat:no-repeat;mask-position:85% 0;animation:marcas-fade 16s ease-in-out infinite}.marcas-banner img:nth-child(2){animation-delay:3s}.marcas-banner img:nth-child(3){animation-delay:7s}.marcas-banner img:nth-child(4){animation-name:marcas-fade-last;animation-delay:11s}@keyframes marcas-fade{0%{-webkit-mask-position:85% 0;mask-position:85% 0}6.25%,31.25%{-webkit-mask-position:0 0;mask-position:0 0}31.26%,100%{-webkit-mask-position:85% 0;mask-position:85% 0}}@keyframes marcas-fade-last{0%{-webkit-mask-position:85% 0;mask-position:85% 0}6.25%,25%{-webkit-mask-position:0 0;mask-position:0 0}31.25%,100%{-webkit-mask-position:85% 0;mask-position:85% 0}}@media (prefers-reduced-motion:reduce){.marcas-banner img:not(:first-child){animation:none;-webkit-mask-position:85% 0;mask-position:85% 0}} </style>
 </style><style>
-.side-banner{position:fixed;top:90px;width:160px;z-index:50;display:none}
+.side-banner{position:fixed;top:170px;width:160px;z-index:50;display:none}
 .side-banner img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.side-banner.left{left:14px}.side-banner.right{right:14px}
-@media(min-width:1400px){.side-banner{display:block}}
+.side-banner.left{left:calc(50% - 660px)}.side-banner.right{right:calc(50% - 660px)}
+@media(min-width:1340px){.side-banner{display:block}}
 </style>
 </head>
 <body>
